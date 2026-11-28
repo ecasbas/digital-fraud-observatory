@@ -9466,5 +9466,97 @@
       }
     ],
     "audience": "Retail investors"
+  },
+  {
+    "id": "SA-217",
+    "slug": "lumetrix-ai-solution-com",
+    "title": "A trading desk with no regulator on record.",
+    "short_title": "The returns promise",
+    "category": "Investment",
+    "technique": "High-return promise",
+    "kind": "capture",
+    "subject": "lumetrix-ai-solution.com",
+    "summary": "Captured on 2026-11-27: lumetrix-ai-solution.com, an investment or trading platform that Desenmascara's AI-assisted analysis rated fraudulent at 95/100.",
+    "lesson": "Before investing, verify the firm in the relevant regulator register and treat guaranteed or effortless returns as a warning sign.",
+    "image": "lumetrix-ai-solution-com.png",
+    "image_source": "https://desenmascara.me/screens/dffed31aa213a96c.png",
+    "image_alt": "Archived capture of lumetrix-ai-solution.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this firm authorised to take your money?",
+    "observations": [
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: hosted on an address where 26 of 26 domains people asked us about are flagged (100%).",
+      "The source report records: website status (checked on 27/11/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for lumetrix-ai-solution.com, based on AI-assisted analysis. 14 security vendors on VirusTotal independently flag the domain as malicious. Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-11-27",
+    "checked_at": "2026-11-28",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/3c25a62c-d905-40bb-963f-1a89ccd43ad5"
+      },
+      {
+        "name": "VirusTotal",
+        "short": "VirusTotal",
+        "role": "Independent corroboration: 14 security vendors flagged the domain as malicious (checked 2026-11-27).",
+        "url": "https://www.virustotal.com/gui/domain/lumetrix-ai-solution.com"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2025-04-28 through MainReg Inc..",
+        "url": "https://lookup.icann.org/en/lookup?name=lumetrix-ai-solution.com"
+      }
+    ],
+    "audience": "Retail investors"
+  },
+  {
+    "id": "SA-218",
+    "slug": "usbankloan-us",
+    "title": "Cards and accounts, offered by no bank on record.",
+    "short_title": "The bank that isn't",
+    "category": "Banking",
+    "technique": "Financial-service facade",
+    "kind": "capture",
+    "subject": "usbankloan.us",
+    "summary": "Desenmascara flagged usbankloan.us as fraudulent (95/100). The site presented itself as a bank or financial service.",
+    "lesson": "Use your bank's official app, domain or support channel before entering credentials or payment details, and check any new bank in the regulator's register.",
+    "image": "usbankloan-us.png",
+    "image_source": "https://desenmascara.me/screens/5debd8f3caf03277.png",
+    "image_alt": "Archived capture of usbankloan.us, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this a bank any regulator has heard of?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: domain registered today."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for usbankloan.us, based on AI-assisted analysis. Its analysis says: “Our analysis rated usbankloan.us fraudulent on 2026-11-27 at 03:32 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-11-27",
+    "checked_at": "2026-11-28",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/a9746597-a2e9-47f8-b570-402ddd724483"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-11-26 through PDR Ltd. d/b/a PublicDomainRegistry.com.",
+        "url": "https://lookup.icann.org/en/lookup?name=usbankloan.us"
+      }
+    ],
+    "audience": "Bank customers and payment users"
   }
 ]
