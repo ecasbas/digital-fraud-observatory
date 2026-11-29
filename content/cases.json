@@ -9558,5 +9558,91 @@
       }
     ],
     "audience": "Bank customers and payment users"
+  },
+  {
+    "id": "SA-219",
+    "slug": "instantx9exalgo-com",
+    "title": "Big returns. No verifiable firm behind them.",
+    "short_title": "The investment offer",
+    "category": "Investment",
+    "technique": "High-return promise",
+    "kind": "capture",
+    "subject": "instantx9exalgo.com",
+    "summary": "An archived look at instantx9exalgo.com, an investment or trading platform assessed as fraudulent by Desenmascara (AI-assisted analysis, 95/100).",
+    "lesson": "Before investing, verify the firm in the relevant regulator register and treat guaranteed or effortless returns as a warning sign.",
+    "image": "instantx9exalgo-com.png",
+    "image_source": "https://desenmascara.me/screens/099a5705dc9d4c02.png",
+    "image_alt": "Archived capture of instantx9exalgo.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this firm authorised to take your money?",
+    "observations": [
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: hosted on an address where 26 of 26 domains people asked us about are flagged (100%).",
+      "The source report records: website status (checked on 27/11/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for instantx9exalgo.com, based on AI-assisted analysis. 13 security vendors on VirusTotal independently flag the domain as malicious. Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-11-27",
+    "checked_at": "2026-11-29",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/e8224c81-685f-4bc3-9c78-4dbaf9afb38b"
+      },
+      {
+        "name": "VirusTotal",
+        "short": "VirusTotal",
+        "role": "Independent corroboration: 13 security vendors flagged the domain as malicious (checked 2026-11-27).",
+        "url": "https://www.virustotal.com/gui/domain/instantx9exalgo.com"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2025-02-25 through MainReg Inc..",
+        "url": "https://lookup.icann.org/en/lookup?name=instantx9exalgo.com"
+      }
+    ],
+    "audience": "Retail investors"
+  },
+  {
+    "id": "SA-220",
+    "slug": "vyronbank-app",
+    "title": "A login form that belongs to someone else.",
+    "short_title": "The credential trap",
+    "category": "Phishing",
+    "technique": "Credential phishing",
+    "kind": "capture",
+    "subject": "vyronbank.app",
+    "summary": "vyronbank.app presented itself as a familiar online service. Desenmascara rated it fraudulent (95/100) after AI-assisted analysis.",
+    "lesson": "Open a service from its official app or a saved address, never from a link you were sent, before entering a password or payment details.",
+    "image": "vyronbank-app.png",
+    "image_source": "https://desenmascara.me/screens/0813d1d2d9dad5b5.png",
+    "image_alt": "Archived capture of vyronbank.app, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this the real service's own address?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: hosted on an address where 10 of 13 domains people asked us about are flagged (77%)."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for vyronbank.app, based on AI-assisted analysis. Its analysis says: “Our analysis rated vyronbank.app fraudulent on 2026-11-27 at 03:30 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-11-27",
+    "checked_at": "2026-11-29",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/5264dc40-b8af-43e5-a28d-c86e6936b09f"
+      }
+    ],
+    "audience": "Anyone asked to sign in or confirm details"
   }
 ]
