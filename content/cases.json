@@ -9870,5 +9870,91 @@
       }
     ],
     "audience": "Bank customers and payment users"
+  },
+  {
+    "id": "SA-224",
+    "slug": "tradersfarm-org",
+    "title": "Automated profits, promised by nobody you can find.",
+    "short_title": "The trading platform",
+    "category": "Investment",
+    "technique": "High-return promise",
+    "kind": "capture",
+    "subject": "tradersfarm.org",
+    "summary": "tradersfarm.org presented itself as an investment or trading platform. Desenmascara rated it fraudulent (95/100) after AI-assisted analysis.",
+    "lesson": "Before investing, verify the firm in the relevant regulator register and treat guaranteed or effortless returns as a warning sign.",
+    "image": "tradersfarm-org.png",
+    "image_source": "https://desenmascara.me/screens/0fcbbda560c47f61.png",
+    "image_alt": "Archived capture of tradersfarm.org, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this firm authorised to take your money?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for tradersfarm.org, based on AI-assisted analysis. Its analysis says: “Our analysis rated tradersfarm.org fraudulent on 2026-11-27 at 03:38 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-11-27",
+    "checked_at": "2026-11-30",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/e723950d-6180-4a1d-b9ef-3abf1b925910"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-07-28 through Spaceship, Inc..",
+        "url": "https://lookup.icann.org/en/lookup?name=tradersfarm.org"
+      }
+    ],
+    "audience": "Retail investors"
+  },
+  {
+    "id": "SA-225",
+    "slug": "regalcapitalinvestment-click",
+    "title": "A crypto platform. A wallet you should not connect.",
+    "short_title": "The crypto earnings site",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
+    "kind": "capture",
+    "subject": "regalcapitalinvestment.click",
+    "summary": "Captured on 2026-11-27: regalcapitalinvestment.click, a crypto platform that Desenmascara's AI-assisted analysis rated fraudulent at 95/100.",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "regalcapitalinvestment-click.png",
+    "image_source": "https://desenmascara.me/screens/f9ea1bcf9d00aeb8.png",
+    "image_alt": "Archived capture of regalcapitalinvestment.click, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
+    "observations": [
+      "Promises returns that are unrealistic or guaranteed.",
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: hosted on an address where 10 of 13 domains people asked us about are flagged (77%)."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for regalcapitalinvestment.click, based on AI-assisted analysis. Its analysis says: “Our analysis rated regalcapitalinvestment.click fraudulent on 2026-11-27 at 03:14 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-11-27",
+    "checked_at": "2026-11-30",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/8e15f7af-5b0b-498f-9319-1aeaee618a49"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-11-25 through DYNADOT LLC.",
+        "url": "https://lookup.icann.org/en/lookup?name=regalcapitalinvestment.click"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
   }
 ]
