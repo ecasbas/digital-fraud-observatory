@@ -1,5 +1,144 @@
 [
   {
+    "id": "SA-223",
+    "slug": "goodguys-paid-expert-interview-work-login-phishing",
+    "title": "The $600 interview only wanted your work login.",
+    "short_title": "The fake paid expert interview",
+    "category": "Phishing",
+    "technique": "Paid-interview lures, fake Google and Okta sign-in, live code relay",
+    "kind": "incident",
+    "audience": "Employees who get invitations to paid interviews, studies or webinars, IT and security teams that run Google Workspace or Okta, and anyone who trusts an email because it came through a known platform",
+    "subject": "'GoodGuys' phishing campaign reported by Push Security, October–November 2026",
+    "summary": "According to Push Security, since 13 October 2026 a phishing campaign has invited people to paid expert interviews, feedback studies and webinars in the name of eight companies, including Google Cloud, Nvidia, Accenture, American Express and SpaceX. The invitation leads to a branded page that asks the visitor to 'Continue with Google', accepts only work email addresses, collects the password on a fake form and then shows whatever verification code or push prompt the attackers need. Push believes an operator replays each value against the real sign-in, and that the kit may have been built with an AI coding assistant.",
+    "lesson": "An invitation you never applied for that pays you to talk and first needs your work login is the tell. 'Continue with Google' or 'Sign in with Okta' must take you to the real sign-in page of Google or your company, not a form on the invitation's own website: check the address bar before typing a password. Never type a code or approve a push you did not start yourself, because here the code goes straight to someone logging in as you. For security teams: an email sent through a known platform (HireVue, SendGrid, Cvent) proves nothing about who wrote it, and phishing-resistant sign-in such as passkeys or security keys defeats a fake form that only relays codes.",
+    "claim": "A paid interview with a big brand, just validate your invitation",
+    "counterclaim": "A fake sign-in that relays your password and codes",
+    "observations": [
+      "The lures offer money for opinions: Push cites $600 for a 45-minute expert interview in Accenture's name and $500 for a 45-minute 'AI Experience & Feedback Study' in Nvidia's; the SpaceX version offers three months of 'Grok Heavy' and a 'SpaceX share' instead of cash.",
+      "The emails came through legitimate email and event services whose accounts or link tracking the attackers could use, Push says, including HireVue, SendGrid, Mandrill and Cvent; one intercepted invitation to a Google Cloud webinar was sent from a HireVue address.",
+      "Each brand gets its own subdomain on recruitment-sounding domains, such as nvidia.feedback-study[.]com or google.webinar-cloud[.]com; visitors first pass a captcha, then reach a page in the brand's colours that asks for name, email and phone and offers 'Continue with Google'.",
+      "The fake Google sign-in rejects Gmail, Yahoo and Outlook addresses with 'Enter a work email address': the campaign is after corporate accounts. It is not a proxy of the real page; the form itself sends the email and password to the attackers' server and then shows a 'Loading next step' bar.",
+      "From there the page can display wrong-password errors, a phone confirmation, SMS or Google Authenticator codes, a two-digit number to tap on the phone, and fake Okta sign-in and Okta Verify push screens. Push thinks an operator replays each value against the real Google or Okta sign-in; the victim finally sees 'Thank you for your application!'.",
+      "Every version of the kit carries hidden accessibility labels reading 'Sign-in simulation' and 'GoodGuys sign-in simulation'. Push reads them as a leftover from tricking an AI coding assistant past its safeguards; that is the researchers' inference, not a proven fact."
+    ],
+    "source_summary": "Push Security published a teardown of the campaign, which it calls GoodGuys, on 20 November 2026. It says the first captures date from 13 October 2026, lists eight impersonated brands (Accenture, American Express, Coca-Cola, Culver's, Google Cloud, Nvidia, SpaceX and Spotify), the lure amounts, the email and event services used to send the invitations, the landing and backend domains, and the step-by-step flow: captcha, branded page, fake Google sign-in limited to work addresses, credentials posted to an attacker server, and operator-driven prompts for codes and pushes, including fake Okta screens. Push says it thinks an operator replays the values against the real sign-in and that the 'sign-in simulation' labels suggest an AI coding assistant was tricked into building the kit. BleepingComputer reported the research on 26 November 2026, with the same brands, payouts, sending platforms and hedged AI attribution, and TechRadar followed on 27 November citing BleepingComputer. Push also describes a separate Coca-Cola interview lure that uses an Evilginx proxy against Google Ads accounts and says the same operator 'may be behind both', while noting that code and hosting differ.",
+    "limits": "This case rests on one security vendor's research and press reports of it; Push publishes no victim count and no total number of domains, and the attackers are unidentified. That an operator relays the stolen values in real time, and that an AI coding assistant helped build the kit, are Push's inferences, which it states as beliefs. The link with the Coca-Cola and Google Ads campaign is unconfirmed. Push says the attackers had access to accounts or link tracking on services such as HireVue, SendGrid, Mandrill and Cvent; it does not say how, and nothing suggests those companies were compromised as a whole. The impersonated brands (Accenture, American Express, Coca-Cola, Culver's, Google Cloud, Nvidia, SpaceX, Spotify) had nothing to do with the campaign; they are its bait. Push sells a product that blocks such pages, which it mentions in its report.",
+    "analysis_date": "2026-11-20",
+    "checked_at": "2026-11-30",
+    "assessment": "Documented campaign · security vendor research and press reporting",
+    "assessment_source": "Push Security; BleepingComputer; TechRadar",
+    "sources": [
+      {
+        "name": "Push Security",
+        "short": "Push Security",
+        "role": "Original teardown: brands, lures, sending platforms, domains, the fake sign-in flow, operator prompts and the 'sign-in simulation' labels · 20 November 2026",
+        "url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown"
+      },
+      {
+        "name": "BleepingComputer",
+        "short": "BleepingComputer",
+        "role": "Independent report on the research: the eight brands, payouts, HireVue and other sending services, work-email filtering and the hedged AI attribution · 26 November 2026",
+        "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/"
+      },
+      {
+        "name": "TechRadar (via BleepingComputer)",
+        "short": "TechRadar",
+        "role": "Follow-up coverage of the lure and the fake Google sign-in, citing BleepingComputer · 27 November 2026",
+        "url": "https://www.techradar.com/pro/security/dream-job-or-nightmare-scammers-use-fake-paid-experts-from-top-brands-to-steal-google-logins"
+      }
+    ],
+    "pathway": {
+      "heading": "How a paid interview turns into a hijacked work account",
+      "intro": "Nobody hacks a server. The victim is invited, signs in on a fake page and hands over the codes that protect the account. The control point is the sign-in.",
+      "steps": [
+        {
+          "label": "INVITE",
+          "title": "A paid interview from a big brand",
+          "text": "An email sent through a known platform offers $500–600 for an interview, study or webinar."
+        },
+        {
+          "label": "SIGN IN",
+          "title": "'Continue with Google' on their site",
+          "text": "A branded page asks for your work account on a form it hosts itself. A real Google or Okta sign-in never lives on the invitation's website.",
+          "warning": true
+        },
+        {
+          "label": "RELAY",
+          "title": "Your codes, their login",
+          "text": "The page asks for whatever code or push the real sign-in demands, which Push believes an operator replays to take over the account."
+        }
+      ],
+      "caption": "Documented public campaign, as described by Push Security and the press. No private record is reproduced here."
+    },
+    "es": {
+      "title": "La entrevista de 600 dólares solo quería tu cuenta del trabajo.",
+      "short_title": "La falsa entrevista de experto pagada",
+      "category": "Phishing",
+      "technique": "Señuelos de entrevista pagada, inicio de sesión falso de Google y Okta, reenvío de códigos en directo",
+      "subject": "Campaña de phishing «GoodGuys» documentada por Push Security, octubre–noviembre de 2026",
+      "summary": "Según Push Security, desde el 13 de octubre de 2026 una campaña de phishing invita a entrevistas de experto pagadas, estudios de opinión y webinars en nombre de ocho empresas, entre ellas Google Cloud, Nvidia, Accenture, American Express y SpaceX. La invitación lleva a una página con la imagen de la marca que pide «Continuar con Google», solo acepta correos de empresa, recoge la contraseña en un formulario falso y después muestra el código de verificación o la notificación que necesiten los atacantes. Push cree que un operador reenvía cada dato al inicio de sesión real y que el kit pudo construirse con un asistente de programación con IA.",
+      "lesson": "Una invitación que no has pedido, que te paga por opinar y que antes necesita tu cuenta del trabajo es la señal. «Continuar con Google» o «Iniciar sesión con Okta» tiene que llevarte a la página real de Google o de tu empresa, no a un formulario dentro de la web de la invitación: mira la barra de direcciones antes de escribir la contraseña. No escribas nunca un código ni aceptes una notificación que no hayas pedido tú, porque aquí el código va directo a alguien que está entrando como tú. Para los equipos de seguridad: que un correo llegue a través de una plataforma conocida (HireVue, SendGrid, Cvent) no dice nada de quién lo escribió, y un acceso resistente al phishing, como llaves de acceso o llaves de seguridad, neutraliza un formulario falso que solo reenvía códigos.",
+      "claim": "Una entrevista pagada con una gran marca, solo valida tu invitación",
+      "counterclaim": "Un inicio de sesión falso que reenvía tu contraseña y tus códigos",
+      "audience": "Empleados que reciben invitaciones a entrevistas, estudios o webinars pagados, equipos de IT y seguridad que usan Google Workspace u Okta, y cualquiera que se fíe de un correo porque llega desde una plataforma conocida",
+      "observations": [
+        "Los señuelos pagan por opinar: Push cita 600 dólares por una entrevista de experto de 45 minutos en nombre de Accenture y 500 dólares por un «AI Experience & Feedback Study» de 45 minutos en nombre de Nvidia; la versión de SpaceX ofrece tres meses de «Grok Heavy» y una «acción de SpaceX» en lugar de dinero.",
+        "Los correos se enviaron a través de servicios legítimos de correo y eventos cuyas cuentas o seguimiento de enlaces podían usar los atacantes, según Push, entre ellos HireVue, SendGrid, Mandrill y Cvent; una invitación interceptada a un webinar de Google Cloud salió de una dirección de HireVue.",
+        "Cada marca tiene su propio subdominio en dominios con nombres de selección de personal, como nvidia.feedback-study[.]com o google.webinar-cloud[.]com; el visitante pasa primero un captcha y después llega a una página con los colores de la marca que pide nombre, correo y teléfono y ofrece «Continuar con Google».",
+        "El falso inicio de sesión de Google rechaza direcciones de Gmail, Yahoo y Outlook con «Enter a work email address»: la campaña va a por cuentas de empresa. No es un proxy de la página real; el propio formulario envía el correo y la contraseña al servidor de los atacantes y después muestra una barra de «Loading next step».",
+        "A partir de ahí la página puede mostrar errores de contraseña, una confirmación del teléfono, códigos de SMS o de Google Authenticator, un número de dos cifras para pulsar en el móvil, y pantallas falsas de inicio de sesión y de notificación de Okta Verify. Push cree que un operador reenvía cada dato al inicio de sesión real de Google u Okta; al final la víctima ve «Thank you for your application!».",
+        "Todas las versiones del kit llevan etiquetas de accesibilidad ocultas que dicen «Sign-in simulation» y «GoodGuys sign-in simulation». Push las interpreta como un resto de haber engañado a un asistente de programación con IA para saltarse sus salvaguardas; es una deducción de los investigadores, no un hecho probado."
+      ],
+      "source_summary": "Push Security publicó el 20 de noviembre de 2026 un análisis de la campaña, que llama GoodGuys. Dice que las primeras capturas son del 13 de octubre de 2026 y detalla las ocho marcas suplantadas (Accenture, American Express, Coca-Cola, Culver's, Google Cloud, Nvidia, SpaceX y Spotify), los importes de los señuelos, los servicios de correo y eventos usados para enviar las invitaciones, los dominios de las páginas y del servidor, y el flujo paso a paso: captcha, página con la marca, falso inicio de sesión de Google limitado a direcciones de empresa, credenciales enviadas a un servidor de los atacantes y pantallas manejadas por un operador para pedir códigos y notificaciones, incluidas pantallas falsas de Okta. Push dice que cree que un operador reenvía los datos al inicio de sesión real y que las etiquetas de «sign-in simulation» apuntan a que se engañó a un asistente de programación con IA para construir el kit. BleepingComputer informó de la investigación el 26 de noviembre de 2026, con las mismas marcas, importes, plataformas de envío y la misma atribución prudente a la IA, y TechRadar la recogió el 27 de noviembre citando a BleepingComputer. Push describe además otro señuelo de entrevista en nombre de Coca-Cola que usa un proxy Evilginx contra cuentas de Google Ads y dice que el mismo operador «puede estar detrás de ambas», aunque señala que el código y el alojamiento son distintos.",
+      "limits": "Este caso se apoya en la investigación de una sola empresa de seguridad y en lo que la prensa publicó sobre ella; Push no da ninguna cifra de víctimas ni el número total de dominios, y los atacantes no están identificados. Que un operador reenvíe en directo los datos robados y que un asistente de programación con IA ayudara a construir el kit son deducciones de Push, que las presenta como creencias. El vínculo con la campaña de Coca-Cola y Google Ads no está confirmado. Push dice que los atacantes tenían acceso a cuentas o al seguimiento de enlaces en servicios como HireVue, SendGrid, Mandrill y Cvent; no explica cómo, y nada indica que esas empresas estuvieran comprometidas en su conjunto. Las marcas suplantadas (Accenture, American Express, Coca-Cola, Culver's, Google Cloud, Nvidia, SpaceX, Spotify) no tuvieron nada que ver con la campaña: son el cebo. Push vende un producto que bloquea este tipo de páginas, y lo menciona en su informe.",
+      "assessment": "Campaña documentada · investigación de una empresa de seguridad y prensa",
+      "assessment_source": "Push Security; BleepingComputer; TechRadar",
+      "sources": [
+        {
+          "name": "Push Security",
+          "short": "Push Security",
+          "role": "Análisis original: marcas, señuelos, plataformas de envío, dominios, el flujo del falso inicio de sesión, las pantallas del operador y las etiquetas de «sign-in simulation» · 20 de noviembre de 2026",
+          "url": "https://pushsecurity.com/blog/goodguys-phishing-campaign-teardown"
+        },
+        {
+          "name": "BleepingComputer",
+          "short": "BleepingComputer",
+          "role": "Información independiente sobre la investigación: las ocho marcas, los importes, HireVue y otros servicios de envío, el filtro de correos de empresa y la atribución prudente a la IA · 26 de noviembre de 2026",
+          "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/"
+        },
+        {
+          "name": "TechRadar (a partir de BleepingComputer)",
+          "short": "TechRadar",
+          "role": "Cobertura posterior del señuelo y del falso inicio de sesión de Google, citando a BleepingComputer · 27 de noviembre de 2026",
+          "url": "https://www.techradar.com/pro/security/dream-job-or-nightmare-scammers-use-fake-paid-experts-from-top-brands-to-steal-google-logins"
+        }
+      ],
+      "pathway": {
+        "heading": "Cómo una entrevista pagada acaba en una cuenta de empresa robada",
+        "intro": "Nadie ataca un servidor. A la víctima la invitan, inicia sesión en una página falsa y entrega los códigos que protegen su cuenta. El punto de control es el inicio de sesión.",
+        "steps": [
+          {
+            "label": "INVITAR",
+            "title": "Una entrevista pagada de una gran marca",
+            "text": "Un correo enviado desde una plataforma conocida ofrece 500–600 dólares por una entrevista, un estudio o un webinar."
+          },
+          {
+            "label": "ENTRAR",
+            "title": "«Continuar con Google» en su web",
+            "text": "Una página con la marca pide tu cuenta del trabajo en un formulario alojado por ella misma. Un inicio de sesión real de Google u Okta nunca está dentro de la web de la invitación.",
+            "warning": true
+          },
+          {
+            "label": "REENVIAR",
+            "title": "Tus códigos, su acceso",
+            "text": "La página pide el código o la notificación que exija el inicio de sesión real, y según Push un operador los reenvía para quedarse con la cuenta."
+          }
+        ],
+        "caption": "Campaña pública documentada, tal como la describen Push Security y la prensa. No se reproduce aquí ningún registro privado."
+      }
+    }
+  },
+  {
     "id": "SA-212",
     "slug": "one-phishing-kit-29-fake-banks-shared-routing-number",
     "title": "Twenty-nine banks, one phone number, one routing number. None of them exists.",
