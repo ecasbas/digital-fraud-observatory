@@ -9956,5 +9956,90 @@
       }
     ],
     "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-226",
+    "slug": "immediatebienestar-shop",
+    "title": "A trading desk with no regulator on record.",
+    "short_title": "The returns promise",
+    "category": "Investment",
+    "technique": "High-return promise",
+    "kind": "capture",
+    "subject": "immediatebienestar.shop",
+    "summary": "Desenmascara flagged immediatebienestar.shop as fraudulent (93/100). The site presented itself as an investment or trading platform.",
+    "lesson": "Before investing, verify the firm in the relevant regulator register and treat guaranteed or effortless returns as a warning sign.",
+    "image": "immediatebienestar-shop.png",
+    "image_source": "https://desenmascara.me/screens/7837f1f69b179b40.png",
+    "image_alt": "Archived capture of immediatebienestar.shop, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this firm authorised to take your money?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: hosted on an address where 12 of 12 domains people asked us about are flagged (100%).",
+      "The source report records: website status (checked on 27/11/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 93/100 for immediatebienestar.shop, based on AI-assisted analysis. 14 security vendors on VirusTotal independently flag the domain as malicious. Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-11-27",
+    "checked_at": "2026-12-01",
+    "assessment": "Fraudulent · 93/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/5c14c0b7-d228-40cb-a08b-e4016bc0f84d"
+      },
+      {
+        "name": "VirusTotal",
+        "short": "VirusTotal",
+        "role": "Independent corroboration: 14 security vendors flagged the domain as malicious (checked 2026-11-27).",
+        "url": "https://www.virustotal.com/gui/domain/immediatebienestar.shop"
+      }
+    ],
+    "audience": "Retail investors"
+  },
+  {
+    "id": "SA-227",
+    "slug": "vantages-market-com",
+    "title": "The coins are real. The platform is not verifiable.",
+    "short_title": "The crypto platform",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
+    "kind": "capture",
+    "subject": "vantages-market.com",
+    "summary": "An archived look at vantages-market.com, a crypto platform assessed as fraudulent by Desenmascara (AI-assisted analysis, 90/100).",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "vantages-market-com.png",
+    "image_source": "https://desenmascara.me/screens/5a4735595b367028.png",
+    "image_alt": "Archived capture of vantages-market.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: domain registered 2 days ago."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 90/100 for vantages-market.com, based on AI-assisted analysis. Its analysis says: “This is a newly created English-language investment and cryptocurrency platform presenting digital-asset, forex, and stock opportunities with account registration, deposits, and investment steps.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-11-30",
+    "checked_at": "2026-12-01",
+    "assessment": "Fraudulent · 90/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/1dc420a0-b7f3-4bdf-ac71-a0d1883547af"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-11-27 through DYNADOT LLC.",
+        "url": "https://lookup.icann.org/en/lookup?name=vantages-market.com"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
   }
 ]
