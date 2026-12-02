@@ -10246,5 +10246,83 @@
       }
     ],
     "audience": "Retail investors"
+  },
+  {
+    "id": "SA-231",
+    "slug": "netoptiontrades-pro",
+    "title": "A crypto platform. A wallet you should not connect.",
+    "short_title": "The crypto earnings site",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
+    "kind": "capture",
+    "subject": "netoptiontrades.pro",
+    "summary": "An archived look at netoptiontrades.pro, a crypto platform assessed as fraudulent by Desenmascara (AI-assisted analysis, 90/100).",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "netoptiontrades-pro.png",
+    "image_source": "https://desenmascara.me/screens/471977ee6a86f8b2.png",
+    "image_alt": "Archived capture of netoptiontrades.pro, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
+    "observations": [
+      "Promises returns that are unrealistic or guaranteed.",
+      "The source report records: fraud mechanism quoted verbatim from the page."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 90/100 for netoptiontrades.pro, based on AI-assisted analysis. Its analysis says: “This is an English-language investment and cryptocurrency trading page presenting forex services, account registration, deposits, referral commissions, and tiered returns.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-02",
+    "checked_at": "2026-12-02",
+    "assessment": "Fraudulent · 90/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/7b339640-6835-460d-b344-bfe9baa8edc2"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-232",
+    "slug": "primeemarkets-com",
+    "title": "A trading desk with no regulator on record.",
+    "short_title": "The returns promise",
+    "category": "Investment",
+    "technique": "High-return promise",
+    "kind": "capture",
+    "subject": "primeemarkets.com",
+    "summary": "primeemarkets.com presented itself as an investment or trading platform. Desenmascara rated it fraudulent (89/100) after AI-assisted analysis.",
+    "lesson": "Before investing, verify the firm in the relevant regulator register and treat guaranteed or effortless returns as a warning sign.",
+    "image": "primeemarkets-com.png",
+    "image_source": "https://desenmascara.me/screens/7dc0e9ab50960fb9.png",
+    "image_alt": "Archived capture of primeemarkets.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this firm authorised to take your money?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: domain registered 7 days ago."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 89/100 for primeemarkets.com, based on AI-assisted analysis. Its analysis says: “This is an English-language forex brokerage landing page presenting Prime Markets as a CFTC- and NFA-registered broker, with account-opening calls to action, APY and cashback promises, and MetaTrader 5/TradingView references.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-11-29",
+    "checked_at": "2026-12-02",
+    "assessment": "Fraudulent · 89/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/a39dfda6-7031-4b1c-8c56-610826bc17bd"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-11-21 through Realtime Register B.V..",
+        "url": "https://lookup.icann.org/en/lookup?name=primeemarkets.com"
+      }
+    ],
+    "audience": "Retail investors"
   }
 ]
