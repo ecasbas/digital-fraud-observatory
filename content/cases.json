@@ -10041,5 +10041,83 @@
       }
     ],
     "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-228",
+    "slug": "westfargobank-org",
+    "title": "A bank website. No bank you can verify.",
+    "short_title": "The banking portal",
+    "category": "Banking",
+    "technique": "Financial-service facade",
+    "kind": "capture",
+    "subject": "westfargobank.org",
+    "summary": "westfargobank.org presented itself as a bank or financial service. Desenmascara rated it fraudulent (95/100) after AI-assisted analysis.",
+    "lesson": "Use your bank's official app, domain or support channel before entering credentials or payment details, and check any new bank in the regulator's register.",
+    "image": "westfargobank-org.png",
+    "image_source": "https://desenmascara.me/screens/0d8b107075355e64.png",
+    "image_alt": "Archived capture of westfargobank.org, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this a bank any regulator has heard of?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for westfargobank.org, based on AI-assisted analysis. Its analysis says: “Our analysis rated westfargobank.org fraudulent on 2026-12-02 at 03:27 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-02",
+    "checked_at": "2026-12-02",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/6b786aec-6692-46a5-9ff6-9e459c6116f9"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-03-16 through DYNADOT LLC.",
+        "url": "https://lookup.icann.org/en/lookup?name=westfargobank.org"
+      }
+    ],
+    "audience": "Bank customers and payment users"
+  },
+  {
+    "id": "SA-229",
+    "slug": "aureviacapitalprime-digital",
+    "title": "A trading desk with no regulator on record.",
+    "short_title": "The returns promise",
+    "category": "Investment",
+    "technique": "High-return promise",
+    "kind": "capture",
+    "subject": "aureviacapitalprime.digital",
+    "summary": "Captured on 2026-12-01: aureviacapitalprime.digital, an investment or trading platform that Desenmascara's AI-assisted analysis rated fraudulent at 95/100.",
+    "lesson": "Before investing, verify the firm in the relevant regulator register and treat guaranteed or effortless returns as a warning sign.",
+    "image": "aureviacapitalprime-digital.png",
+    "image_source": "https://desenmascara.me/screens/ec67b6693a76c4e3.png",
+    "image_alt": "Archived capture of aureviacapitalprime.digital, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this firm authorised to take your money?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for aureviacapitalprime.digital, based on AI-assisted analysis. Its analysis says: “Our analysis rated aureviacapitalprime.digital fraudulent on 2026-12-01 at 03:21 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-01",
+    "checked_at": "2026-12-02",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/d7620ca9-bb21-48b5-a16b-3ec9afa38461"
+      }
+    ],
+    "audience": "Retail investors"
   }
 ]
