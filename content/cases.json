@@ -1,5 +1,132 @@
 [
   {
+    "id": "SA-230",
+    "slug": "themailer-ai-phishing-kit-rewrites-until-inbox",
+    "title": "The phishing email was rewritten by AI until your spam filter let it through.",
+    "short_title": "The phishing kit that rewrites itself past spam filters",
+    "category": "Phishing",
+    "technique": "AI-written, per-recipient phishing emails retested against spam filters",
+    "kind": "incident",
+    "audience": "Anyone who reads email, IT and email-security teams, people who give or follow anti-phishing training, and anyone who still judges an email by its spelling",
+    "subject": "'TheMailer' phishing kit reported by Varonis Threat Labs, November 2026",
+    "summary": "Varonis Threat Labs documented TheMailer, a self-hosted phishing kit sold on a cybercrime network since March 2026 for a lifetime licence of $3,000 to $6,000. The buyer plugs in their own key for commercial AI models (Varonis lists Claude, ChatGPT, Grok, Gemini, Mistral, DeepSeek and OpenRouter); the kit writes the lure, gives every recipient a different version, strips 'AI patterns', and sends test emails that it rewrites with AI until they stop landing in spam.",
+    "lesson": "Stop judging an email by its wording: a well-written, unique message is now the cheap default, not a sign of legitimacy. Judge what it asks you to do. An 'unusual activity' alert, an account statement, an invoice PDF or a request to call support should be checked by opening the app or typing the company's address yourself, never through the link, attachment or phone number in the message. For email teams: enforce SPF, DKIM and DMARC at reject, watch lookalike and newly registered domains, and follow links through the full redirect chain at click time, including hops through Google and other trusted domains.",
+    "claim": "Phishing is easy to spot: bad grammar, odd wording, the same email sent to everyone",
+    "counterclaim": "Every recipient gets a different, fluent email, retested until it reaches the inbox",
+    "observations": [
+      "Varonis says the kit is a self-hosted platform that looks like an ordinary email marketing tool; operators bring their own sending servers, proxies and target lists, and pay in cryptocurrency through an automated Telegram sales bot.",
+      "An AI module writes HTML emails from a short text description or from a real brand email; templates and subject lines are regenerated and rotated so that each victim receives a different version.",
+      "A template option is labelled 'Remove AI patterns (humanize text, pass detectors)', alongside one to replace spam-trigger words.",
+      "The 'Inbox Loop' sends a test email, checks via IMAP whether it was filtered as spam, and if so has the AI rewrite it and retries until it reaches the inbox; another module groups recipients by mailbox provider (Gmail, Microsoft, GMX, French ISPs, Yandex) and tailors the text to each one's filters.",
+      "Other features Varonis lists: links hidden behind redirects on Google domains, invoice PDFs with the victim's name in the filename and a different file hash each time, SVG redirects and calendar invites. Sample lures shown use Robinhood branding with an 'Unusual activity' alert and a 'call customer support' line, and the German customer-service sender of the hosting company IONOS.",
+      "Varonis says the kit's configuration page notes that Anthropic and OpenAI block requests from cloud IP ranges and tells operators to route traffic through SOCKS5 or residential proxies."
+    ],
+    "source_summary": "Varonis Threat Labs, in a blog post by senior security researcher Daniel Kelley published in November 2026, describes TheMailer as a self-hosted phishing platform advertised on a cybercrime network since March 2026, sold as a lifetime licence for between $3,000 and $6,000 depending on the deal and whether the AI modules are included. The platform connects, through the operator's own API key, to commercial models including Claude, ChatGPT, Grok, Gemini, Mistral, DeepSeek and OpenRouter, and uses them to write lures, regenerate a different version for each recipient, remove detectable AI writing, tailor text to each mailbox provider and, in its 'Inbox Loop', rewrite and resend test messages until they are no longer filtered as spam. Varonis says the sales thread has drawn more than 24,000 views and that the kit 'appears to have built a large customer base'; it shows a seller screenshot of a 24,829-email campaign and a target list of 145,133 addresses, almost all Japanese business and university domains. SC Media, reporting on 18 November 2026 from Dark Reading's coverage, summarised the kit as phishing-as-a-service that gives every recipient a unique email and uses language models to evade spam filters, sold for $3,000 to $6,000 in cryptocurrency, and noted that the success rate of these campaigns remains under investigation.",
+    "limits": "This case rests on one security vendor's research, based on the seller's own advertising and screenshots, and on trade-press summaries of it; Varonis does not say how it obtained the material. No confirmed victim, loss or success rate has been published: the 24,000 views measure interest, not sales, and the 24,829-email screenshot does not show how many reached an inbox. SC Media wrote that the kit reaches 'over 145,000 targets per campaign'; in Varonis's report that number is a target list shown in a screenshot, not an observed campaign. The Varonis post shows no visible publication date; the earliest dated coverage we read is 18 November 2026. Varonis closes its post by promoting its own product. Robinhood, IONOS and the AI providers named are impersonated or misused, not involved; no court has ruled on anything here, and the seller is unidentified.",
+    "analysis_date": "2026-11-18",
+    "checked_at": "2026-12-02",
+    "assessment": "Documented criminal tool · security-vendor research and trade press",
+    "assessment_source": "Varonis Threat Labs; SC Media",
+    "sources": [
+      {
+        "name": "Varonis Threat Labs",
+        "short": "Varonis",
+        "role": "Original research: how the kit uses AI at each step, the Inbox Loop, price, sales channel, sample lures and the hedged evidence of customers · November 2026",
+        "url": "https://www.varonis.com/blog/themailer-ai-phishing-kit"
+      },
+      {
+        "name": "SC Media",
+        "short": "SC Media",
+        "role": "Trade-press summary (from Dark Reading's reporting): per-recipient emails, spam-filter evasion, $3,000–6,000 price, success rate still under investigation · 18 November 2026",
+        "url": "https://www.scworld.com/brief/new-ai-powered-phishing-kit-automates-malicious-email-campaigns"
+      }
+    ],
+    "pathway": {
+      "heading": "How one kit gets a different, fluent email past your filter",
+      "intro": "The AI does not invent a new scam. It removes the clues people and filters used to rely on. The control point is you, at the moment the message asks for something.",
+      "steps": [
+        {
+          "label": "WRITE",
+          "title": "A different email for each person",
+          "text": "From a short prompt or a copied brand email, the AI writes the lure and regenerates it so no two recipients get the same text."
+        },
+        {
+          "label": "TEST",
+          "title": "Rewrite until it lands",
+          "text": "Test emails go to seed inboxes; anything that lands in spam is rewritten by the AI and resent until it gets through."
+        },
+        {
+          "label": "ASK",
+          "title": "'Unusual activity', call support, open the invoice",
+          "text": "The message asks you to click, call or open a file. Don't use what it gives you: open the app or type the company's address yourself.",
+          "warning": true
+        }
+      ],
+      "caption": "Documented criminal tool, as described by Varonis Threat Labs and the trade press. No private record is reproduced here."
+    },
+    "es": {
+      "title": "La IA reescribió el correo de phishing hasta que tu filtro de spam lo dejó pasar.",
+      "short_title": "El kit de phishing que se reescribe hasta esquivar el filtro",
+      "category": "Phishing",
+      "technique": "Correos de phishing escritos con IA, distintos para cada destinatario y reprobados contra los filtros de spam",
+      "subject": "Kit de phishing «TheMailer» documentado por Varonis Threat Labs, noviembre de 2026",
+      "summary": "Varonis Threat Labs ha documentado TheMailer, un kit de phishing autoalojado que se vende en una red de cibercrimen desde marzo de 2026 por una licencia de por vida de entre 3.000 y 6.000 dólares. El comprador conecta su propia clave de modelos de IA comerciales (Varonis cita Claude, ChatGPT, Grok, Gemini, Mistral, DeepSeek y OpenRouter); el kit redacta el señuelo, da a cada destinatario una versión distinta, elimina los «patrones de IA» y envía correos de prueba que la IA reescribe hasta que dejan de caer en spam.",
+      "lesson": "Deja de juzgar un correo por cómo está escrito: un mensaje bien redactado y único es ya lo barato y lo normal, no una señal de que sea legítimo. Juzga lo que te pide. Un aviso de «actividad inusual», un extracto, una factura en PDF o una petición de llamar a soporte se comprueban abriendo la app o escribiendo tú la dirección de la empresa, nunca con el enlace, el adjunto o el teléfono del mensaje. Para los equipos de correo: SPF, DKIM y DMARC en «reject», vigilancia de dominios parecidos y recién registrados, y seguir los enlaces por toda la cadena de redirecciones en el momento del clic, también los saltos por Google y otros dominios de confianza.",
+      "claim": "El phishing se nota: faltas de ortografía, frases raras, el mismo correo para todos",
+      "counterclaim": "Cada destinatario recibe un correo distinto y bien escrito, reprobado hasta llegar a la bandeja de entrada",
+      "audience": "Cualquiera que lea correo, equipos de TI y de seguridad del correo, quien imparte o recibe formación contra el phishing, y quien todavía juzga un correo por su ortografía",
+      "observations": [
+        "Según Varonis, el kit es una plataforma autoalojada con aspecto de herramienta normal de email marketing; los operadores ponen sus propios servidores de envío, proxies y listas de objetivos, y pagan en criptomonedas a través de un bot de ventas automático en Telegram.",
+        "Un módulo de IA redacta correos HTML a partir de una breve descripción o de un correo real de una marca; las plantillas y los asuntos se regeneran y rotan para que cada víctima reciba una versión distinta.",
+        "Una opción de las plantillas se llama «Remove AI patterns (humanize text, pass detectors)» («eliminar patrones de IA: humanizar el texto, pasar los detectores»), junto a otra para sustituir las palabras que disparan el spam.",
+        "El «Inbox Loop» envía un correo de prueba, comprueba por IMAP si ha caído en spam y, si es así, hace que la IA lo reescriba y lo reintenta hasta que llega a la bandeja de entrada; otro módulo agrupa a los destinatarios por proveedor de correo (Gmail, Microsoft, GMX, proveedores franceses, Yandex) y adapta el texto a los filtros de cada uno.",
+        "Otras funciones que enumera Varonis: enlaces ocultos tras redirecciones en dominios de Google, facturas en PDF con el nombre de la víctima en el archivo y un hash distinto cada vez, redirecciones en SVG e invitaciones de calendario. Los señuelos de ejemplo usan la marca Robinhood con un aviso de «Unusual activity» y una frase para «llamar a atención al cliente», y el remitente de atención al cliente en alemán de la empresa de hosting IONOS.",
+        "Varonis dice que la página de configuración del kit advierte de que Anthropic y OpenAI bloquean las peticiones desde rangos de IP de la nube, e indica a los operadores que pasen el tráfico por proxies SOCKS5 o residenciales."
+      ],
+      "source_summary": "Varonis Threat Labs, en un artículo de su investigador sénior Daniel Kelley publicado en noviembre de 2026, describe TheMailer como una plataforma de phishing autoalojada que se anuncia en una red de cibercrimen desde marzo de 2026 y se vende como licencia de por vida por entre 3.000 y 6.000 dólares, según el trato y según incluya o no los módulos de IA. La plataforma se conecta, con la clave de API del propio operador, a modelos comerciales como Claude, ChatGPT, Grok, Gemini, Mistral, DeepSeek y OpenRouter, y los usa para redactar señuelos, generar una versión distinta para cada destinatario, eliminar la escritura detectable como IA, adaptar el texto a cada proveedor de correo y, en su «Inbox Loop», reescribir y reenviar correos de prueba hasta que el filtro de spam deja de bloquearlos. Varonis dice que el hilo de venta supera las 24.000 visitas y que el kit «parece haber logrado una amplia base de clientes»; muestra una captura del vendedor con una campaña de 24.829 correos y una lista de 145.133 direcciones, casi todas de empresas y universidades japonesas. SC Media, el 18 de noviembre de 2026 y a partir de la información de Dark Reading, lo resumió como phishing como servicio que da a cada destinatario un correo único y usa modelos de lenguaje para esquivar los filtros de spam, vendido por entre 3.000 y 6.000 dólares en criptomonedas, y señaló que la tasa de éxito de estas campañas sigue bajo investigación.",
+      "limits": "Este caso se apoya en la investigación de un único proveedor de seguridad, basada en la publicidad y las capturas del propio vendedor, y en resúmenes de la prensa especializada; Varonis no explica cómo obtuvo ese material. No se ha publicado ninguna víctima, pérdida ni tasa de éxito confirmada: las 24.000 visitas miden interés, no ventas, y la captura de 24.829 correos no muestra cuántos llegaron a la bandeja de entrada. SC Media escribió que el kit alcanza «más de 145.000 objetivos por campaña»; en el informe de Varonis esa cifra es una lista de objetivos que aparece en una captura, no una campaña observada. El artículo de Varonis no muestra fecha de publicación visible; la cobertura fechada más antigua que hemos leído es del 18 de noviembre de 2026. Varonis cierra su artículo promocionando su propio producto. Robinhood, IONOS y los proveedores de IA citados son suplantados o usados indebidamente, no partícipes; ningún tribunal se ha pronunciado y el vendedor no está identificado.",
+      "assessment": "Herramienta criminal documentada · investigación de un proveedor de seguridad y prensa especializada",
+      "assessment_source": "Varonis Threat Labs; SC Media",
+      "sources": [
+        {
+          "name": "Varonis Threat Labs",
+          "short": "Varonis",
+          "role": "Investigación original: cómo usa el kit la IA en cada paso, el Inbox Loop, precio, canal de venta, señuelos de ejemplo y los indicios, con cautelas, de su base de clientes · noviembre de 2026",
+          "url": "https://www.varonis.com/blog/themailer-ai-phishing-kit"
+        },
+        {
+          "name": "SC Media",
+          "short": "SC Media",
+          "role": "Resumen de prensa especializada (a partir de Dark Reading): correos distintos por destinatario, evasión de filtros de spam, precio de 3.000–6.000 dólares, tasa de éxito aún bajo investigación · 18 de noviembre de 2026",
+          "url": "https://www.scworld.com/brief/new-ai-powered-phishing-kit-automates-malicious-email-campaigns"
+        }
+      ],
+      "pathway": {
+        "heading": "Cómo un kit cuela por tu filtro un correo distinto y bien escrito",
+        "intro": "La IA no inventa una estafa nueva. Borra las pistas en las que confiaban las personas y los filtros. El punto de control eres tú, en el momento en que el mensaje te pide algo.",
+        "steps": [
+          {
+            "label": "REDACTAR",
+            "title": "Un correo distinto para cada persona",
+            "text": "A partir de una breve instrucción o de un correo copiado a una marca, la IA redacta el señuelo y lo regenera para que no haya dos destinatarios con el mismo texto."
+          },
+          {
+            "label": "PROBAR",
+            "title": "Reescribir hasta que entre",
+            "text": "Los correos de prueba van a buzones de control; lo que cae en spam la IA lo reescribe y lo reenvía hasta que pasa."
+          },
+          {
+            "label": "PEDIR",
+            "title": "«Actividad inusual», llame a soporte, abra la factura",
+            "text": "El mensaje te pide pulsar, llamar o abrir un archivo. No uses lo que te da: abre la app o escribe tú la dirección de la empresa.",
+            "warning": true
+          }
+        ],
+        "caption": "Herramienta criminal documentada, tal como la describen Varonis Threat Labs y la prensa especializada. No se reproduce aquí ningún registro privado."
+      }
+    }
+  },
+  {
     "id": "SA-223",
     "slug": "goodguys-paid-expert-interview-work-login-phishing",
     "title": "The $600 interview only wanted your work login.",
