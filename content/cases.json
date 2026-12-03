@@ -10324,5 +10324,103 @@
       }
     ],
     "audience": "Retail investors"
+  },
+  {
+    "id": "SA-233",
+    "slug": "mammutshop-top",
+    "title": "A familiar storefront. An unknown seller.",
+    "short_title": "The discount shop",
+    "category": "Shopping",
+    "technique": "Deceptive storefront",
+    "kind": "capture",
+    "subject": "mammutshop.top",
+    "summary": "Captured on 2026-12-02: mammutshop.top, an online shop that Desenmascara's AI-assisted analysis rated fraudulent at 100/100.",
+    "lesson": "Check who operates a shop before trusting its sale. A famous brand and a deep discount prove nothing about who takes your money.",
+    "image": "mammutshop-top.png",
+    "image_source": "https://desenmascara.me/screens/212b908ea027669e.png",
+    "image_alt": "Archived capture of mammutshop.top, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who operates this shop?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: website status (checked on 02/12/2026): active: it was serving content.",
+      "The source report records: domain registered 10 days ago."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 100/100 for mammutshop.top, based on AI-assisted analysis. Its analysis says: “This is an English-language ecommerce storefront presenting itself as Mammut, a mountain-sports apparel and equipment brand, with Mammut branding, product categories, and a Black Friday catalog.” 6 security vendors on VirusTotal independently flag the domain as malicious. Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-02",
+    "checked_at": "2026-12-03",
+    "assessment": "Fraudulent · 100/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/caba116f-b9ab-438f-9719-6f8af6edb0d4"
+      },
+      {
+        "name": "VirusTotal",
+        "short": "VirusTotal",
+        "role": "Independent corroboration: 6 security vendors flagged the domain as malicious (checked 2026-12-03).",
+        "url": "https://www.virustotal.com/gui/domain/mammutshop.top"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-11-22 through West263 International Limited.",
+        "url": "https://lookup.icann.org/en/lookup?name=mammutshop.top"
+      }
+    ],
+    "audience": "Online shoppers"
+  },
+  {
+    "id": "SA-234",
+    "slug": "nestle888malaysia-com",
+    "title": "A bank website. No bank you can verify.",
+    "short_title": "The banking portal",
+    "category": "Banking",
+    "technique": "Financial-service facade",
+    "kind": "capture",
+    "subject": "nestle888malaysia.com",
+    "summary": "Desenmascara flagged nestle888malaysia.com as fraudulent (90/100). The site presented itself as a bank or financial service.",
+    "lesson": "Use your bank's official app, domain or support channel before entering credentials or payment details, and check any new bank in the regulator's register.",
+    "image": "nestle888malaysia-com.png",
+    "image_source": "https://desenmascara.me/screens/dfe92aa55ca38009.png",
+    "image_alt": "Archived capture of nestle888malaysia.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this a bank any regulator has heard of?",
+    "observations": [
+      "The source report records: promotes online gambling (a casino or betting site, or a page packed with betting ads). Many are unlicensed: do not deposit before checking with your gambling regulator.",
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: website status (checked on 02/12/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 90/100 for nestle888malaysia.com, based on AI-assisted analysis. Its analysis says: “This is a Malay/English online gambling casino page branded Nestle888, displaying slots, live casino, sports, 4D lottery, login/register controls, and deposit and withdrawal methods.” 3 security vendors on VirusTotal independently flag the domain as malicious. Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-02",
+    "checked_at": "2026-12-03",
+    "assessment": "Fraudulent · 90/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/a9100b8c-e461-49ce-a6d0-9d7049edd077"
+      },
+      {
+        "name": "VirusTotal",
+        "short": "VirusTotal",
+        "role": "Independent corroboration: 3 security vendors flagged the domain as malicious (checked 2026-12-03).",
+        "url": "https://www.virustotal.com/gui/domain/nestle888malaysia.com"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-11-27 through GoDaddy.com, LLC.",
+        "url": "https://lookup.icann.org/en/lookup?name=nestle888malaysia.com"
+      }
+    ],
+    "audience": "Bank customers and payment users"
   }
 ]
