@@ -10422,5 +10422,85 @@
       }
     ],
     "audience": "Bank customers and payment users"
+  },
+  {
+    "id": "SA-235",
+    "slug": "swarovski-sale-top",
+    "title": "Deep discounts from a shop with no known owner.",
+    "short_title": "The bargain store",
+    "category": "Shopping",
+    "technique": "Deceptive storefront",
+    "kind": "capture",
+    "subject": "swarovski-sale.top",
+    "summary": "An archived look at swarovski-sale.top, an online shop assessed as fraudulent by Desenmascara (AI-assisted analysis, 100/100).",
+    "lesson": "Check who operates a shop before trusting its sale. A famous brand and a deep discount prove nothing about who takes your money.",
+    "image": "swarovski-sale-top.png",
+    "image_source": "https://desenmascara.me/screens/679f4be72faec705.png",
+    "image_alt": "Archived capture of swarovski-sale.top, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who operates this shop?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: website status (checked on 02/12/2026): active: it was serving content.",
+      "The source report records: domain registered 4 days ago."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 100/100 for swarovski-sale.top, based on AI-assisted analysis. Its analysis says: “This is an English-language ecommerce storefront impersonating Swarovski, using the Swarovski name, branding, product catalog, and “Since 1895” corporate history on swarovski-sale.top.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-02",
+    "checked_at": "2026-12-04",
+    "assessment": "Fraudulent · 100/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/cca76a76-4f9f-4e57-992e-d27a6f2d632c"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-11-28 through West263 International Limited.",
+        "url": "https://lookup.icann.org/en/lookup?name=swarovski-sale.top"
+      }
+    ],
+    "audience": "Online shoppers"
+  },
+  {
+    "id": "SA-236",
+    "slug": "trustp-live",
+    "title": "The coins are real. The platform is not verifiable.",
+    "short_title": "The crypto platform",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
+    "kind": "capture",
+    "subject": "trustp.live",
+    "summary": "trustp.live presented itself as a crypto platform. Desenmascara rated it fraudulent (95/100) after AI-assisted analysis.",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "trustp-live.png",
+    "image_source": "https://desenmascara.me/screens/980ae97a53a196c2.png",
+    "image_alt": "Archived capture of trustp.live, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: suspicious TLD (.live)."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for trustp.live, based on AI-assisted analysis. Its analysis says: “Our analysis rated trustp.live fraudulent on 2026-12-03 at 03:32 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-03",
+    "checked_at": "2026-12-04",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/49e02972-6f7d-43f2-b121-68bf5806f02f"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
   }
 ]
