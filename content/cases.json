@@ -1,5 +1,144 @@
 [
   {
+    "id": "SA-237",
+    "slug": "fake-european-vc-crypto-collateral-startup-founders",
+    "title": "The investor asked you to prove you have money. That was the whole scam.",
+    "short_title": "The fake European VC and the crypto collateral",
+    "category": "Investment",
+    "technique": "Fake venture-capital firm, months of negotiation, crypto 'proof of funds'",
+    "kind": "incident",
+    "audience": "Startup founders and CFOs raising money, accelerators and conference organisers, and anyone asked to 'validate' crypto funds for a counterparty",
+    "subject": "FBI warning on criminals posing as European venture capitalists to target US startups, December 2026",
+    "summary": "The FBI warns that criminals posing as European venture capitalists pick US tech startups from investment websites and conferences, negotiate for months with NDAs, letters of intent or convertible notes, invite founders to Amsterdam or Barcelona to close, and then ask the startup to prove crypto collateral of at least 10% of the investment. The 'validation' means handing over private keys, sending crypto to the criminals' wallet or connecting a wallet to a malicious site; the accounts are emptied and the 'investors' disappear.",
+    "lesson": "In a real funding round the investor proves it has the money, not you. Treat any request to show, escrow, 'validate' or prepay interest in crypto as the end of the conversation, and never share private keys or connect a wallet to a site an investor sends. Before any trip or signature, verify the fund through third parties: who really runs it, which deals it has done, whether its domain is the real firm's or a look-alike with a few letters changed or an unusual extension. A polished email, real-looking letterhead and months of paperwork prove nothing; that is what the scheme is built on.",
+    "claim": "A European fund wants to invest; this collateral check is standard in Europe",
+    "counterclaim": "Investors prove funds; a startup is never asked to",
+    "observations": [
+      "Targets are chosen from public information on investment websites and at investment conferences, and approached by unsolicited email that the FBI describes as detailed and appropriate for a venture capitalist.",
+      "Negotiations can last several months, and the parties sign non-disclosure agreements, contracts, letters of intent or convertible notes, which makes the deal feel real.",
+      "Founders are asked to travel to a European city to finalise terms; the FBI names Amsterdam and Barcelona.",
+      "The 'investors' then ask the startup to validate cryptocurrency collateral worth at least 10% of the investment, presented as setting up escrow, proving liquidity to pay interest, or paying loan interest or a commission upfront.",
+      "Validation means giving private keys, transferring crypto to a wallet the criminals control, or connecting a wallet to a malicious site; the FBI also mentions wallet addresses with false markings added to the end. After the theft the criminals stop all communication.",
+      "The fake firms' websites show invented partnerships and awards, machine-generated biographies and generic text, on look-alike domains: a large firm's name with a few letters changed, or an extension other than .com, .org or .net."
+    ],
+    "source_summary": "On 1 December 2026 the FBI's Internet Crime Complaint Center published public service announcement I-120126-PSA, 'Investment Fraud Scheme Involving Cryptocurrency and Travel to Europe'. It describes criminals posing as European venture capitalists who target US technology startups using public information from investment websites and conferences, negotiate for months with NDAs, contracts, letters of intent or convertible notes, ask victims to meet in Amsterdam or Barcelona, and request validation of crypto collateral of at least 10% of the investment, by private keys, transfer to a wallet they control or connection to a malicious site, before ceasing contact. Its indicators include proof-of-funds requests aimed at the startup, look-alike domains and claims that the process is 'just the way it is done' in Europe. The Record (1 December) and Bitcoin Magazine (2 December) reported the warning; neither adds victim counts or loss figures, and the FBI notice gives none.",
+    "limits": "This case rests on a single primary source, the FBI's public service announcement; the press coverage read here restates it and adds no independent victims, interviews or figures. The FBI does not say how many startups were targeted or how much was stolen, and figures circulating next to the story (such as $11.37 billion) are total crypto-fraud losses for 2025, not losses from this scheme. No court has ruled and no perpetrators are identified. Real venture-capital firms whose names may be copied in look-alike domains are victims of impersonation, not participants, and nothing here suggests that legitimate investors in Amsterdam or Barcelona are involved.",
+    "analysis_date": "2026-12-01",
+    "checked_at": "2026-12-04",
+    "assessment": "Documented fraud pattern · law-enforcement public warning",
+    "assessment_source": "FBI Internet Crime Complaint Center (IC3); The Record; Bitcoin Magazine",
+    "sources": [
+      {
+        "name": "FBI Internet Crime Complaint Center (IC3), PSA I-120126-PSA",
+        "short": "FBI IC3",
+        "role": "The warning itself: how targets are chosen, the months of paperwork, Amsterdam and Barcelona, the 10% crypto collateral, the theft methods, indicators and advice · 1 December 2026",
+        "url": "https://www.ic3.gov/PSA/2026/PSA261201"
+      },
+      {
+        "name": "The Record (Recorded Future News)",
+        "short": "The Record",
+        "role": "Report on the FBI warning to startup founders, including the collateral 'validation' and the advice that proof of funds should come from investors · 1 December 2026",
+        "url": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning"
+      },
+      {
+        "name": "Bitcoin Magazine",
+        "short": "Bitcoin Magazine",
+        "role": "Coverage of the notice's indicators: generated biographies, look-alike domains and altered wallet addresses · 2 December 2026",
+        "url": "https://bitcoinmagazine.com/news/fbi-fake-european-investors-startups"
+      }
+    ],
+    "pathway": {
+      "heading": "How a funding round becomes a crypto theft",
+      "intro": "Nothing is stolen for months. The scheme builds a believable deal first, then turns the usual direction of proof upside down. The control point is the moment the startup is asked to prove funds.",
+      "steps": [
+        {
+          "label": "COURT",
+          "title": "A fund that seems real",
+          "text": "Unsolicited email, a polished website, months of NDAs, letters of intent or convertible notes, and a meeting in Amsterdam or Barcelona."
+        },
+        {
+          "label": "FLIP",
+          "title": "'Prove your collateral'",
+          "text": "The startup is asked to validate crypto worth at least 10% of the investment. Investors prove funds; a startup never has to. Stop here.",
+          "warning": true
+        },
+        {
+          "label": "DRAIN",
+          "title": "Keys, wallet, malicious site",
+          "text": "Private keys, a transfer to the criminals' wallet or a wallet connected to their site; the accounts are emptied and contact stops."
+        }
+      ],
+      "caption": "Pattern described in a public FBI warning. No private record is reproduced here."
+    },
+    "es": {
+      "title": "El inversor te pidió que demostraras que tenías dinero. Esa era toda la estafa.",
+      "short_title": "El falso fondo europeo y la garantía en cripto",
+      "category": "Inversión",
+      "technique": "Falso fondo de capital riesgo, meses de negociación y «prueba de fondos» en cripto",
+      "subject": "Aviso del FBI sobre delincuentes que se hacen pasar por inversores de capital riesgo europeos para atacar a startups de EE. UU., diciembre de 2026",
+      "summary": "El FBI advierte de que delincuentes que se hacen pasar por inversores de capital riesgo europeos eligen startups tecnológicas de EE. UU. a partir de webs de inversión y congresos, negocian durante meses con acuerdos de confidencialidad, cartas de intenciones o notas convertibles, invitan a los fundadores a Ámsterdam o Barcelona para cerrar el trato y después piden a la startup que demuestre una garantía en criptomonedas de al menos el 10 % de la inversión. Esa «validación» consiste en entregar las claves privadas, enviar las criptomonedas a una cartera de los delincuentes o conectar la cartera a una web maliciosa; vacían las cuentas y los «inversores» desaparecen.",
+      "lesson": "En una ronda de verdad es el inversor quien demuestra que tiene el dinero, no tú. Cualquier petición de enseñar, depositar en garantía, «validar» o pagar intereses por adelantado en cripto debe cerrar la conversación, y nunca compartas claves privadas ni conectes una cartera a una web que te mande un inversor. Antes de viajar o firmar, verifica el fondo con terceros: quién lo dirige de verdad, qué operaciones ha hecho y si su dominio es el de la firma real o una imitación con un par de letras cambiadas o una extensión rara. Un correo cuidado, un membrete creíble y meses de papeleo no prueban nada: es justo sobre lo que se construye el engaño.",
+      "claim": "Un fondo europeo quiere invertir; esta comprobación de garantías es lo normal en Europa",
+      "counterclaim": "El inversor demuestra sus fondos; a una startup nunca se le pide",
+      "audience": "Fundadores y directores financieros de startups que buscan inversión, aceleradoras y organizadores de congresos, y cualquiera a quien le pidan «validar» fondos en cripto ante una contraparte",
+      "observations": [
+        "Las víctimas se eligen con información pública de webs de inversión y congresos del sector, y se las contacta con correos no solicitados que el FBI describe como detallados y propios de un inversor de capital riesgo.",
+        "La negociación puede durar varios meses, y las partes firman acuerdos de confidencialidad, contratos, cartas de intenciones o notas convertibles, lo que hace que el trato parezca real.",
+        "Se pide a los fundadores que viajen a una ciudad europea para cerrar las condiciones; el FBI cita Ámsterdam y Barcelona.",
+        "Después, los «inversores» piden a la startup que valide una garantía en criptomonedas de al menos el 10 % de la inversión, presentada como apertura de una cuenta de depósito en garantía, prueba de liquidez para pagar intereses o pago adelantado de intereses o de una comisión.",
+        "Validar significa entregar las claves privadas, transferir las criptomonedas a una cartera que controlan los delincuentes o conectar la cartera a una web maliciosa; el FBI también menciona direcciones de cartera con marcas falsas añadidas al final. Tras el robo, los delincuentes cortan toda comunicación.",
+        "Las webs de los falsos fondos muestran alianzas y premios inventados, biografías generadas automáticamente y texto genérico, en dominios que imitan a otros: el nombre de una gran firma con un par de letras cambiadas o una extensión distinta de .com, .org o .net."
+      ],
+      "source_summary": "El 1 de diciembre de 2026 el Internet Crime Complaint Center del FBI publicó el aviso público I-120126-PSA, «Investment Fraud Scheme Involving Cryptocurrency and Travel to Europe». Describe a delincuentes que se hacen pasar por inversores de capital riesgo europeos y atacan a startups tecnológicas de EE. UU. usando información pública de webs y congresos de inversión, negocian durante meses con acuerdos de confidencialidad, contratos, cartas de intenciones o notas convertibles, citan a las víctimas en Ámsterdam o Barcelona y piden validar una garantía en cripto de al menos el 10 % de la inversión —con las claves privadas, una transferencia a una cartera suya o la conexión a una web maliciosa— antes de dejar de responder. Entre los indicios que señala están las peticiones de prueba de fondos dirigidas a la startup, los dominios que imitan a otros y el argumento de que el proceso es «así como se hace» en Europa. The Record (1 de diciembre) y Bitcoin Magazine (2 de diciembre) informaron del aviso; ninguno aporta número de víctimas ni pérdidas, y el FBI tampoco las da.",
+      "limits": "Este caso se apoya en una única fuente primaria, el aviso público del FBI; la cobertura de prensa consultada lo reproduce y no aporta víctimas, entrevistas ni cifras propias. El FBI no dice cuántas startups han sido atacadas ni cuánto se ha robado, y las cifras que circulan junto a la noticia (como los 11.370 millones de dólares) son las pérdidas totales por fraude con cripto en 2025, no las de este esquema. Ningún tribunal se ha pronunciado y no hay autores identificados. Las firmas de capital riesgo reales cuyo nombre se copie en dominios falsos son víctimas de suplantación, no partícipes, y nada indica que estén implicados inversores legítimos de Ámsterdam o Barcelona.",
+      "assessment": "Patrón de fraude documentado · aviso público de las fuerzas de seguridad",
+      "assessment_source": "Internet Crime Complaint Center del FBI (IC3); The Record; Bitcoin Magazine",
+      "sources": [
+        {
+          "name": "Internet Crime Complaint Center del FBI (IC3), aviso I-120126-PSA",
+          "short": "FBI IC3",
+          "role": "El propio aviso: cómo se elige a las víctimas, los meses de papeleo, Ámsterdam y Barcelona, la garantía del 10 % en cripto, los métodos de robo, los indicios y los consejos · 1 de diciembre de 2026",
+          "url": "https://www.ic3.gov/PSA/2026/PSA261201"
+        },
+        {
+          "name": "The Record (Recorded Future News)",
+          "short": "The Record",
+          "role": "Información sobre el aviso del FBI a fundadores de startups, con la «validación» de la garantía y el consejo de que la prueba de fondos la aporte el inversor · 1 de diciembre de 2026",
+          "url": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning"
+        },
+        {
+          "name": "Bitcoin Magazine",
+          "short": "Bitcoin Magazine",
+          "role": "Cobertura de los indicios del aviso: biografías generadas, dominios que imitan a otros y direcciones de cartera alteradas · 2 de diciembre de 2026",
+          "url": "https://bitcoinmagazine.com/news/fbi-fake-european-investors-startups"
+        }
+      ],
+      "pathway": {
+        "heading": "Cómo una ronda de financiación acaba en un robo de cripto",
+        "intro": "Durante meses no se roba nada. El esquema primero construye un trato creíble y luego le da la vuelta a quién tiene que demostrar qué. El punto de control es el momento en que se pide a la startup que pruebe sus fondos.",
+        "steps": [
+          {
+            "label": "CORTEJAR",
+            "title": "Un fondo que parece real",
+            "text": "Correo no solicitado, una web cuidada, meses de acuerdos de confidencialidad, cartas de intenciones o notas convertibles, y una reunión en Ámsterdam o Barcelona."
+          },
+          {
+            "label": "INVERTIR",
+            "title": "«Demuestra tu garantía»",
+            "text": "Se pide a la startup validar cripto por al menos el 10 % de la inversión. El inversor demuestra sus fondos; una startup nunca tiene que hacerlo. Para aquí.",
+            "warning": true
+          },
+          {
+            "label": "VACIAR",
+            "title": "Claves, cartera, web maliciosa",
+            "text": "Claves privadas, una transferencia a la cartera de los delincuentes o una cartera conectada a su web; vacían las cuentas y dejan de responder."
+          }
+        ],
+        "caption": "Patrón descrito en un aviso público del FBI. No se reproduce aquí ningún registro privado."
+      }
+    }
+  },
+  {
     "id": "SA-230",
     "slug": "themailer-ai-phishing-kit-rewrites-until-inbox",
     "title": "The phishing email was rewritten by AI until your spam filter let it through.",
