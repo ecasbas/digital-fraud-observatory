@@ -10904,5 +10904,85 @@
       }
     ],
     "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-244",
+    "slug": "nestledown-shop",
+    "title": "Deep discounts from a shop with no known owner.",
+    "short_title": "The bargain store",
+    "category": "Shopping",
+    "technique": "Deceptive storefront",
+    "kind": "capture",
+    "subject": "nestledown.shop",
+    "summary": "nestledown.shop presented itself as an online shop. Desenmascara rated it fraudulent (95/100) after AI-assisted analysis.",
+    "lesson": "Check who operates a shop before trusting its sale. A famous brand and a deep discount prove nothing about who takes your money.",
+    "image": "nestledown-shop.png",
+    "image_source": "https://desenmascara.me/screens/a1283354f8945987.png",
+    "image_alt": "Archived capture of nestledown.shop, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who operates this shop?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: website status (checked on 06/12/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for nestledown.shop, based on AI-assisted analysis. Its analysis says: “Our analysis rated nestledown.shop fraudulent on 2026-12-06 at 07:43 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-06",
+    "checked_at": "2026-12-06",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/d0c7612e-5324-4b6e-96fe-4a7616078f24"
+      }
+    ],
+    "audience": "Online shoppers"
+  },
+  {
+    "id": "SA-245",
+    "slug": "rimacaiwealth-xyz",
+    "title": "Automated profits, promised by nobody you can find.",
+    "short_title": "The trading platform",
+    "category": "Investment",
+    "technique": "High-return promise",
+    "kind": "capture",
+    "subject": "rimacaiwealth.xyz",
+    "summary": "Captured on 2026-12-06: rimacaiwealth.xyz, an investment or trading platform that Desenmascara's AI-assisted analysis rated fraudulent at 95/100.",
+    "lesson": "Before investing, verify the firm in the relevant regulator register and treat guaranteed or effortless returns as a warning sign.",
+    "image": "rimacaiwealth-xyz.png",
+    "image_source": "https://desenmascara.me/screens/d1a2e8abc67ac586.png",
+    "image_alt": "Archived capture of rimacaiwealth.xyz, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this firm authorised to take your money?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: suspicious TLD (.xyz)."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for rimacaiwealth.xyz, based on AI-assisted analysis. Its analysis says: “Our analysis rated rimacaiwealth.xyz fraudulent on 2026-12-06 at 04:38 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-06",
+    "checked_at": "2026-12-06",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/962326a8-e2d9-4f2d-b634-5fb260e7f801"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-02-16 through Mesh Digital Limited.",
+        "url": "https://lookup.icann.org/en/lookup?name=rimacaiwealth.xyz"
+      }
+    ],
+    "audience": "Retail investors"
   }
 ]
