@@ -1,5 +1,156 @@
 [
   {
+    "id": "SA-246",
+    "slug": "one-gate-3000-domains-fake-bank-login-or-remote-access",
+    "title": "The \"verify you're human\" page was deciding what to steal from you.",
+    "short_title": "One gate, 3,000 domains, two traps",
+    "category": "Phishing",
+    "technique": "Fake human-verification gate leading to fake bank logins or remote-access installers",
+    "kind": "incident",
+    "audience": "Anyone who gets e-card, invitation or document-signing links by email or text, bank customers in Spain, the Netherlands and the UK, and IT teams that use remote-support software",
+    "subject": "Dual-use phishing and remote-access kit reported by Infoblox Threat Intel, December 2026",
+    "summary": "Infoblox Threat Intel reports that more than 3,000 domains registered in 2026 belong to a single kit. Victims arrive from email or text links (invitations, e-cards, documents to sign), pass a fake \"Just a moment… verify you're human\" page, and are then sent either to fake login pages for banks in the Netherlands, Spain and the UK and for QuickBooks, Gmail, Microsoft and DocuSign, or to an installer for legitimate remote-access software, most often ScreenConnect, connected to an attacker's console. Infoblox says six earlier reports by other researchers, which described the activity as separate threats, all name domains from this same kit.",
+    "lesson": "A greeting card, party invitation or document to sign never needs you to install a program. If a link asks you to download and open a file to \"see your e-card\", or a \"verify you're human\" step ends in a download, close it. Never type bank details on a page you reached from a message: open your bank's app or type its address yourself. For companies: keep a list of the remote-support tools you actually use and alert on any other installation or any connection to an unknown ScreenConnect-type console — the installers are genuinely signed, so antivirus will not flag them.",
+    "claim": "A routine security check before you see your invitation",
+    "counterclaim": "A filter that hides the trap from scanners and picks the payload",
+    "observations": [
+      "The gate imitates a Cloudflare check: a script first looks for signs of automation such as headless browsers, then shows a \"verify you're human\" button, then runs a few seconds of proof-of-work before the server says where to go. Infoblox notes the destination \"is fetched server-side and never appears in the page itself\".",
+      "Visitors who fail any check are sent to a decoy, most often Wikipedia, so security scanners see nothing harmful.",
+      "One branch ends on fake sign-in pages for banks in the Netherlands, Spain and the UK and for QuickBooks, Gmail, Microsoft and DocuSign; some pages then send the victim on to the real site after taking the credentials. The other branch, used with invitation and e-card lures, delivers installers for ScreenConnect, LogMeIn Resolve, Kaseya or O&O Syspectr.",
+      "Forescout, which documented the remote-access side in July as \"SeasonalInvite\", found the page tells the victim \"Your exclusive eCard will download automatically in 3 seconds\" and to double-click the file to open it; the installed client then connects silently to a console controlled by the operator.",
+      "The domains were registered in bulk ahead of use: about two thirds landed on 66 days with 20 or more new registrations, monthly registrations peaked at about 600 in June, and just over half use Vanuatu's .vu extension.",
+      "Infoblox links the six earlier reports — from a GitHub gist, two Joe Sandbox analyses, Forescout, RADICL and Huntress — to the same kit, found while hunting infrastructure of the Tycoon 2FA phishing service."
+    ],
+    "source_summary": "On 1 December 2026 Infoblox Threat Intel published \"One Gate, Many Payloads\", attributing more than 3,000 domains and at least two builds of a single kit, registered between January and October 2026, to one operation that combines credential phishing and remote-access delivery behind a fake human-verification gate. It describes the gate step by step, the lures (invitations, e-cards, DocuSign), the delivery by email or text through trackers, shorteners and redirects, the imitated brands, the remote-access tools abused, the registrar and domain-extension timeline, and six earlier public reports it says describe the same kit. SecurityBrief Australia (2 December) and iTWire (3 December, quoting Infoblox's vice-president of threat intelligence, Renée Burton) reported the same findings. Forescout's July 2026 \"SeasonalInvite\" report, which Infoblox counts among the six, had independently documented 959 e-card-themed domains, the download instructions shown to victims and the abuse of four commercially signed remote-management tools, and recommended an approved inventory of such tools and training focused on what users run, not only what they click.",
+    "limits": "This case rests on security-vendor research and press coverage of it; no police action, charge or court ruling is reported, and no one has been identified as the operator — Infoblox says one domain \"can't tell you who's behind\" the kit. The 3,000-plus figure counts domains Infoblox linked through DNS relationships, not messages sent or victims; no source gives victim numbers or losses. No specific Spanish, Dutch or British bank is named. That the six earlier reports describe the same kit is Infoblox's assessment. The imitated banks and services, Cloudflare, Wikipedia and the makers of the remote-access tools are not involved: their names and legitimate software are being abused, and nothing in the sources suggests their systems were breached.",
+    "analysis_date": "2026-12-01",
+    "checked_at": "2026-12-07",
+    "assessment": "Documented fraud infrastructure · security-vendor research and press reporting",
+    "assessment_source": "Infoblox Threat Intel; Forescout; SecurityBrief Australia; iTWire",
+    "sources": [
+      {
+        "name": "Infoblox Threat Intel",
+        "short": "Infoblox",
+        "role": "Primary research: the gate, the two payload branches, the imitated brands, registration patterns and the six linked reports · 1 December 2026",
+        "url": "https://www.infoblox.com/blog/threat-intelligence/2026/12/one-gate-many-payloads-a-dual-use-kit-for-phishing-and-remote-access"
+      },
+      {
+        "name": "Forescout Research",
+        "short": "Forescout",
+        "role": "Earlier independent report on the e-card branch: 959 domains, the download instructions shown to victims, the four signed remote-management tools and defensive advice · 14 July 2026",
+        "url": "https://www.forescout.com/blog/seasonalinvite-new-phishing-campaign-abuses-ecards-and-rmm/"
+      },
+      {
+        "name": "SecurityBrief Australia",
+        "short": "SecurityBrief",
+        "role": "Press coverage of the Infoblox findings · 2 December 2026",
+        "url": "https://securitybrief.com.au/story/infoblox-links-one-cybercrime-kit-to-3-000-domains"
+      },
+      {
+        "name": "iTWire",
+        "short": "iTWire",
+        "role": "Press coverage with comments from Infoblox's Renée Burton · 3 December 2026",
+        "url": "https://itwire.com/business-it-news/security/one-cybercrime-kit-links-more-than-3-000-domains-to-credential-theft-and-remote-access-attacks"
+      }
+    ],
+    "pathway": {
+      "heading": "How one link becomes a stolen login or a remote takeover",
+      "intro": "The victim clicks an ordinary-looking invitation. A fake security check screens out scanners and then chooses the trap. The control point is the moment the page asks you to type a password or open a file.",
+      "steps": [
+        {
+          "label": "LURE",
+          "title": "An invitation, an e-card, a document",
+          "text": "A link arrives by email or text, often through a tracker, shortener or redirect."
+        },
+        {
+          "label": "FILTER",
+          "title": "A fake \"verify you're human\" page",
+          "text": "Bot checks and a proof-of-work step; scanners get Wikipedia, people get sent on."
+        },
+        {
+          "label": "TAKE",
+          "title": "A fake bank login or a remote-access installer",
+          "text": "Either credentials are typed into a copy of your bank's page, or a signed support tool is installed that hands your computer to the attacker. An e-card never needs a program; your bank never needs a link.",
+          "warning": true
+        }
+      ],
+      "caption": "Documented public research, as described by Infoblox and Forescout. No private record is reproduced here."
+    },
+    "es": {
+      "title": "La página de «verifica que eres humano» estaba decidiendo qué robarte.",
+      "short_title": "Una puerta, 3.000 dominios, dos trampas",
+      "category": "Phishing",
+      "technique": "Falsa verificación humana que lleva a un login bancario falso o a un instalador de acceso remoto",
+      "subject": "Kit doble de phishing y acceso remoto documentado por Infoblox Threat Intel, diciembre de 2026",
+      "summary": "Infoblox Threat Intel atribuye a un solo kit más de 3.000 dominios registrados en 2026. Las víctimas llegan desde enlaces en correos o SMS (invitaciones, tarjetas de felicitación, documentos para firmar), pasan por una falsa página de «Un momento… verifica que eres humano» y acaban, o bien en páginas de acceso falsas de bancos de Países Bajos, España y Reino Unido y de QuickBooks, Gmail, Microsoft y DocuSign, o bien en el instalador de un programa legítimo de acceso remoto, casi siempre ScreenConnect, conectado a una consola del atacante. Según Infoblox, seis informes anteriores de otros investigadores, que lo describían como amenazas distintas, citan dominios de este mismo kit.",
+      "lesson": "Una tarjeta de felicitación, una invitación o un documento para firmar nunca necesitan que instales un programa. Si un enlace te pide descargar y abrir un archivo para «ver tu tarjeta», o una comprobación de «eres humano» termina en una descarga, ciérralo. No escribas nunca los datos del banco en una página a la que has llegado desde un mensaje: abre la app o escribe tú la dirección. Para empresas: ten una lista de las herramientas de soporte remoto que usáis de verdad y alerta ante cualquier otra instalación o conexión a una consola desconocida tipo ScreenConnect; los instaladores están firmados de verdad, así que el antivirus no los marcará.",
+      "claim": "Una comprobación de seguridad rutinaria antes de ver tu invitación",
+      "counterclaim": "Un filtro que esconde la trampa a los escáneres y elige el golpe",
+      "audience": "Cualquiera que reciba enlaces de tarjetas, invitaciones o firma de documentos por correo o SMS, clientes de bancos en España, Países Bajos y Reino Unido, y equipos de TI que usan software de soporte remoto",
+      "observations": [
+        "La puerta imita una comprobación de Cloudflare: primero un script busca indicios de automatización, como navegadores sin interfaz; después muestra un botón de «verifica que eres humano» y ejecuta unos segundos de prueba de trabajo antes de que el servidor indique adónde ir. Infoblox señala que el destino «se obtiene en el servidor y nunca aparece en la propia página».",
+        "Quien no supera alguna comprobación acaba en un señuelo, casi siempre Wikipedia, de modo que los escáneres de seguridad no ven nada dañino.",
+        "Una rama termina en páginas de acceso falsas de bancos de Países Bajos, España y Reino Unido y de QuickBooks, Gmail, Microsoft y DocuSign; algunas mandan después a la víctima a la web real tras quedarse con las credenciales. La otra, usada con invitaciones y tarjetas, entrega instaladores de ScreenConnect, LogMeIn Resolve, Kaseya u O&O Syspectr.",
+        "Forescout, que documentó la parte de acceso remoto en julio con el nombre «SeasonalInvite», vio que la página le dice a la víctima «Tu eCard exclusiva se descargará automáticamente en 3 segundos» y que haga doble clic en el archivo para abrirla; el cliente instalado se conecta en silencio a una consola que controla el operador.",
+        "Los dominios se registraron en bloque antes de usarse: unas dos terceras partes cayeron en 66 días con 20 o más registros nuevos, los registros mensuales tocaron techo en junio con unos 600 y algo más de la mitad usan la extensión .vu de Vanuatu.",
+        "Infoblox vincula al mismo kit seis informes previos —un gist de GitHub, dos análisis de Joe Sandbox, Forescout, RADICL y Huntress— y lo encontró mientras rastreaba infraestructura del servicio de phishing Tycoon 2FA."
+      ],
+      "source_summary": "El 1 de diciembre de 2026 Infoblox Threat Intel publicó «One Gate, Many Payloads», donde atribuye más de 3.000 dominios y al menos dos versiones de un mismo kit, registrados entre enero y octubre de 2026, a una única operación que combina robo de credenciales y entrega de acceso remoto tras una falsa verificación humana. Describe la puerta paso a paso, los señuelos (invitaciones, tarjetas, DocuSign), la llegada por correo o SMS a través de rastreadores, acortadores y redirecciones, las marcas imitadas, las herramientas de acceso remoto usadas, la cronología de registradores y extensiones, y seis informes públicos anteriores que, según la empresa, describen el mismo kit. SecurityBrief Australia (2 de diciembre) e iTWire (3 de diciembre, con declaraciones de la vicepresidenta de inteligencia de amenazas de Infoblox, Renée Burton) recogieron los mismos hallazgos. El informe «SeasonalInvite» de Forescout de julio de 2026, uno de los seis, ya había documentado por su cuenta 959 dominios con temática de tarjetas, las instrucciones de descarga que ve la víctima y el abuso de cuatro herramientas de gestión remota con firma comercial, y recomendaba un inventario aprobado de esas herramientas y una formación centrada en lo que el usuario ejecuta, no solo en lo que pulsa.",
+      "limits": "Este caso se apoya en la investigación de empresas de seguridad y en la prensa que la recoge; no consta ninguna actuación policial, imputación ni resolución judicial, y nadie ha sido identificado como operador: Infoblox dice que un dominio «no basta para saber quién está detrás». La cifra de más de 3.000 cuenta dominios que Infoblox vinculó por sus relaciones DNS, no mensajes enviados ni víctimas; ninguna fuente da número de víctimas ni pérdidas. No se nombra ningún banco español, neerlandés ni británico concreto. Que los seis informes previos describan el mismo kit es una valoración de Infoblox. Los bancos y servicios imitados, Cloudflare, Wikipedia y los fabricantes de las herramientas de acceso remoto no tienen nada que ver: se abusa de sus nombres y de su software legítimo, y nada en las fuentes indica que sus sistemas fueran comprometidos.",
+      "assessment": "Infraestructura de fraude documentada · investigación de empresas de seguridad y prensa",
+      "assessment_source": "Infoblox Threat Intel; Forescout; SecurityBrief Australia; iTWire",
+      "sources": [
+        {
+          "name": "Infoblox Threat Intel",
+          "short": "Infoblox",
+          "role": "Investigación original: la puerta, las dos ramas, las marcas imitadas, los patrones de registro y los seis informes vinculados · 1 de diciembre de 2026",
+          "url": "https://www.infoblox.com/blog/threat-intelligence/2026/12/one-gate-many-payloads-a-dual-use-kit-for-phishing-and-remote-access"
+        },
+        {
+          "name": "Forescout Research",
+          "short": "Forescout",
+          "role": "Informe independiente anterior sobre la rama de las tarjetas: 959 dominios, las instrucciones de descarga a la víctima, las cuatro herramientas de gestión remota firmadas y recomendaciones · 14 de julio de 2026",
+          "url": "https://www.forescout.com/blog/seasonalinvite-new-phishing-campaign-abuses-ecards-and-rmm/"
+        },
+        {
+          "name": "SecurityBrief Australia",
+          "short": "SecurityBrief",
+          "role": "Cobertura en prensa de los hallazgos de Infoblox · 2 de diciembre de 2026",
+          "url": "https://securitybrief.com.au/story/infoblox-links-one-cybercrime-kit-to-3-000-domains"
+        },
+        {
+          "name": "iTWire",
+          "short": "iTWire",
+          "role": "Cobertura en prensa con declaraciones de Renée Burton, de Infoblox · 3 de diciembre de 2026",
+          "url": "https://itwire.com/business-it-news/security/one-cybercrime-kit-links-more-than-3-000-domains-to-credential-theft-and-remote-access-attacks"
+        }
+      ],
+      "pathway": {
+        "heading": "Cómo un enlace acaba en un acceso robado o en un control remoto",
+        "intro": "La víctima pulsa una invitación de aspecto normal. Una falsa comprobación de seguridad aparta a los escáneres y después elige la trampa. El punto de control es el momento en que la página te pide una contraseña o abrir un archivo.",
+        "steps": [
+          {
+            "label": "CEBO",
+            "title": "Una invitación, una tarjeta, un documento",
+            "text": "Llega un enlace por correo o SMS, a menudo a través de un rastreador, un acortador o una redirección."
+          },
+          {
+            "label": "FILTRO",
+            "title": "Una falsa página de «verifica que eres humano»",
+            "text": "Comprobaciones antibots y una prueba de trabajo; los escáneres ven Wikipedia y las personas siguen adelante."
+          },
+          {
+            "label": "GOLPE",
+            "title": "Un login bancario falso o un instalador de acceso remoto",
+            "text": "O se escriben las credenciales en una copia de la web del banco, o se instala una herramienta de soporte firmada que entrega el ordenador al atacante. Una tarjeta nunca necesita un programa; tu banco nunca necesita un enlace.",
+            "warning": true
+          }
+        ],
+        "caption": "Investigación pública documentada, tal como la describen Infoblox y Forescout. No se reproduce aquí ningún registro privado."
+      }
+    }
+  },
+  {
     "id": "SA-237",
     "slug": "fake-european-vc-crypto-collateral-startup-founders",
     "title": "The investor asked you to prove you have money. That was the whole scam.",
