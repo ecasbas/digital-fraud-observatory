@@ -11135,5 +11135,84 @@
       }
     ],
     "audience": "Retail investors"
+  },
+  {
+    "id": "SA-247",
+    "slug": "nutribulletnetherlands-com",
+    "title": "Deep discounts from a shop with no known owner.",
+    "short_title": "The bargain store",
+    "category": "Shopping",
+    "technique": "Deceptive storefront",
+    "kind": "capture",
+    "subject": "nutribulletnetherlands.com",
+    "summary": "An archived look at nutribulletnetherlands.com, an online shop assessed as fraudulent by Desenmascara (AI-assisted analysis, 95/100).",
+    "lesson": "Check who operates a shop before trusting its sale. A famous brand and a deep discount prove nothing about who takes your money.",
+    "image": "nutribulletnetherlands-com.png",
+    "image_source": "https://desenmascara.me/screens/37c4015e60aa2561.png",
+    "image_alt": "Archived capture of nutribulletnetherlands.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who operates this shop?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for nutribulletnetherlands.com, based on AI-assisted analysis. Its analysis says: “Our analysis rated nutribulletnetherlands.com fraudulent on 2026-12-06 at 04:49 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-06",
+    "checked_at": "2026-12-07",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/7e25f7b8-ea7d-4507-a9d4-b6bcba9955e2"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-01-21 through Global Domain Group LLC.",
+        "url": "https://lookup.icann.org/en/lookup?name=nutribulletnetherlands.com"
+      }
+    ],
+    "audience": "Online shoppers"
+  },
+  {
+    "id": "SA-248",
+    "slug": "zurelochain-shop",
+    "title": "Automated profits, promised by nobody you can find.",
+    "short_title": "The trading platform",
+    "category": "Investment",
+    "technique": "High-return promise",
+    "kind": "capture",
+    "subject": "zurelochain.shop",
+    "summary": "zurelochain.shop presented itself as an investment or trading platform. Desenmascara rated it fraudulent (95/100) after AI-assisted analysis.",
+    "lesson": "Before investing, verify the firm in the relevant regulator register and treat guaranteed or effortless returns as a warning sign.",
+    "image": "zurelochain-shop.png",
+    "image_source": "https://desenmascara.me/screens/2e260ac1a5446a73.png",
+    "image_alt": "Archived capture of zurelochain.shop, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this firm authorised to take your money?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: suspicious TLD (.shop)."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for zurelochain.shop, based on AI-assisted analysis. Its analysis says: “Our analysis rated zurelochain.shop fraudulent on 2026-12-06 at 03:39 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-06",
+    "checked_at": "2026-12-07",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/3c5e668c-1a6f-42dc-a62a-336875e45b1b"
+      }
+    ],
+    "audience": "Retail investors"
   }
 ]
