@@ -11214,5 +11214,91 @@
       }
     ],
     "audience": "Retail investors"
+  },
+  {
+    "id": "SA-249",
+    "slug": "zimmermann-canada-com",
+    "title": "A famous brand. A price too good to be true.",
+    "short_title": "The brand storefront",
+    "category": "Shopping",
+    "technique": "Deceptive storefront",
+    "kind": "capture",
+    "subject": "zimmermann-canada.com",
+    "summary": "Captured on 2026-12-05: zimmermann-canada.com, an online shop that Desenmascara's AI-assisted analysis rated fraudulent at 95/100.",
+    "lesson": "Check who operates a shop before trusting its sale. A famous brand and a deep discount prove nothing about who takes your money.",
+    "image": "zimmermann-canada-com.png",
+    "image_source": "https://desenmascara.me/screens/bdb3941859f33b30.png",
+    "image_alt": "Archived capture of zimmermann-canada.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who operates this shop?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: website status (checked on 05/12/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for zimmermann-canada.com, based on AI-assisted analysis. Its analysis says: “Our analysis rated zimmermann-canada.com fraudulent on 2026-12-05 at 08:51 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-05",
+    "checked_at": "2026-12-08",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/49523068-f445-4ecf-9e42-ee5b8284ed7e"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-05-15 through TuringSign Inc. d/b/a Cosmotown.",
+        "url": "https://lookup.icann.org/en/lookup?name=zimmermann-canada.com"
+      }
+    ],
+    "audience": "Online shoppers"
+  },
+  {
+    "id": "SA-250",
+    "slug": "swisscasinos-bonus-com",
+    "title": "A job that asks you to pay in.",
+    "short_title": "The task platform",
+    "category": "Jobs",
+    "technique": "Advance-fee request",
+    "kind": "capture",
+    "subject": "swisscasinos-bonus.com",
+    "summary": "Desenmascara flagged swisscasinos-bonus.com as fraudulent (92/100). The site presented itself as a way to earn money online.",
+    "lesson": "A number on a dashboard does not prove that withdrawable earnings exist. Do not send money to release supposed wages.",
+    "image": "swisscasinos-bonus-com.png",
+    "image_source": "https://desenmascara.me/screens/e91775cb681abdd4.png",
+    "image_alt": "Archived capture of swisscasinos-bonus.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "A displayed balance is not proof of withdrawable earnings",
+    "observations": [
+      "The source report records: promotes online gambling (a casino or betting site, or a page packed with betting ads). Many are unlicensed: do not deposit before checking with your gambling regulator.",
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: website status (checked on 07/12/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 92/100 for swisscasinos-bonus.com, based on AI-assisted analysis. Its analysis says: “This is an English-language online casino landing page promoting a CHF 1,400 welcome package, free spins, deposits, withdrawals, registration, and identity verification.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-07",
+    "checked_at": "2026-12-08",
+    "assessment": "Fraudulent · 92/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/572f9665-3a4d-4905-8518-4341fa9b20db"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-05 through Spaceship, Inc..",
+        "url": "https://lookup.icann.org/en/lookup?name=swisscasinos-bonus.com"
+      }
+    ],
+    "audience": "Job seekers and online task workers"
   }
 ]
