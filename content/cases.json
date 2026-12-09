@@ -1,5 +1,154 @@
 [
   {
+    "id": "SA-253",
+    "slug": "fake-coinbase-security-alert-safe-wallet-seed-phrase",
+    "title": "The alert said your account was under attack. The attack was the alert.",
+    "short_title": "The fake Coinbase support line",
+    "category": "Crypto",
+    "technique": "Fake security alert, fake support call, 'safe' wallet and seed-phrase phishing",
+    "kind": "incident",
+    "audience": "Anyone who holds crypto on an exchange, their families, and the support, trust and fraud teams at exchanges and banks",
+    "subject": "US indictment over an alleged Coinbase-impersonation scheme, December 2026",
+    "summary": "Federal prosecutors in Manhattan say a 21-year-old man and co-conspirators stole at least about $6 million in cryptocurrency from more than 50 Coinbase customers across the United States. According to the indictment, customers were warned by email, text and automated call that their accounts were compromised; people posing as Coinbase support then had them move their crypto to a 'secure' wallet the group controlled, or type their seed phrase into a fake Coinbase site. The charges are allegations; nothing has been proven in court.",
+    "lesson": "An unexpected warning that your account is under attack is the start of the scam, not a reason to act fast. Hang up or close the message and open the exchange's app or website yourself. No real support agent will ask you to move crypto to a new 'safe' wallet, or to give or type your recovery phrase anywhere: whoever has that phrase has the money. If anyone asks for either, it is theft in progress.",
+    "claim": "Your account is compromised: move your funds now to stay safe",
+    "counterclaim": "The 'safe' wallet and the seed-phrase page belonged to the thieves",
+    "observations": [
+      "The first contact was a false security warning, sent by email, text message or automated phone call, saying the customer's Coinbase account had been targeted or compromised (Bitcoin.com and crypto.news, reporting the Justice Department release).",
+      "Members of the group then posed as Coinbase customer support and pushed victims to take immediate action to protect their funds.",
+      "Some victims were told to transfer their cryptocurrency into a 'purportedly secure wallet'; prosecutors say the conspirators already controlled it (Cointelegraph).",
+      "Others were sent to spoofed Coinbase websites and asked for their seed phrase, login details or other identifying information, which the group used to take the funds.",
+      "According to the authorities, the stolen crypto was moved through a series of transactions and the proceeds were split among the participants. No recovery figure has been published."
+    ],
+    "source_summary": "On Thursday 3 December 2026 the US Attorney's Office for the Southern District of New York announced the unsealing of an indictment charging a 21-year-old man from the Bronx with conspiracy to commit wire fraud, wire fraud, access device fraud, conspiracy to commit access device fraud, aggravated identity theft and conspiracy to commit money laundering, over a scheme that allegedly stole at least about $6 million in cryptocurrency from more than 50 Coinbase customers. He was arrested in Allentown, Pennsylvania, and appeared in federal court in the Eastern District of Pennsylvania. US Attorney Jamie McDonald said he 'duped victims from across the country into transferring or providing access to their cryptocurrency funds'; the FBI and IRS Criminal Investigation worked the case. The wire fraud and money laundering counts carry up to 20 years each, and aggravated identity theft a mandatory consecutive two years. Coverage by Cointelegraph, Bitcoin.com and crypto.news (5 December) describes the mechanism: fake alerts by email, text and automated call, callers posing as support, transfers to wallets the group controlled and seed phrases typed into spoofed Coinbase sites. Bitcoin.com notes that a blockchain investigator had publicly linked the same person to about $4 million in suspected thefts in June 2025, and that it is not clear whether that work contributed to the case; the Justice Department did not mention it. The same outlet recalls a separate case in which a Brooklyn man was sentenced in September 2026 to four to 12 years for stealing nearly $16 million from about 100 Coinbase users with the same kind of impersonation.",
+    "limits": "This is an indictment, not a conviction: the defendant is presumed innocent and no court has ruled. The facts come from the Justice Department's announcement as reported by Cointelegraph, Bitcoin.com and crypto.news; we could not load the text of the release itself, and none of the coverage gives the dates over which the alleged scheme ran. The co-conspirators are not named or charged in the reporting. The earlier $4 million figure comes from a single independent investigator and is not part of the indictment. Coinbase itself was impersonated, not breached: no source suggests its systems were compromised, and the company has not commented on the case in the coverage we read.",
+    "analysis_date": "2026-12-03",
+    "checked_at": "2026-12-09",
+    "assessment": "Alleged fraud · federal indictment and press reporting",
+    "assessment_source": "US Attorney's Office, SDNY, via Cointelegraph, Bitcoin.com and crypto.news",
+    "sources": [
+      {
+        "name": "US Attorney's Office, Southern District of New York",
+        "short": "DOJ (SDNY)",
+        "role": "Original announcement of the unsealed indictment, as cited by the coverage below; its text did not load for us · 3 December 2026",
+        "url": "https://www.justice.gov/usao-sdny/pr/cybercriminal-charged-theft-cryptocurrency-through-spoofing-coinbase-security"
+      },
+      {
+        "name": "Bitcoin.com News",
+        "short": "Bitcoin.com",
+        "role": "Channels of the fake alerts, the 'safe' wallets and seed-phrase sites, charges, penalties and the US Attorney's statement · 5 December 2026",
+        "url": "https://news.bitcoin.com/regulation-and-legal/feds-charge-bronx-man-6m-coinbase-impersonation-crypto-fraud/"
+      },
+      {
+        "name": "Cointelegraph",
+        "short": "Cointelegraph",
+        "role": "The 'purportedly secure wallet' controlled by the group, spoofed Coinbase sites, laundering and split of the proceeds · 5 December 2026",
+        "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud"
+      },
+      {
+        "name": "crypto.news",
+        "short": "crypto.news",
+        "role": "Scale (more than $6 million, more than 50 customers), arrest and court details, and Coinbase's guidance on what support never asks for · 5 December 2026",
+        "url": "https://crypto.news/bronx-man-coinbase-impersonation-6-million/"
+      }
+    ],
+    "pathway": {
+      "heading": "How a fake alert turns into an empty wallet",
+      "intro": "Nothing was hacked. The customer was frightened, then guided step by step to hand over the money. The control point is the moment someone asks you to move funds or reveal your recovery phrase.",
+      "steps": [
+        {
+          "label": "ALARM",
+          "title": "A fake security alert",
+          "text": "Email, text or automated call: your Coinbase account has been targeted or compromised."
+        },
+        {
+          "label": "GUIDE",
+          "title": "Fake support, a 'safe' wallet",
+          "text": "Someone posing as support says act now: move your crypto to a secure wallet or enter your seed phrase on a site. Real support never asks for either. Stop and hang up.",
+          "warning": true
+        },
+        {
+          "label": "DRAIN",
+          "title": "Moved, laundered, split",
+          "text": "The wallet and the seed phrase give the group control; the crypto is moved through several transactions and the proceeds divided."
+        }
+      ],
+      "caption": "Documented public case, as described in a federal indictment and press reporting. The allegations have not been proven in court. No private record is reproduced here."
+    },
+    "es": {
+      "title": "El aviso decía que te estaban atacando la cuenta. El ataque era el aviso.",
+      "short_title": "El falso soporte de Coinbase",
+      "category": "Cripto",
+      "technique": "Falsa alerta de seguridad, llamada de falso soporte, monedero «seguro» y robo de la frase semilla",
+      "subject": "Acusación federal en EE. UU. por un presunto fraude suplantando a Coinbase, diciembre de 2026",
+      "summary": "La fiscalía federal de Manhattan acusa a un hombre de 21 años y a otros cómplices de robar al menos unos 6 millones de dólares en criptomonedas a más de 50 clientes de Coinbase en todo Estados Unidos. Según el escrito de acusación, los clientes recibían avisos por correo, SMS y llamadas automáticas de que su cuenta estaba comprometida; después, personas que se hacían pasar por el soporte de Coinbase les hacían mover sus criptomonedas a un monedero «seguro» que controlaba el grupo, o escribir su frase semilla en una web falsa de Coinbase. Son acusaciones: nada se ha probado ante un tribunal.",
+      "lesson": "Un aviso inesperado de que tu cuenta está bajo ataque es el principio de la estafa, no un motivo para correr. Cuelga o cierra el mensaje y entra tú mismo en la app o la web del exchange. Ningún agente de soporte de verdad te pedirá que muevas tus criptomonedas a un monedero nuevo «seguro» ni que le des o escribas tu frase de recuperación en ningún sitio: quien tiene esa frase tiene el dinero. Si alguien te pide cualquiera de las dos cosas, te están robando en ese momento.",
+      "claim": "Tu cuenta está comprometida: mueve tus fondos ya para protegerlos",
+      "counterclaim": "El monedero «seguro» y la página de la frase semilla eran de los ladrones",
+      "audience": "Cualquiera que tenga criptomonedas en un exchange, sus familias, y los equipos de soporte, confianza y fraude de exchanges y bancos",
+      "observations": [
+        "El primer contacto era un falso aviso de seguridad, por correo, SMS o llamada automática, que decía que la cuenta de Coinbase del cliente había sido atacada o comprometida (Bitcoin.com y crypto.news, a partir del comunicado del Departamento de Justicia).",
+        "Después, miembros del grupo se hacían pasar por el soporte de Coinbase y presionaban a las víctimas para que actuaran de inmediato para proteger sus fondos.",
+        "A algunas víctimas les decían que transfirieran sus criptomonedas a un monedero «supuestamente seguro»; según la fiscalía, ese monedero ya lo controlaban los acusados (Cointelegraph).",
+        "A otras las enviaban a webs falsas de Coinbase donde se les pedía la frase semilla, los datos de acceso u otros datos identificativos, que el grupo usaba para llevarse los fondos.",
+        "Según las autoridades, las criptomonedas robadas pasaron por una serie de transacciones y los beneficios se repartieron entre los participantes. No se ha publicado cuánto se ha recuperado."
+      ],
+      "source_summary": "El jueves 3 de diciembre de 2026, la Fiscalía Federal del Distrito Sur de Nueva York anunció que se había levantado el secreto de un escrito de acusación contra un hombre de 21 años del Bronx por conspiración para cometer fraude electrónico, fraude electrónico, fraude con dispositivos de acceso, conspiración para cometer fraude con dispositivos de acceso, usurpación de identidad agravada y conspiración para blanquear capitales, por un esquema que presuntamente robó al menos unos 6 millones de dólares en criptomonedas a más de 50 clientes de Coinbase. Fue detenido en Allentown (Pensilvania) y compareció ante un tribunal federal del Distrito Este de Pensilvania. El fiscal federal Jamie McDonald dijo que «engañó a víctimas de todo el país para que transfirieran sus criptomonedas o dieran acceso a ellas»; el FBI y la unidad de investigación criminal del IRS llevaron el caso. Los cargos de fraude electrónico y blanqueo conllevan hasta 20 años cada uno, y la usurpación de identidad agravada, dos años obligatorios y consecutivos. La cobertura de Cointelegraph, Bitcoin.com y crypto.news (5 de diciembre) describe el mecanismo: falsos avisos por correo, SMS y llamada automática, llamadas de falso soporte, transferencias a monederos del grupo y frases semilla escritas en webs falsas de Coinbase. Bitcoin.com señala que un investigador de blockchain había vinculado públicamente a la misma persona con unos 4 millones de dólares en presuntos robos en junio de 2025, y que no está claro si ese trabajo contribuyó al caso; el Departamento de Justicia no lo menciona. El mismo medio recuerda un caso distinto en el que un hombre de Brooklyn fue condenado en septiembre de 2026 a entre 4 y 12 años de prisión por robar casi 16 millones de dólares a unos 100 usuarios de Coinbase con el mismo tipo de suplantación.",
+      "limits": "Es un escrito de acusación, no una condena: el acusado se presume inocente y ningún tribunal se ha pronunciado. Los hechos proceden del comunicado del Departamento de Justicia tal como lo recogen Cointelegraph, Bitcoin.com y crypto.news; no pudimos cargar el texto del propio comunicado, y ninguna de las informaciones da las fechas en que se habría desarrollado el esquema. Los cómplices no aparecen nombrados ni acusados en la prensa. La cifra previa de 4 millones procede de un único investigador independiente y no forma parte de la acusación. A Coinbase la suplantaron, no la hackearon: ninguna fuente indica que sus sistemas se vieran comprometidos, y la empresa no ha hecho declaraciones sobre el caso en la cobertura que hemos leído.",
+      "assessment": "Presunto fraude · acusación federal y prensa",
+      "assessment_source": "Fiscalía Federal del Distrito Sur de Nueva York, vía Cointelegraph, Bitcoin.com y crypto.news",
+      "sources": [
+        {
+          "name": "Fiscalía Federal del Distrito Sur de Nueva York",
+          "short": "DOJ (SDNY)",
+          "role": "Anuncio original del escrito de acusación, citado por la cobertura de abajo; su texto no nos cargó · 3 de diciembre de 2026",
+          "url": "https://www.justice.gov/usao-sdny/pr/cybercriminal-charged-theft-cryptocurrency-through-spoofing-coinbase-security"
+        },
+        {
+          "name": "Bitcoin.com News",
+          "short": "Bitcoin.com",
+          "role": "Canales de los falsos avisos, monederos «seguros» y webs para la frase semilla, cargos, penas y declaración del fiscal · 5 de diciembre de 2026",
+          "url": "https://news.bitcoin.com/regulation-and-legal/feds-charge-bronx-man-6m-coinbase-impersonation-crypto-fraud/"
+        },
+        {
+          "name": "Cointelegraph",
+          "short": "Cointelegraph",
+          "role": "El monedero «supuestamente seguro» controlado por el grupo, las webs falsas de Coinbase, el blanqueo y el reparto · 5 de diciembre de 2026",
+          "url": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud"
+        },
+        {
+          "name": "crypto.news",
+          "short": "crypto.news",
+          "role": "Magnitud (más de 6 millones de dólares, más de 50 clientes), detención y tribunal, y la guía de Coinbase sobre lo que el soporte nunca pide · 5 de diciembre de 2026",
+          "url": "https://crypto.news/bronx-man-coinbase-impersonation-6-million/"
+        }
+      ],
+      "pathway": {
+        "heading": "Cómo un falso aviso acaba en un monedero vacío",
+        "intro": "No se hackeó nada. Primero asustaron al cliente y luego lo guiaron paso a paso para que entregara el dinero. El punto de control es el momento en que alguien te pide mover fondos o revelar tu frase de recuperación.",
+        "steps": [
+          {
+            "label": "ALARMA",
+            "title": "Un falso aviso de seguridad",
+            "text": "Correo, SMS o llamada automática: tu cuenta de Coinbase ha sido atacada o comprometida."
+          },
+          {
+            "label": "GUIAR",
+            "title": "Falso soporte, monedero «seguro»",
+            "text": "Alguien que se hace pasar por el soporte te dice que actúes ya: mueve tus criptomonedas a un monedero seguro o escribe tu frase semilla en una web. El soporte real nunca pide ninguna de las dos cosas. Para y cuelga.",
+            "warning": true
+          },
+          {
+            "label": "VACIAR",
+            "title": "Mover, blanquear, repartir",
+            "text": "El monedero y la frase semilla dan el control al grupo; las criptomonedas pasan por varias transacciones y los beneficios se reparten."
+          }
+        ],
+        "caption": "Caso público documentado, tal como lo describen un escrito de acusación federal y la prensa. Las acusaciones no se han probado ante un tribunal. No se reproduce aquí ningún registro privado."
+      }
+    }
+  },
+  {
     "id": "SA-246",
     "slug": "one-gate-3000-domains-fake-bank-login-or-remote-access",
     "title": "The \"verify you're human\" page was deciding what to steal from you.",
