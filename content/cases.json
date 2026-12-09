@@ -11533,5 +11533,89 @@
       }
     ],
     "audience": "Anyone asked to sign in or confirm details"
+  },
+  {
+    "id": "SA-254",
+    "slug": "swisspost-chh-com",
+    "title": "Cards and accounts, offered by no bank on record.",
+    "short_title": "The bank that isn't",
+    "category": "Banking",
+    "technique": "Financial-service facade",
+    "kind": "capture",
+    "subject": "swisspost-chh.com",
+    "summary": "Desenmascara flagged swisspost-chh.com as fraudulent (100/100). The site presented itself as a bank or financial service.",
+    "lesson": "Use your bank's official app, domain or support channel before entering credentials or payment details, and check any new bank in the regulator's register.",
+    "image": "swisspost-chh-com.png",
+    "image_source": "https://desenmascara.me/screens/86b9571e166557b3.png",
+    "image_alt": "Archived capture of swisspost-chh.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this a bank any regulator has heard of?",
+    "observations": [
+      "The source report records: website status (checked on 09/12/2026): active: it was serving content.",
+      "The source report records: domain registered 2 days ago."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 100/100 for swisspost-chh.com, based on AI-assisted analysis. Its analysis says: “The site presents only a French access-denied security page and does not expose a usable service, transaction flow, or identifiable organization.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-09",
+    "checked_at": "2026-12-09",
+    "assessment": "Fraudulent · 100/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/a8628c43-4e67-4247-9c6f-8eeee17c4a33"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-07 through Dominet (HK) Limited.",
+        "url": "https://lookup.icann.org/en/lookup?name=swisspost-chh.com"
+      }
+    ],
+    "audience": "Bank customers and payment users"
+  },
+  {
+    "id": "SA-255",
+    "slug": "trunrprime-com",
+    "title": "A crypto platform. A wallet you should not connect.",
+    "short_title": "The crypto earnings site",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
+    "kind": "capture",
+    "subject": "trunrprime.com",
+    "summary": "An archived look at trunrprime.com, a crypto platform assessed as fraudulent by Desenmascara (AI-assisted analysis, 95/100).",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "trunrprime-com.png",
+    "image_source": "https://desenmascara.me/screens/b7fcc86a93e36c67.png",
+    "image_alt": "Archived capture of trunrprime.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: domain registered today."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for trunrprime.com, based on AI-assisted analysis. Its analysis says: “This is an English-language crypto investment platform presenting Stradgrowth as a regulated trading service, with account creation, identity verification, wallet funding, investment plans, and staking rewards.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-09",
+    "checked_at": "2026-12-09",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/8e79afa6-3118-4aed-8124-ad4425d22e49"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-08 through UnstoppableUS3 LLC.",
+        "url": "https://lookup.icann.org/en/lookup?name=trunrprime.com"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
   }
 ]
