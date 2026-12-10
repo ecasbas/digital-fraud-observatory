@@ -11617,5 +11617,89 @@
       }
     ],
     "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-256",
+    "slug": "visayafundmoor-click",
+    "title": "A trading desk with no regulator on record.",
+    "short_title": "The returns promise",
+    "category": "Investment",
+    "technique": "High-return promise",
+    "kind": "capture",
+    "subject": "visayafundmoor.click",
+    "summary": "visayafundmoor.click presented itself as an investment or trading platform. Desenmascara rated it fraudulent (95/100) after AI-assisted analysis.",
+    "lesson": "Before investing, verify the firm in the relevant regulator register and treat guaranteed or effortless returns as a warning sign.",
+    "image": "visayafundmoor-click.png",
+    "image_source": "https://desenmascara.me/screens/d6256aae7f787714.png",
+    "image_alt": "Archived capture of visayafundmoor.click, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this firm authorised to take your money?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for visayafundmoor.click, based on AI-assisted analysis. Its analysis says: “Our analysis rated visayafundmoor.click fraudulent on 2026-12-09 at 03:29 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-09",
+    "checked_at": "2026-12-10",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/50e53440-d4a9-4e16-ba6d-e52048e8d8ea"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-05-24 through DYNADOT LLC.",
+        "url": "https://lookup.icann.org/en/lookup?name=visayafundmoor.click"
+      }
+    ],
+    "audience": "Retail investors"
+  },
+  {
+    "id": "SA-257",
+    "slug": "trustcryptocard-click",
+    "title": "The coins are real. The platform is not verifiable.",
+    "short_title": "The crypto platform",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
+    "kind": "capture",
+    "subject": "trustcryptocard.click",
+    "summary": "Captured on 2026-12-09: trustcryptocard.click, a crypto platform that Desenmascara's AI-assisted analysis rated fraudulent at 95/100.",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "trustcryptocard-click.png",
+    "image_source": "https://desenmascara.me/screens/363be7b74662a824.png",
+    "image_alt": "Archived capture of trustcryptocard.click, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for trustcryptocard.click, based on AI-assisted analysis. Its analysis says: “Our analysis rated trustcryptocard.click fraudulent on 2026-12-09 at 03:17 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-09",
+    "checked_at": "2026-12-10",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/7d995705-5b0f-49ee-b8df-d2fa377199fb"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-05-19 through Spaceship, Inc..",
+        "url": "https://lookup.icann.org/en/lookup?name=trustcryptocard.click"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
   }
 ]
