@@ -1,5 +1,156 @@
 [
   {
+    "id": "SA-260",
+    "slug": "fake-airline-helpline-pdfs-planted-on-trusted-sites",
+    "title": "The phone number was on a university website. The airline had never put it there.",
+    "short_title": "Fake airline helplines planted on trusted sites",
+    "category": "Travel",
+    "technique": "Fake support numbers in PDFs uploaded to trusted websites, amplified by search, social media and AI answers",
+    "kind": "incident",
+    "audience": "Travellers who search for an airline's phone number after a cancellation, travel brands and their support teams, and universities, charities and public bodies that accept file uploads through public forms",
+    "subject": "Fake airline customer-support numbers seeded on university, non-profit and government websites, reported by Check Point, The Canadian Press and Google, October–December 2026",
+    "summary": "According to Check Point researchers, a fraud operation mass-produced 'how to contact [brand]' PDFs carrying fake customer-support numbers for more than 20 travel brands and uploaded them through public forms on university, non-profit and government websites, so the files were served from trusted addresses and ranked in search results, social media and AI-generated answers. Travellers who called reached a call centre that pressed them to pay bogus fees or hand over card and booking details. The Canadian Press reported Canadian cases on 6 December, and Google's December fraud advisory describes the same kind of tactic: hidden PDFs with fake airline rebooking and bank fraud-desk numbers on hijacked third-party sites.",
+    "lesson": "Never take a support number from a search result, a PDF, a forum post, a social media ad or an AI-generated answer, however trustworthy the website it sits on. Get it from the airline's own website or app, or from your booking confirmation. A real agent will not ask for a 'name correction' or 'refund' fee by transfer, card details over the phone, a one-time code or remote access. If you run a site with public upload forms, keep uploaded files out of public, crawlable folders: a PDF with a phone number in it is not malware, and no antivirus will catch it.",
+    "claim": "The official helpline, published on a trusted site",
+    "counterclaim": "A scam call centre's number, uploaded through a public form",
+    "observations": [
+      "Check Point describes a five-stage operation: templated 'how to contact' guides generated in bulk, seeded on third-party sites and platforms that accept public content, indexed by search engines and AI answer engines, found by a traveller with a cancellation or delayed refund, and then monetised by pressing the caller to pay fees or reveal booking and payment details.",
+      "The files went in through ordinary upload points: university webforms, job application portals and government document-submission systems that expose uploaded files at public URLs. A PDF is an expected file type, so it passes standard validation.",
+      "When Check Point rescanned the confirmed files with 61 to 64 antivirus engines, none flagged a single one: the only dangerous thing in them is the phone number.",
+      "The same numbers were repeated in Instagram ads, Facebook pages and posts, and Facebook search summaries labelled 'Summarized by Meta AI'; Check Point says the content appears designed to be picked up by AI answer engines, using question-style titles and keyword-heavy text.",
+      "According to The Canadian Press, Check Point estimates that hundreds of Canadian sites hosted the fake documents, impersonating airlines including Air Canada and Air Transat; no Canadian government site was among them, but US federal, state and county sites, a European Union site and a Spanish government ministry were.",
+      "Cases recounted by Check Point to The Canadian Press: callers to a fake WestJet number paid $180 for a 'ticket name correction'; a man in Nova Scotia who shared his booking and card details saw a charge of more than $200 and his $2,000 ticket cancelled; in Vancouver, a fake airline support account obtained $6,000 in transfers after a refund request, later returned by the bank through a chargeback."
+    ],
+    "source_summary": "Check Point researchers Ben Neeman and Ruty Davidson published research on 21 October 2026 into a campaign that impersonates more than 20 travel brands with fake customer-support numbers. They describe bulk-generated PDFs and posts, uploaded through public forms on university, government and commercial websites (examples include a US state government portal and a foreign consulate's site), then amplified through Instagram ads, Facebook posts and Meta AI search summaries; none of the confirmed files was detected by 61 to 64 antivirus engines, and over seven weeks the operators moved from Google Docs exports to scripted generation and a custom automation application. On 6 December 2026 The Canadian Press reported, citing Check Point's Robert Falzon and Ben Neeman, that hundreds of Canadian sites — universities, charities, non-profits and professional associations — had hosted the documents, impersonating Air Canada and Air Transat among others, that no Canadian government site was among them while several US government sites, an EU site and a Spanish ministry were, and described victims who paid fees of $180 and more than $200 or lost $6,000 in transfers. Neeman stressed that the host sites 'were abused, not complicit'. On 10 December 2026 Google's fraud and scams advisory, by Vice President of Trust & Safety Laurie Richardson, described fraud rings compromising third-party subpages such as municipal directories and unprotected .edu domains and, in one tactic Google says it disrupted, uploading hidden PDF brochures listing fake airline rebooking and bank fraud-desk numbers onto hijacked sites to disguise scam call centres as official resources.",
+    "limits": "The mechanism and the figures (more than 20 brands, hundreds of Canadian sites, 61 to 64 engines) come from Check Point's own research and its statements to the press; the victim cases were recounted by Check Point to The Canadian Press and were not independently confirmed, and the amounts are as reported, without currency specified. Google's advisory gives no figures and does not say whether the tactic it disrupted is the same operation Check Point tracked. Nobody has been identified or charged, and no court has ruled. Air Canada, Air Transat, WestJet and the other impersonated brands had no part in the fraud, and the universities, charities and public bodies whose upload forms were abused were, in Check Point's words, 'abused, not complicit'; their names are not given here.",
+    "analysis_date": "2026-12-06",
+    "checked_at": "2026-12-11",
+    "assessment": "Documented fraud · security researchers' findings, press reporting and a platform advisory",
+    "assessment_source": "Check Point Research; The Canadian Press; Google Trust & Safety",
+    "sources": [
+      {
+        "name": "The Canadian Press (as published by CP24)",
+        "short": "The Canadian Press",
+        "role": "Hundreds of Canadian sites hosting fake numbers, Air Canada and Air Transat impersonated, US, EU and Spanish government sites, victim cases from $180 to $6,000 · 6 December 2026",
+        "url": "https://cp24.com/news/canada/2026/12/07/scammers-posing-as-airline-agents-plant-fake-phone-numbers-on-trusted-canadian-sites"
+      },
+      {
+        "name": "Check Point Research",
+        "short": "Check Point",
+        "role": "Original research: five-stage operation, upload forms abused, more than 20 travel brands, zero antivirus detections, amplification through Meta ads and AI summaries · 21 October 2026",
+        "url": "https://blog.checkpoint.com/research/how-fraudulent-airline-support-numbers-exploit-search-results-and-ai-generated-answers"
+      },
+      {
+        "name": "Google, fraud and scams advisory (Trust & Safety)",
+        "short": "Google",
+        "role": "Hidden PDF brochures with fake airline rebooking and bank fraud-desk numbers on hijacked third-party sites, disrupted by Google · 10 December 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/"
+      },
+      {
+        "name": "Open Jaw",
+        "short": "Open Jaw",
+        "role": "Travel-trade summary of Check Point's reports and the Canadian Press story · 8 December 2026",
+        "url": "https://openjaw.com/newsroom/airline/2026/12/08/scammers-planting-fake-airline-support-numbers-on-canadian-websites/"
+      }
+    ],
+    "pathway": {
+      "heading": "How a scam number borrows a trusted website",
+      "intro": "Nobody hacked the sites and no malware was involved. The fraud is a phone number placed where people trust it. The control point is where the traveller gets the number.",
+      "steps": [
+        {
+          "label": "PLANT",
+          "title": "PDFs through public upload forms",
+          "text": "Templated 'how to contact [airline]' PDFs are uploaded through university, charity and government forms and served from the host's own address."
+        },
+        {
+          "label": "SURFACE",
+          "title": "Search results and AI answers",
+          "text": "The trusted address helps the file rank; the same number appears in ads, posts and AI summaries. Take support numbers only from the airline's own site, app or booking confirmation.",
+          "warning": true
+        },
+        {
+          "label": "CHARGE",
+          "title": "A call centre asks for fees",
+          "text": "The caller is pressed to pay a 'name correction' or refund fee, or to give card and booking details."
+        }
+      ],
+      "caption": "Documented public campaign, as described by Check Point, The Canadian Press and Google. No private record is reproduced here."
+    },
+    "es": {
+      "title": "El teléfono estaba en la web de una universidad. La aerolínea nunca lo había puesto allí.",
+      "short_title": "Teléfonos falsos de aerolíneas en webs de confianza",
+      "category": "Viajes",
+      "technique": "Números de atención falsos en PDF subidos a webs de confianza y amplificados por buscadores, redes sociales y respuestas de IA",
+      "subject": "Números falsos de atención al cliente de aerolíneas sembrados en webs de universidades, ONG y administraciones, según Check Point, The Canadian Press y Google, octubre–diciembre de 2026",
+      "summary": "Según investigadores de Check Point, una operación de fraude fabricó en serie PDF del tipo «cómo contactar con [marca]» con teléfonos de atención falsos de más de 20 marcas de viajes y los subió mediante formularios públicos a webs de universidades, ONG y administraciones, de modo que los archivos se servían desde direcciones de confianza y aparecían en buscadores, redes sociales y respuestas generadas por IA. Quien llamaba daba con un centro de llamadas que le presionaba para pagar tasas falsas o dar los datos de la tarjeta y de la reserva. The Canadian Press publicó casos canadienses el 6 de diciembre, y el aviso de fraude de diciembre de Google describe el mismo tipo de táctica: PDF ocultos con números falsos de cambio de vuelos y de departamentos antifraude de bancos en webs de terceros secuestradas.",
+      "lesson": "No saques nunca un teléfono de atención de un resultado de búsqueda, un PDF, un foro, un anuncio en redes o una respuesta de IA, por fiable que parezca la web donde está. Búscalo en la web o la app oficial de la aerolínea, o en la confirmación de tu reserva. Un agente de verdad no te pide una tasa por «corregir el nombre» o por el «reembolso» mediante transferencia, ni los datos de la tarjeta por teléfono, ni un código de un solo uso, ni acceso remoto. Si gestionas una web con formularios públicos de subida, no dejes los archivos subidos en carpetas públicas e indexables: un PDF con un número de teléfono no es malware y ningún antivirus lo va a detectar.",
+      "claim": "El teléfono oficial, publicado en una web de confianza",
+      "counterclaim": "El número de un centro de llamadas estafador, subido por un formulario público",
+      "audience": "Viajeros que buscan el teléfono de una aerolínea tras una cancelación, marcas de viajes y sus equipos de atención, y universidades, ONG y organismos públicos que aceptan archivos mediante formularios públicos",
+      "observations": [
+        "Check Point describe una operación en cinco fases: guías de «cómo contactar» generadas en masa a partir de plantillas, sembradas en webs y plataformas que aceptan contenido público, indexadas por buscadores y motores de respuesta con IA, encontradas por un viajero con una cancelación o un reembolso pendiente y, por último, rentabilizadas presionando a quien llama para que pague tasas o revele datos de la reserva y del pago.",
+        "Los archivos entraron por puntos de subida corrientes: formularios web de universidades, portales de empleo y sistemas de entrega de documentos de administraciones que dejan los archivos en direcciones públicas. Un PDF es un tipo de archivo esperado, así que supera la validación habitual.",
+        "Cuando Check Point volvió a analizar los archivos confirmados con entre 61 y 64 motores antivirus, ninguno marcó ni uno solo: lo único peligroso que contienen es el número de teléfono.",
+        "Los mismos números se repetían en anuncios de Instagram, páginas y publicaciones de Facebook y resúmenes de búsqueda de Facebook con la etiqueta «Resumido por Meta AI»; Check Point dice que el contenido parece pensado para que lo recojan los motores de respuesta con IA, con títulos en forma de pregunta y textos cargados de palabras clave.",
+        "Según The Canadian Press, Check Point calcula que cientos de webs canadienses alojaron los documentos falsos, que suplantaban a aerolíneas como Air Canada y Air Transat; entre ellas no había webs del Gobierno canadiense, pero sí webs federales, estatales y de condado de EE. UU., una web de la Unión Europea y la de un ministerio del Gobierno de España.",
+        "Casos que Check Point relató a The Canadian Press: quienes llamaron a un número falso de WestJet pagaron 180 dólares por «corregir el nombre del billete»; un hombre de Nueva Escocia que dio los datos de su reserva y de su tarjeta vio un cargo de más de 200 dólares y la cancelación de su billete de 2.000; en Vancouver, una cuenta falsa de atención de una aerolínea consiguió 6.000 dólares en transferencias tras una solicitud de reembolso, que el banco devolvió después con un contracargo."
+      ],
+      "source_summary": "Los investigadores de Check Point Ben Neeman y Ruty Davidson publicaron el 21 de octubre de 2026 un estudio sobre una campaña que suplanta a más de 20 marcas de viajes con teléfonos de atención falsos. Describen PDF y publicaciones generados en masa, subidos mediante formularios públicos a webs universitarias, gubernamentales y comerciales (entre los ejemplos, el portal de un gobierno estatal de EE. UU. y la web de un consulado extranjero), y amplificados después con anuncios de Instagram, publicaciones de Facebook y resúmenes de búsqueda de Meta AI; ninguno de los archivos confirmados fue detectado por entre 61 y 64 motores antivirus, y en siete semanas los operadores pasaron de exportar documentos de Google Docs a generarlos con scripts y con una aplicación de automatización propia. El 6 de diciembre de 2026 The Canadian Press informó, citando a Robert Falzon y Ben Neeman, de Check Point, de que cientos de webs canadienses —universidades, organizaciones benéficas, ONG y asociaciones profesionales— habían alojado los documentos, que suplantaban entre otras a Air Canada y Air Transat; de que no había webs del Gobierno canadiense entre ellas pero sí varias webs gubernamentales de EE. UU., una de la UE y la de un ministerio español; y describió víctimas que pagaron tasas de 180 y de más de 200 dólares o perdieron 6.000 dólares en transferencias. Neeman subrayó que las webs anfitrionas «fueron utilizadas de forma abusiva, no cómplices». El 10 de diciembre de 2026, el aviso de fraude y estafas de Google, firmado por la vicepresidenta de Confianza y Seguridad Laurie Richardson, describió redes de fraude que comprometen subpáginas de terceros, como directorios municipales y dominios .edu desprotegidos, y, en una táctica que Google dice haber desbaratado, suben a webs secuestradas folletos PDF ocultos con números falsos de cambio de vuelos y de departamentos antifraude de bancos para hacer pasar centros de llamadas estafadores por recursos oficiales.",
+      "limits": "El mecanismo y las cifras (más de 20 marcas, cientos de webs canadienses, entre 61 y 64 motores) proceden de la propia investigación de Check Point y de sus declaraciones a la prensa; los casos de víctimas los relató Check Point a The Canadian Press y no se han confirmado de forma independiente, y los importes se recogen tal como se publicaron, sin especificar la moneda. El aviso de Google no da cifras ni dice si la táctica que desbarató es la misma operación que siguió Check Point. No se ha identificado ni acusado a nadie y ningún tribunal se ha pronunciado. Air Canada, Air Transat, WestJet y las demás marcas suplantadas no tuvieron nada que ver con el fraude, y las universidades, ONG y organismos públicos cuyos formularios de subida se usaron fueron, en palabras de Check Point, «utilizados de forma abusiva, no cómplices»; aquí no se dan sus nombres.",
+      "assessment": "Fraude documentado · hallazgos de investigadores de seguridad, prensa y aviso de una plataforma",
+      "assessment_source": "Check Point Research; The Canadian Press; Google Confianza y Seguridad",
+      "sources": [
+        {
+          "name": "The Canadian Press (publicado por CP24)",
+          "short": "The Canadian Press",
+          "role": "Cientos de webs canadienses con teléfonos falsos, suplantación de Air Canada y Air Transat, webs gubernamentales de EE. UU., la UE y España, casos de víctimas de 180 a 6.000 dólares · 6 de diciembre de 2026",
+          "url": "https://cp24.com/news/canada/2026/12/07/scammers-posing-as-airline-agents-plant-fake-phone-numbers-on-trusted-canadian-sites"
+        },
+        {
+          "name": "Check Point Research",
+          "short": "Check Point",
+          "role": "Investigación original: operación en cinco fases, formularios de subida usados, más de 20 marcas de viajes, cero detecciones antivirus, amplificación con anuncios de Meta y resúmenes de IA · 21 de octubre de 2026",
+          "url": "https://blog.checkpoint.com/research/how-fraudulent-airline-support-numbers-exploit-search-results-and-ai-generated-answers"
+        },
+        {
+          "name": "Google, aviso de fraude y estafas (Confianza y Seguridad)",
+          "short": "Google",
+          "role": "Folletos PDF ocultos con números falsos de cambio de vuelos y de antifraude bancario en webs de terceros secuestradas, desbaratados por Google · 10 de diciembre de 2026",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/"
+        },
+        {
+          "name": "Open Jaw",
+          "short": "Open Jaw",
+          "role": "Resumen para el sector de viajes de los informes de Check Point y de la noticia de The Canadian Press · 8 de diciembre de 2026",
+          "url": "https://openjaw.com/newsroom/airline/2026/12/08/scammers-planting-fake-airline-support-numbers-on-canadian-websites/"
+        }
+      ],
+      "pathway": {
+        "heading": "Cómo un número estafador se aprovecha de una web de confianza",
+        "intro": "Nadie hackeó las webs y no hubo malware. El fraude es un número de teléfono colocado donde la gente confía. El punto de control es de dónde saca el viajero el número.",
+        "steps": [
+          {
+            "label": "SEMBRAR",
+            "title": "PDF por formularios públicos de subida",
+            "text": "PDF de plantilla del tipo «cómo contactar con [aerolínea]» se suben por formularios de universidades, ONG y administraciones y se sirven desde la propia dirección de la web."
+          },
+          {
+            "label": "APARECER",
+            "title": "Resultados de búsqueda y respuestas de IA",
+            "text": "La dirección de confianza ayuda a posicionar el archivo; el mismo número sale en anuncios, publicaciones y resúmenes de IA. Saca el teléfono solo de la web o la app de la aerolínea o de la confirmación de tu reserva.",
+            "warning": true
+          },
+          {
+            "label": "COBRAR",
+            "title": "Un centro de llamadas pide tasas",
+            "text": "A quien llama se le presiona para pagar una tasa por «corregir el nombre» o por el reembolso, o para dar los datos de la tarjeta y de la reserva."
+          }
+        ],
+        "caption": "Campaña pública documentada, tal como la describen Check Point, The Canadian Press y Google. No se reproduce aquí ningún registro privado."
+      }
+    }
+  },
+  {
     "id": "SA-253",
     "slug": "fake-coinbase-security-alert-safe-wallet-seed-phrase",
     "title": "The alert said your account was under attack. The attack was the alert.",
