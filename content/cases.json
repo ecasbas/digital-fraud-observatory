@@ -11937,5 +11937,90 @@
       }
     ],
     "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-261",
+    "slug": "victorinoxitaly-com",
+    "title": "A famous brand. A price too good to be true.",
+    "short_title": "The brand storefront",
+    "category": "Shopping",
+    "technique": "Deceptive storefront",
+    "kind": "capture",
+    "subject": "victorinoxitaly.com",
+    "summary": "Captured on 2026-12-11: victorinoxitaly.com, an online shop that Desenmascara's AI-assisted analysis rated fraudulent at 91/100.",
+    "lesson": "Check who operates a shop before trusting its sale. A famous brand and a deep discount prove nothing about who takes your money.",
+    "image": "victorinoxitaly-com.png",
+    "image_source": "https://desenmascara.me/screens/e7952d3f34f9ed74.png",
+    "image_alt": "Archived capture of victorinoxitaly.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who operates this shop?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: runs the same uncommon shop software as 4 sites we published as fraudulent.",
+      "The source report records: website status (checked on 11/12/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 91/100 for victorinoxitaly.com, based on AI-assisted analysis. Its analysis says: “This is an Italian-language Victorinox-branded ecommerce storefront displaying Swiss Army knives, kitchen tools, watches, luggage, and prominent sale pricing.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-11",
+    "checked_at": "2026-12-11",
+    "assessment": "Fraudulent · 91/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/ffca86fb-011e-4570-a97c-2b362aced239"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-10-23 through Guizhou Zhongyu Zhike Network Technology Co., Ltd..",
+        "url": "https://lookup.icann.org/en/lookup?name=victorinoxitaly.com"
+      }
+    ],
+    "audience": "Online shoppers"
+  },
+  {
+    "id": "SA-262",
+    "slug": "swingvextrade-com",
+    "title": "Crypto earnings, on a site nobody stands behind.",
+    "short_title": "The wallet lure",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
+    "kind": "capture",
+    "subject": "swingvextrade.com",
+    "summary": "Desenmascara flagged swingvextrade.com as fraudulent (90/100). The site presented itself as a crypto platform.",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "swingvextrade-com.png",
+    "image_source": "https://desenmascara.me/screens/b50080bded4f2b61.png",
+    "image_alt": "Archived capture of swingvextrade.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: domain registered today."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 90/100 for swingvextrade.com, based on AI-assisted analysis. Its analysis says: “Swingvex Trade is a newly registered financial trading platform offering forex, CFDs, stocks, commodities, and cryptocurrency accounts, with a login and deposit workflow.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-09",
+    "checked_at": "2026-12-11",
+    "assessment": "Fraudulent · 90/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/ad38f5bd-4dca-4457-a5a6-31c1bcce03ba"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-08 through TuringSign Inc. d/b/a Cosmotown.",
+        "url": "https://lookup.icann.org/en/lookup?name=swingvextrade.com"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
   }
 ]
