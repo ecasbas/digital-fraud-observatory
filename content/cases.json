@@ -12022,5 +12022,90 @@
       }
     ],
     "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-263",
+    "slug": "secureservicebank-com",
+    "title": "Automated profits, promised by nobody you can find.",
+    "short_title": "The trading platform",
+    "category": "Investment",
+    "technique": "High-return promise",
+    "kind": "capture",
+    "subject": "secureservicebank.com",
+    "summary": "An archived look at secureservicebank.com, an investment or trading platform assessed as fraudulent by Desenmascara (AI-assisted analysis, 95/100).",
+    "lesson": "Before investing, verify the firm in the relevant regulator register and treat guaranteed or effortless returns as a warning sign.",
+    "image": "secureservicebank-com.png",
+    "image_source": "https://desenmascara.me/screens/e882bc2eda32a7d2.png",
+    "image_alt": "Archived capture of secureservicebank.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this firm authorised to take your money?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for secureservicebank.com, based on AI-assisted analysis. Its analysis says: “Our analysis rated secureservicebank.com fraudulent on 2026-12-12 at 03:24 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-12",
+    "checked_at": "2026-12-12",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/440dda6a-0824-4231-91bd-f56bb689aa5a"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2025-06-09 through TuringSign Inc. d/b/a Cosmotown.",
+        "url": "https://lookup.icann.org/en/lookup?name=secureservicebank.com"
+      }
+    ],
+    "audience": "Retail investors"
+  },
+  {
+    "id": "SA-264",
+    "slug": "victorinox-suomi-com",
+    "title": "A famous brand. A price too good to be true.",
+    "short_title": "The brand storefront",
+    "category": "Shopping",
+    "technique": "Deceptive storefront",
+    "kind": "capture",
+    "subject": "victorinox-suomi.com",
+    "summary": "victorinox-suomi.com presented itself as an online shop. Desenmascara rated it fraudulent (91/100) after AI-assisted analysis.",
+    "lesson": "Check who operates a shop before trusting its sale. A famous brand and a deep discount prove nothing about who takes your money.",
+    "image": "victorinox-suomi-com.png",
+    "image_source": "https://desenmascara.me/screens/e3aa050dee6a9bb2.png",
+    "image_alt": "Archived capture of victorinox-suomi.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who operates this shop?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: runs the same uncommon shop software as 4 sites we published as fraudulent.",
+      "The source report records: website status (checked on 11/12/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 91/100 for victorinox-suomi.com, based on AI-assisted analysis. Its analysis says: “This is a Finnish-language Victorinox-branded ecommerce storefront selling Swiss Army knives, kitchen knives, watches, and luggage with prominent 25–35% discounts and free delivery/returns.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-11",
+    "checked_at": "2026-12-12",
+    "assessment": "Fraudulent · 91/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/bfcecf66-e887-49dc-8f69-e09d373ec34b"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-10-17 through Vantage of Convergence (Chengdu) Technology Co., Ltd..",
+        "url": "https://lookup.icann.org/en/lookup?name=victorinox-suomi.com"
+      }
+    ],
+    "audience": "Online shoppers"
   }
 ]
