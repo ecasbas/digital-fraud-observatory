@@ -12192,5 +12192,90 @@
       }
     ],
     "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-267",
+    "slug": "veltronswealth-com",
+    "title": "A crypto platform. A wallet you should not connect.",
+    "short_title": "The crypto earnings site",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
+    "kind": "capture",
+    "subject": "veltronswealth.com",
+    "summary": "An archived look at veltronswealth.com, a crypto platform assessed as fraudulent by Desenmascara (AI-assisted analysis, 88/100).",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "veltronswealth-com.png",
+    "image_source": "https://desenmascara.me/screens/5fb240be53a26bd0.png",
+    "image_alt": "Archived capture of veltronswealth.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: domain registered 1 day ago."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 88/100 for veltronswealth.com, based on AI-assisted analysis. Its analysis says: “This is a newly created investment and cryptocurrency trading site presenting Veltrons Wealth as a global wealth manager, broker, lender, and provider of fixed-return investment plans.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-13",
+    "checked_at": "2026-12-13",
+    "assessment": "Fraudulent · 88/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/2206e27e-3622-4fd4-bc95-51ac9de353e3"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-11 through Gransy, s.r.o..",
+        "url": "https://lookup.icann.org/en/lookup?name=veltronswealth.com"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-268",
+    "slug": "atlasglobalfunding-online",
+    "title": "A trading desk with no regulator on record.",
+    "short_title": "The returns promise",
+    "category": "Investment",
+    "technique": "High-return promise",
+    "kind": "capture",
+    "subject": "atlasglobalfunding.online",
+    "summary": "atlasglobalfunding.online presented itself as an investment or trading platform. Desenmascara rated it fraudulent (88/100) after AI-assisted analysis.",
+    "lesson": "Before investing, verify the firm in the relevant regulator register and treat guaranteed or effortless returns as a warning sign.",
+    "image": "atlasglobalfunding-online.png",
+    "image_source": "https://desenmascara.me/screens/33abbefd98a751fd.png",
+    "image_alt": "Archived capture of atlasglobalfunding.online, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this firm authorised to take your money?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: hosted on an address where 34 of 38 domains people asked us about are flagged (89%).",
+      "The source report records: domain registered 1 day ago."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 88/100 for atlasglobalfunding.online, based on AI-assisted analysis. Its analysis says: “This is a polished English-language banking and funding landing page presenting Atlas Global Funding as a global financial institution, with secure-account enrollment, international transfers, grants, investment opportunities, cards, and a displayed account balance.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-13",
+    "checked_at": "2026-12-13",
+    "assessment": "Fraudulent · 88/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/8b82af46-010c-45a6-9545-960d30d4bfe0"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-11 through NAMECHEAP INC.",
+        "url": "https://lookup.icann.org/en/lookup?name=atlasglobalfunding.online"
+      }
+    ],
+    "audience": "Retail investors"
   }
 ]
