@@ -1,5 +1,154 @@
 [
   {
+    "id": "SA-271",
+    "slug": "walletlink-browser-extension-swaps-bank-transfer-iban",
+    "title": "You typed the right IBAN. Your browser sent the money somewhere else.",
+    "short_title": "The extension that rewrites your bank transfer",
+    "category": "Banking",
+    "technique": "Fake invoice, rogue browser extension and transfer hijacking (IBAN swap)",
+    "kind": "incident",
+    "audience": "Anyone who pays or approves bank transfers from a Windows computer, especially small businesses and accounts staff in Italy and Germany, and bank fraud teams",
+    "subject": "'WalletLink' malicious browser extension reported by Cleafy, building on earlier D3Lab research, December 2026",
+    "summary": "According to the fraud-prevention firm Cleafy, a fraud kit it calls WalletLink installs a malicious extension in Chrome on Windows and waits for the victim to make a bank transfer. At the confirmation step it swaps in the criminals' beneficiary details, sometimes raising the amount, and then rewrites every later screen, balance and history so the victim keeps seeing the transfer they meant to make. Cleafy counts 14 targeted banking apps in Italy and Germany. No victim count or losses have been published.",
+    "lesson": "The screen of the computer you are paying from is not proof. Check the payee, IBAN and amount on a second channel, such as the bank's push notification or app on your phone, before you approve, and if they differ, stop and call the number on your card. Never open an 'invoice' that ends in .js (turn on file extensions in Windows), and never paste a command into Run or PowerShell because a web page tells you to. In chrome://extensions, look for an extension you did not install, especially one named 'Cloud' plus random letters, or marked as installed by your administrator on a home PC. If you find one, removing it is not enough: Cleafy advises wiping the computer and changing passwords from a clean device. Banks: require strong authentication when a payee is added or changed, and show the real beneficiary on a separate channel.",
+    "claim": "The transfer you see on screen is the transfer you make",
+    "counterclaim": "The browser shows your payee and sends the attackers' payee",
+    "observations": [
+      "The first infection route, documented by D3Lab in June 2026, was an Italian-language email about an invoice ('Fattura #…') with an attachment named like 'Fattura-….pfd.js': a Windows JavaScript file made to look like a PDF.",
+      "Once opened, the script started a hidden PowerShell process that wrote Chrome policy settings so the extension appeared to be 'an administrator-controlled deployment', bypassing the Chrome Web Store. D3Lab found the extension, named 'Cloud' plus random letters, acting with a companion Windows program as a remote-command backdoor.",
+      "Cleafy, which says it has tracked the kit since late August 2026, describes the fraud module: it 'hijacks the transfer confirmation, swaps in attacker recipient details (optionally inflating the amount within ceilings), then masks every later view so the victim sees their own data', including balances and transaction history.",
+      "Buttons to export a receipt or PDF are replaced with a fake error, so the victim cannot obtain a document showing the real beneficiary. Other modules show fake overlays to capture one-time codes and replace the bank's support phone numbers so the victim calls the criminals.",
+      "Cleafy also found on the attackers' servers the material for a second route, a fake 'verification' page (ClickFix) that tells the visitor to paste a command into Windows; it calls this only a potential vector and has not found a site hosting it."
+    ],
+    "source_summary": "On 10 December 2026 Cleafy, a Milan-based fraud-prevention company, published research on a fraud kit it calls WalletLink: a malicious Chrome extension, with a Windows helper program, that manipulates online banking sessions. Cleafy says the extension changes the beneficiary, and sometimes the amount, of transfers the victim starts, then rewrites later pages, balances and history and blocks receipt exports; it lists 'IBAN swap + SEPA Instant fraud' among the techniques. It also steals cookies, tokens and credentials and can run commands on the computer. Cleafy counts 14 targeted applications 'distributed between Italy and Germany' at the time of writing, does not name the banks, names no attacker, and links the kit to an infection chain that the Italian firm D3Lab documented in June 2026. D3Lab's report describes that chain (fake invoice email, '.pfd.js' attachment, hidden PowerShell, Chrome enterprise policy abuse, native messaging backdoor) but does not mention banks or transfers. Malwarebytes (10 December) and The Hacker News (11 December) reported Cleafy's findings; The Hacker News notes that Cleafy 'has not published any count of victims or money lost'.",
+    "limits": "This case rests on research by two security firms and press coverage of it. No police or court has confirmed it, no victims or losses have been published, the 14 banks are not named, and no attacker has been identified. Cleafy's evidence comes from its own monitoring and from devices examined in an incident response for a client. The link between D3Lab's June campaign, which showed a backdoor but no bank fraud, and the transfer-hijacking kit is Cleafy's analysis, based on shared extension naming and a shared campaign tag. The second infection route (ClickFix) is described by Cleafy as only potential. Cleafy's summary says 'across Europe' while its count covers Italy and Germany only. Whether the bank's own SMS or app confirmation shows the real beneficiary is not stated directly. The banks, Google and the maker of the legitimately signed program abused to load the malware are not accused of anything: the compromise is on the victim's computer.",
+    "analysis_date": "2026-12-10",
+    "checked_at": "2026-12-14",
+    "assessment": "Documented fraud technique · security vendor research",
+    "assessment_source": "Cleafy; D3Lab; Malwarebytes; The Hacker News",
+    "sources": [
+      {
+        "name": "Cleafy Labs",
+        "short": "Cleafy",
+        "role": "Original research on the WalletLink kit: transfer hijacking, masking of later screens, 14 target apps in Italy and Germany, infection chains and defences · 10 December 2026",
+        "url": "https://www.cleafy.com/cleafy-labs/walletlink-a-malicious-browser-extension-adapted-for-fraud-operations"
+      },
+      {
+        "name": "D3Lab",
+        "short": "D3Lab",
+        "role": "Independent earlier analysis of the fake-invoice '.pfd.js' chain, the Chrome policy abuse and the native messaging backdoor in Italy · 22 June 2026",
+        "url": "https://www.d3lab.net/breaking-out-of-chromes-sandbox-a-native-messaging-backdoor-observed-in-italy/"
+      },
+      {
+        "name": "Malwarebytes",
+        "short": "Malwarebytes",
+        "role": "Consumer-facing coverage of Cleafy's findings and advice to check transfers on a second channel · 10 December 2026",
+        "url": "https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers"
+      },
+      {
+        "name": "The Hacker News",
+        "short": "The Hacker News",
+        "role": "Coverage of Cleafy's report, noting that no victim count or losses have been published · 11 December 2026",
+        "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
+      }
+    ],
+    "pathway": {
+      "heading": "How a fake invoice turns into a transfer to someone else",
+      "intro": "The bank is not breached and the victim is not asked to send money anywhere new. The victim makes an ordinary transfer, and the browser changes it on the way. The control point is the moment you approve, on a device other than the infected one.",
+      "steps": [
+        {
+          "label": "INFECT",
+          "title": "An 'invoice' that is a script",
+          "text": "A '.pfd.js' attachment runs hidden PowerShell and installs a 'Cloud…' extension as if your administrator had deployed it."
+        },
+        {
+          "label": "SWAP",
+          "title": "The IBAN changes at confirmation",
+          "text": "You start a normal transfer; the extension inserts the criminals' beneficiary, sometimes a higher amount. Check payee and amount on your phone or bank app before approving.",
+          "warning": true
+        },
+        {
+          "label": "HIDE",
+          "title": "Every later screen lies",
+          "text": "Balances, history and confirmation show your original transfer, and receipt downloads fail, so nothing looks wrong."
+        }
+      ],
+      "caption": "Documented technique, as described by Cleafy and D3Lab. No private record is reproduced here."
+    },
+    "es": {
+      "title": "Escribiste el IBAN correcto. Tu navegador mandó el dinero a otro sitio.",
+      "short_title": "La extensión que reescribe tu transferencia",
+      "category": "Banca",
+      "technique": "Factura falsa, extensión maliciosa del navegador y secuestro de transferencias (cambio de IBAN)",
+      "subject": "Extensión maliciosa «WalletLink» descrita por Cleafy a partir de una investigación previa de D3Lab, diciembre de 2026",
+      "summary": "Según la empresa de prevención del fraude Cleafy, un kit de fraude al que llama WalletLink instala una extensión maliciosa en Chrome para Windows y espera a que la víctima haga una transferencia. En el paso de confirmación pone los datos del beneficiario de los delincuentes, a veces sube el importe, y luego reescribe todas las pantallas, saldos e historial posteriores para que la víctima siga viendo la transferencia que quería hacer. Cleafy cuenta 14 apps bancarias atacadas en Italia y Alemania. No se han publicado cifras de víctimas ni de pérdidas.",
+      "lesson": "La pantalla del ordenador desde el que pagas no es una prueba. Comprueba beneficiario, IBAN e importe por otro canal, como la notificación o la app del banco en el móvil, antes de aprobar; si no coinciden, para y llama al número de tu tarjeta. No abras nunca una «factura» que termine en .js (activa las extensiones de archivo en Windows) y no pegues nunca un comando en Ejecutar o PowerShell porque te lo pida una web. En chrome://extensions busca extensiones que no hayas instalado tú, sobre todo una llamada «Cloud» seguida de letras al azar o marcada como instalada por tu administrador en un ordenador de casa. Si la encuentras, quitarla no basta: Cleafy aconseja formatear el equipo y cambiar las contraseñas desde un dispositivo limpio. Bancos: exigid autenticación reforzada al añadir o cambiar un beneficiario y mostrad el beneficiario real por un canal separado.",
+      "claim": "La transferencia que ves en pantalla es la que haces",
+      "counterclaim": "El navegador te enseña tu beneficiario y envía el de los atacantes",
+      "audience": "Cualquiera que haga o apruebe transferencias desde un ordenador con Windows, sobre todo pymes y administración en Italia y Alemania, y equipos de fraude de los bancos",
+      "observations": [
+        "La primera vía de infección, documentada por D3Lab en junio de 2026, era un correo en italiano sobre una factura («Fattura #…») con un adjunto llamado como «Fattura-….pfd.js»: un archivo JavaScript de Windows disfrazado de PDF.",
+        "Al abrirlo, el script lanzaba un proceso oculto de PowerShell que escribía directivas de Chrome para que la extensión pareciera «un despliegue controlado por el administrador», sin pasar por la Chrome Web Store. D3Lab vio que la extensión, llamada «Cloud» más letras al azar, funcionaba con un programa auxiliar de Windows como puerta trasera para ejecutar órdenes a distancia.",
+        "Cleafy, que dice seguir el kit desde finales de agosto de 2026, describe el módulo de fraude: «secuestra la confirmación de la transferencia, introduce los datos del destinatario del atacante (inflando opcionalmente el importe dentro de unos límites) y después enmascara todas las vistas posteriores para que la víctima vea sus propios datos», saldos e historial incluidos.",
+        "Los botones para descargar el justificante o el PDF se sustituyen por un error falso, así que la víctima no puede conseguir un documento con el beneficiario real. Otros módulos muestran ventanas falsas para capturar códigos de un solo uso y cambian los teléfonos de atención del banco para que la víctima llame a los delincuentes.",
+        "Cleafy encontró además en los servidores de los atacantes el material de una segunda vía, una falsa página de «verificación» (ClickFix) que pide pegar un comando en Windows; la considera solo un vector posible y no ha encontrado ninguna web que la aloje."
+      ],
+      "source_summary": "El 10 de diciembre de 2026 Cleafy, empresa milanesa de prevención del fraude, publicó una investigación sobre un kit de fraude al que llama WalletLink: una extensión maliciosa de Chrome, con un programa auxiliar en Windows, que manipula las sesiones de banca online. Según Cleafy, la extensión cambia el beneficiario, y a veces el importe, de las transferencias que inicia la víctima, reescribe después páginas, saldos e historial y bloquea la descarga de justificantes; entre las técnicas enumera «cambio de IBAN + fraude con SEPA Instant». También roba cookies, tokens y credenciales y puede ejecutar órdenes en el ordenador. Cleafy cuenta 14 aplicaciones atacadas «repartidas entre Italia y Alemania» en el momento de escribir, no nombra los bancos ni a ningún atacante, y vincula el kit a una cadena de infección que la firma italiana D3Lab documentó en junio de 2026. El informe de D3Lab describe esa cadena (correo con factura falsa, adjunto «.pfd.js», PowerShell oculto, abuso de las directivas empresariales de Chrome, puerta trasera por native messaging) pero no menciona bancos ni transferencias. Malwarebytes (10 de diciembre) y The Hacker News (11 de diciembre) se hicieron eco de lo publicado por Cleafy; The Hacker News señala que Cleafy «no ha publicado ninguna cifra de víctimas ni de dinero perdido».",
+      "limits": "Este caso se apoya en la investigación de dos empresas de seguridad y en la prensa que la recoge. Ninguna policía ni tribunal lo ha confirmado, no se han publicado víctimas ni pérdidas, los 14 bancos no se nombran y no hay ningún atacante identificado. Las pruebas de Cleafy proceden de su propia monitorización y de equipos examinados en la respuesta a un incidente de un cliente. La relación entre la campaña de junio que vio D3Lab, que mostraba una puerta trasera pero no fraude bancario, y el kit que secuestra transferencias es un análisis de Cleafy, basado en el nombre compartido de la extensión y en una etiqueta de campaña común. La segunda vía de infección (ClickFix) es, según Cleafy, solo posible. El resumen de Cleafy dice «en toda Europa», pero su recuento solo abarca Italia y Alemania. No se dice expresamente si el SMS o la app del propio banco muestran el beneficiario real. No se acusa de nada a los bancos, a Google ni al fabricante del programa firmado legítimamente del que se abusó para cargar el malware: el compromiso está en el ordenador de la víctima.",
+      "assessment": "Técnica de fraude documentada · investigación de empresas de seguridad",
+      "assessment_source": "Cleafy; D3Lab; Malwarebytes; The Hacker News",
+      "sources": [
+        {
+          "name": "Cleafy Labs",
+          "short": "Cleafy",
+          "role": "Investigación original sobre el kit WalletLink: secuestro de transferencias, enmascarado de pantallas posteriores, 14 apps atacadas en Italia y Alemania, cadenas de infección y defensas · 10 de diciembre de 2026",
+          "url": "https://www.cleafy.com/cleafy-labs/walletlink-a-malicious-browser-extension-adapted-for-fraud-operations"
+        },
+        {
+          "name": "D3Lab",
+          "short": "D3Lab",
+          "role": "Análisis independiente y anterior de la cadena de la factura falsa «.pfd.js», el abuso de las directivas de Chrome y la puerta trasera por native messaging en Italia · 22 de junio de 2026",
+          "url": "https://www.d3lab.net/breaking-out-of-chromes-sandbox-a-native-messaging-backdoor-observed-in-italy/"
+        },
+        {
+          "name": "Malwarebytes",
+          "short": "Malwarebytes",
+          "role": "Cobertura para el público general de lo hallado por Cleafy y consejo de comprobar las transferencias por otro canal · 10 de diciembre de 2026",
+          "url": "https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers"
+        },
+        {
+          "name": "The Hacker News",
+          "short": "The Hacker News",
+          "role": "Cobertura del informe de Cleafy que señala que no se han publicado víctimas ni pérdidas · 11 de diciembre de 2026",
+          "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
+        }
+      ],
+      "pathway": {
+        "heading": "Cómo una factura falsa acaba en una transferencia a otra persona",
+        "intro": "No se ataca al banco ni se pide a la víctima que mande dinero a un sitio nuevo. La víctima hace una transferencia normal y el navegador la cambia por el camino. El punto de control es el momento de aprobarla, en un dispositivo distinto del infectado.",
+        "steps": [
+          {
+            "label": "INFECTAR",
+            "title": "Una «factura» que es un script",
+            "text": "Un adjunto «.pfd.js» lanza PowerShell oculto e instala una extensión «Cloud…» como si la hubiera desplegado tu administrador."
+          },
+          {
+            "label": "CAMBIAR",
+            "title": "El IBAN cambia al confirmar",
+            "text": "Inicias una transferencia normal; la extensión mete el beneficiario de los delincuentes, a veces con más importe. Comprueba beneficiario e importe en el móvil o en la app del banco antes de aprobar.",
+            "warning": true
+          },
+          {
+            "label": "OCULTAR",
+            "title": "Todas las pantallas siguientes mienten",
+            "text": "Saldos, historial y confirmación muestran tu transferencia original y la descarga del justificante falla, así que nada parece raro."
+          }
+        ],
+        "caption": "Técnica documentada, tal como la describen Cleafy y D3Lab. No se reproduce aquí ningún registro privado."
+      }
+    }
+  },
+  {
     "id": "SA-260",
     "slug": "fake-airline-helpline-pdfs-planted-on-trusted-sites",
     "title": "The phone number was on a university website. The airline had never put it there.",
