@@ -11645,47 +11645,6 @@
     "audience": "Online shoppers"
   },
   {
-    "id": "SA-252",
-    "slug": "swissrolexdate-com",
-    "title": "A familiar page. The wrong address.",
-    "short_title": "The lookalike login",
-    "category": "Phishing",
-    "technique": "Credential phishing",
-    "kind": "capture",
-    "subject": "swissrolexdate.com",
-    "summary": "swissrolexdate.com presented itself as a familiar online service. Desenmascara rated it fraudulent (91/100) after AI-assisted analysis.",
-    "lesson": "Open a service from its official app or a saved address, never from a link you were sent, before entering a password or payment details.",
-    "image": "swissrolexdate-com.png",
-    "image_source": "https://desenmascara.me/screens/c2cab0dbfeed4853.png",
-    "image_alt": "Archived capture of swissrolexdate.com, a website assessed as fraudulent.",
-    "claim": "An operating online service",
-    "counterclaim": "Is this the real service's own address?",
-    "observations": [
-      "The source report records: website status (checked on 07/12/2026): active: it was serving content."
-    ],
-    "source_summary": "Desenmascara publishes a Fraudulent assessment of 91/100 for swissrolexdate.com, based on AI-assisted analysis. Its analysis says: “This domain (swissrolexdate.com) carries the brand name 'Rolex' inside the domain name alongside extra terms, registered only 177 days ago — the structure typical of brand-impersonation phishing/smishing kits, not the brand's official site.” Follow the report for the full rationale, evidence and any later correction.",
-    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
-    "analysis_date": "2026-12-07",
-    "checked_at": "2026-12-08",
-    "assessment": "Fraudulent · 91/100",
-    "assessment_source": "desenmascara.me · AI-assisted analysis",
-    "sources": [
-      {
-        "name": "desenmascara.me",
-        "short": "Desenmascara",
-        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
-        "url": "https://desenmascara.me/analisis/5cb0832b-c7bd-4bac-8f9d-d60cb3074bad"
-      },
-      {
-        "name": "ICANN Registration Data Lookup",
-        "short": "ICANN",
-        "role": "Public registration record. At analysis time it showed the domain registered on 2026-06-13 through Cloudflare, Inc..",
-        "url": "https://lookup.icann.org/en/lookup?name=swissrolexdate.com"
-      }
-    ],
-    "audience": "Anyone asked to sign in or confirm details"
-  },
-  {
     "id": "SA-254",
     "slug": "swisspost-chh-com",
     "title": "Cards and accounts, offered by no bank on record.",
@@ -12277,5 +12236,90 @@
       }
     ],
     "audience": "Retail investors"
+  },
+  {
+    "id": "SA-269",
+    "slug": "primeroyaltrustcapital-com",
+    "title": "Automated profits, promised by nobody you can find.",
+    "short_title": "The trading platform",
+    "category": "Investment",
+    "technique": "High-return promise",
+    "kind": "capture",
+    "subject": "primeroyaltrustcapital.com",
+    "summary": "Captured on 2026-12-14: primeroyaltrustcapital.com, an investment or trading platform that Desenmascara's AI-assisted analysis rated fraudulent at 95/100.",
+    "lesson": "Before investing, verify the firm in the relevant regulator register and treat guaranteed or effortless returns as a warning sign.",
+    "image": "primeroyaltrustcapital-com.png",
+    "image_source": "https://desenmascara.me/screens/caf59709a1658f35.png",
+    "image_alt": "Archived capture of primeroyaltrustcapital.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this firm authorised to take your money?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for primeroyaltrustcapital.com, based on AI-assisted analysis. Its analysis says: “Our analysis rated primeroyaltrustcapital.com fraudulent on 2026-12-14 at 03:16 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-14",
+    "checked_at": "2026-12-14",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/cf149a46-99c1-417a-8875-479cd5479fb9"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-07-23 through Global Domain Group LLC.",
+        "url": "https://lookup.icann.org/en/lookup?name=primeroyaltrustcapital.com"
+      }
+    ],
+    "audience": "Retail investors"
+  },
+  {
+    "id": "SA-270",
+    "slug": "globalmarketcapital-icu",
+    "title": "A crypto platform. A wallet you should not connect.",
+    "short_title": "The crypto earnings site",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
+    "kind": "capture",
+    "subject": "globalmarketcapital.icu",
+    "summary": "Desenmascara flagged globalmarketcapital.icu as fraudulent (89/100). The site presented itself as a crypto platform.",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "globalmarketcapital-icu.png",
+    "image_source": "https://desenmascara.me/screens/1ce104b06f3a0723.png",
+    "image_alt": "Archived capture of globalmarketcapital.icu, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: hosted on an address where 8 of 9 domains people asked us about are flagged (89%).",
+      "The source report records: domain registered 5 days ago."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 89/100 for globalmarketcapital.icu, based on AI-assisted analysis. Its analysis says: “This is a cryptocurrency and leveraged-trading platform advertising deposit bonuses up to 100%, VIP rewards tied to large USDT recharges, binary trading, forex, and commodities.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-14",
+    "checked_at": "2026-12-14",
+    "assessment": "Fraudulent · 89/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/82523ee2-391c-4230-998d-a7863f5307c7"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-09 through Global Domain Group LLC.",
+        "url": "https://lookup.icann.org/en/lookup?name=globalmarketcapital.icu"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
   }
 ]
