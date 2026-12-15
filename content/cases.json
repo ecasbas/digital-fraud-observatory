@@ -12555,5 +12555,90 @@
       }
     ],
     "audience": "Retail investors"
+  },
+  {
+    "id": "SA-274",
+    "slug": "xcrestcapitals-com",
+    "title": "Online banking from a bank nobody licensed.",
+    "short_title": "The card offer",
+    "category": "Banking",
+    "technique": "Financial-service facade",
+    "kind": "capture",
+    "subject": "xcrestcapitals.com",
+    "summary": "Desenmascara flagged xcrestcapitals.com as fraudulent (100/100). The site presented itself as a bank or financial service.",
+    "lesson": "Use your bank's official app, domain or support channel before entering credentials or payment details, and check any new bank in the regulator's register.",
+    "image": "xcrestcapitals-com.png",
+    "image_source": "https://desenmascara.me/screens/7be659b70f80f34d.png",
+    "image_alt": "Archived capture of xcrestcapitals.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this a bank any regulator has heard of?",
+    "observations": [
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: hosted on an address where 37 of 41 domains people asked us about are flagged (90%).",
+      "The source report records: website status (checked on 14/12/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 100/100 for xcrestcapitals.com, based on AI-assisted analysis. Its analysis says: “Our analysis rated xcrestcapitals.com fraudulent on 2026-12-14 at 10:46 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-14",
+    "checked_at": "2026-12-15",
+    "assessment": "Fraudulent · 100/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/9a40785a-2b95-468e-b180-201319f68e1f"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-11-30 through TuringSign Inc. d/b/a Cosmotown.",
+        "url": "https://lookup.icann.org/en/lookup?name=xcrestcapitals.com"
+      }
+    ],
+    "audience": "Bank customers and payment users"
+  },
+  {
+    "id": "SA-275",
+    "slug": "exploreglobalassets-org",
+    "title": "Automated profits, promised by nobody you can find.",
+    "short_title": "The trading platform",
+    "category": "Investment",
+    "technique": "High-return promise",
+    "kind": "capture",
+    "subject": "exploreglobalassets.org",
+    "summary": "An archived look at exploreglobalassets.org, an investment or trading platform assessed as fraudulent by Desenmascara (AI-assisted analysis, 97/100).",
+    "lesson": "Before investing, verify the firm in the relevant regulator register and treat guaranteed or effortless returns as a warning sign.",
+    "image": "exploreglobalassets-org.png",
+    "image_source": "https://desenmascara.me/screens/876636ad3e146afc.png",
+    "image_alt": "Archived capture of exploreglobalassets.org, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this firm authorised to take your money?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: domain registered today."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 97/100 for exploreglobalassets.org, based on AI-assisted analysis. Its analysis says: “This is a newly registered investment and CFD/forex trading site branded “Explore Global Assests,” offering account opening, copy trading, portfolio investment, and claims of transparent returns.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-15",
+    "checked_at": "2026-12-15",
+    "assessment": "Fraudulent · 97/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/5c378753-8090-4bb6-a96b-f53a95f02e21"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-14 through Name.com, Inc..",
+        "url": "https://lookup.icann.org/en/lookup?name=exploreglobalassets.org"
+      }
+    ],
+    "audience": "Retail investors"
   }
 ]
