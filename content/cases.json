@@ -12849,5 +12849,84 @@
       }
     ],
     "audience": "Retail investors"
+  },
+  {
+    "id": "SA-279",
+    "slug": "swarovski-sale-com",
+    "title": "A famous brand. A price too good to be true.",
+    "short_title": "The brand storefront",
+    "category": "Shopping",
+    "technique": "Deceptive storefront",
+    "kind": "capture",
+    "subject": "swarovski-sale.com",
+    "summary": "An archived look at swarovski-sale.com, an online shop assessed as fraudulent by Desenmascara (AI-assisted analysis, 95/100).",
+    "lesson": "Check who operates a shop before trusting its sale. A famous brand and a deep discount prove nothing about who takes your money.",
+    "image": "swarovski-sale-com.png",
+    "image_source": "https://desenmascara.me/screens/6ab52aacd4816bf7.png",
+    "image_alt": "Archived capture of swarovski-sale.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who operates this shop?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: website status (checked on 16/12/2026): active: it was serving content.",
+      "The source report records: domain registered 11 days ago."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for swarovski-sale.com, based on AI-assisted analysis. Its analysis says: “This is a polished e-commerce storefront impersonating Swarovski, using the Swarovski name, branding, product catalog, and historical brand claims on the unrelated domain swarovski-sale.com.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-16",
+    "checked_at": "2026-12-16",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/8cb8e6bb-b1a5-47ee-8c1f-544993ed2d94"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-05 through Dominet (HK) Limited.",
+        "url": "https://lookup.icann.org/en/lookup?name=swarovski-sale.com"
+      }
+    ],
+    "audience": "Online shoppers"
+  },
+  {
+    "id": "SA-280",
+    "slug": "shift-profitex-pro",
+    "title": "A trading desk with no regulator on record.",
+    "short_title": "The returns promise",
+    "category": "Investment",
+    "technique": "High-return promise",
+    "kind": "capture",
+    "subject": "shift-profitex.pro",
+    "summary": "shift-profitex.pro presented itself as an investment or trading platform. Desenmascara rated it fraudulent (95/100) after AI-assisted analysis.",
+    "lesson": "Before investing, verify the firm in the relevant regulator register and treat guaranteed or effortless returns as a warning sign.",
+    "image": "shift-profitex-pro.png",
+    "image_source": "https://desenmascara.me/screens/a8f548c17b3f3144.png",
+    "image_alt": "Archived capture of shift-profitex.pro, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this firm authorised to take your money?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for shift-profitex.pro, based on AI-assisted analysis. Its analysis says: “Our analysis rated shift-profitex.pro fraudulent on 2026-12-16 at 06:24 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-16",
+    "checked_at": "2026-12-16",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/abb2bae0-a8d1-4d79-b4d1-6967952ceee4"
+      }
+    ],
+    "audience": "Retail investors"
   }
 ]
