@@ -12640,5 +12640,77 @@
       }
     ],
     "audience": "Retail investors"
+  },
+  {
+    "id": "SA-276",
+    "slug": "rolexexplorer-watch",
+    "title": "A famous brand. A price too good to be true.",
+    "short_title": "The brand storefront",
+    "category": "Shopping",
+    "technique": "Deceptive storefront",
+    "kind": "capture",
+    "subject": "rolexexplorer.watch",
+    "summary": "rolexexplorer.watch presented itself as an online shop. Desenmascara rated it fraudulent (95/100) after AI-assisted analysis.",
+    "lesson": "Check who operates a shop before trusting its sale. A famous brand and a deep discount prove nothing about who takes your money.",
+    "image": "rolexexplorer-watch.png",
+    "image_source": "https://desenmascara.me/screens/241917b991e052f1.png",
+    "image_alt": "Archived capture of rolexexplorer.watch, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who operates this shop?",
+    "observations": [
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: website status (checked on 15/12/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for rolexexplorer.watch, based on AI-assisted analysis. Its analysis says: “Our analysis rated rolexexplorer.watch fraudulent on 2026-12-15 at 07:53 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-15",
+    "checked_at": "2026-12-16",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/653ccf0b-8a23-4c08-94a9-4fce39994c69"
+      }
+    ],
+    "audience": "Online shoppers"
+  },
+  {
+    "id": "SA-277",
+    "slug": "tradepro-engine-pro",
+    "title": "A trading desk with no regulator on record.",
+    "short_title": "The returns promise",
+    "category": "Investment",
+    "technique": "High-return promise",
+    "kind": "capture",
+    "subject": "tradepro-engine.pro",
+    "summary": "Captured on 2026-12-15: tradepro-engine.pro, an investment or trading platform that Desenmascara's AI-assisted analysis rated fraudulent at 95/100.",
+    "lesson": "Before investing, verify the firm in the relevant regulator register and treat guaranteed or effortless returns as a warning sign.",
+    "image": "tradepro-engine-pro.png",
+    "image_source": "https://desenmascara.me/screens/e8f6be872d636fb0.png",
+    "image_alt": "Archived capture of tradepro-engine.pro, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this firm authorised to take your money?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for tradepro-engine.pro, based on AI-assisted analysis. Its analysis says: “Our analysis rated tradepro-engine.pro fraudulent on 2026-12-15 at 06:16 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-15",
+    "checked_at": "2026-12-16",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/2d6eb865-9c3d-4098-8a7b-dc3f5bbcc4a2"
+      }
+    ],
+    "audience": "Retail investors"
   }
 ]
