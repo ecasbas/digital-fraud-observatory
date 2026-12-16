@@ -1,5 +1,142 @@
 [
   {
+    "id": "SA-278",
+    "slug": "cfo-mailbox-rules-hid-bank-replies-bilbao-3-million",
+    "title": "The bank wrote back. A mailbox rule deleted the reply.",
+    "short_title": "The €3.36 million CFO mailbox fraud",
+    "category": "Business email compromise",
+    "technique": "Phished executive mailbox, forged payment orders and hidden bank replies",
+    "kind": "incident",
+    "audience": "Finance and treasury teams, CFOs and anyone who signs payment orders, company IT and email administrators, and bank staff who execute corporate transfer instructions",
+    "subject": "Guardia Civil investigation 'Gobelas' into a €3.36 million fraud against a Bilbao company, announced December 2026",
+    "summary": "According to the Guardia Civil, criminals took over the corporate email account of a Bilbao company's finance director through phishing, sent its bank transfer orders in his name, even using his handwritten signature, and set up email rules that automatically deleted the bank's messages. Twelve transfers over two months moved €3,360,951 to ten accounts in seven countries before anyone noticed; about €964,000 has been blocked abroad.",
+    "lesson": "An email from the right address is not proof it came from the right person. Any payment order, and above all a new or changed beneficiary account, should be confirmed by phone on a number you already had, by both the company and the bank. Check your mailbox rules and forwarding settings regularly, and turn on two-factor authentication on executive accounts: here the attackers stayed hidden for more than 20 days because nobody saw the bank's replies. If it happens, call the bank at once: money only gets frozen while it is still moving.",
+    "claim": "Payment orders from the finance director, with his signature",
+    "counterclaim": "A phished mailbox, a copied signature and rules that hid the bank's replies",
+    "observations": [
+      "The attack started with phishing against the finance director's corporate email account, the Guardia Civil says; how the phishing message reached him has not been made public.",
+      "From that mailbox, the attackers sent transfer orders to the bank that handled the company's payments, impersonating the director and using even his handwritten signature.",
+      "They changed the email configuration with rules that automatically deleted the messages exchanged with the bank, so the fraudulent operations went unnoticed for more than 20 days.",
+      "Twelve transfers over two consecutive months, totalling €3,360,951, went to ten accounts in Germany, Luxembourg, Poland, Italy, Portugal, Turkey and the United Kingdom; investigators then traced further transfers from Portugal to accounts in Hungary.",
+      "About €964,000 was held or seized abroad through anti-money-laundering mechanisms; recovery is being pursued in court, which plans to ask Spain's asset recovery office (ORGA) to step in."
+    ],
+    "source_summary": "On 9 December 2026 the Guardia Civil announced that its Bizkaia cybercrime team (Equipo @) and the EDITE unit of its judicial police had cleared up a €3,360,951 fraud against a Bilbao company devoted to business consulting and investment-fund management. The investigation, named 'Gobelas', began with a complaint from the company's representative after unauthorised transfers were found. According to the Guardia Civil, the attackers gained access to the finance director's corporate email through phishing, sent transfer orders to the company's bank impersonating him and using his handwritten signature, and set up rules that automatically deleted the exchanges with the bank, which kept the fraud hidden for more than 20 days. Twelve transfers over two consecutive months went to ten accounts in seven countries. The Guardia Civil exchanged information with Europol and issued European investigation orders; nine people living in Germany, Italy, Poland, Hungary and Portugal have been identified and reported to the court for alleged money laundering. About €964,000 is blocked in foreign accounts. Europa Press (published by Última Hora) and EITB's Orain reported the same figures. The Guardia Civil's advice: confirm payment orders by phone, especially large ones or changes of bank account; protect corporate email with two-factor authentication; and report a fraud to the bank immediately to try to block the funds.",
+    "limits": "This case rests on the Guardia Civil's press release and agency reporting based on it; no court has ruled. The nine people identified are suspected of laundering the money, not proven to have done so, and none has been reported as arrested; the sources do not say who ran the phishing. Neither the company nor the bank is named, and nothing suggests the finance director took part: his identity was impersonated. It is not public how the phishing worked, how the attackers obtained the handwritten signature, or why the bank executed the orders without other checks. One outlet's headline attributed the case to the Policía Nacional; the investigation is the Guardia Civil's.",
+    "analysis_date": "2026-12-09",
+    "checked_at": "2026-12-16",
+    "assessment": "Documented fraud · police statement and agency reporting",
+    "assessment_source": "Guardia Civil; Europa Press; EITB",
+    "sources": [
+      {
+        "name": "Guardia Civil (press release)",
+        "short": "Guardia Civil",
+        "role": "Official account: phishing of the finance director's mailbox, orders with his handwritten signature, mail rules that deleted the bank's messages, 12 transfers, €964,000 blocked, nine people identified, prevention advice · 9 December 2026",
+        "url": "https://web.guardiacivil.es/es/destacados/noticias/La-Guardia-Civil-destapa-una-estafa-de-33-millones-de-euros-a-una-empresa-de-Bilbao-y-localiza-casi-un-millon-de-euros-en-el-extranjero/"
+      },
+      {
+        "name": "Europa Press (as published by Última Hora)",
+        "short": "Europa Press",
+        "role": "Agency report with the timeline, the seven destination countries, the onward transfers to Hungary, the Bilbao court and the ORGA · 9 December 2026",
+        "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/09/2766179/destapada-estafa-millones-empresa-bilbao-identificados-por-blanqueo-dinero.html"
+      },
+      {
+        "name": "Orain (EITB)",
+        "short": "EITB",
+        "role": "Basque public broadcaster's report confirming the figures, Europol's involvement and the nine people identified in five countries · 9 December 2026",
+        "url": "https://orain.eus/es/actualidad/sociedad/2026/12/09/esclarecida-una-estafa-33-millones-una-empresa-bilbao/"
+      }
+    ],
+    "pathway": {
+      "heading": "How one mailbox paid out €3.36 million",
+      "intro": "No system was hacked at the bank. The attackers took one inbox, wrote as its owner and made sure he never saw the answers. The control point is the payment order itself.",
+      "steps": [
+        {
+          "label": "ENTER",
+          "title": "Phish the finance director",
+          "text": "A phishing attack gives the criminals access to the finance director's corporate email."
+        },
+        {
+          "label": "ORDER",
+          "title": "Transfers in his name",
+          "text": "From his mailbox they send the bank transfer orders, even with his handwritten signature. A call-back on a known number, by the company or the bank, breaks the chain.",
+          "warning": true
+        },
+        {
+          "label": "HIDE",
+          "title": "Rules delete the bank's replies",
+          "text": "Mailbox rules erase the bank's messages; for more than 20 days, twelve transfers go to ten accounts in seven countries."
+        }
+      ],
+      "caption": "Documented public incident, as described by the Guardia Civil and agency reporting. No private record is reproduced here."
+    },
+    "es": {
+      "title": "El banco contestó. Una regla del correo borró la respuesta.",
+      "short_title": "El fraude de 3,36 millones desde el correo del director financiero",
+      "category": "Fraude del CEO / BEC",
+      "technique": "Buzón de un directivo robado con phishing, órdenes de pago falsas y respuestas del banco ocultas",
+      "subject": "Investigación «Gobelas» de la Guardia Civil sobre un fraude de 3,36 millones a una empresa de Bilbao, anunciada en diciembre de 2026",
+      "summary": "Según la Guardia Civil, unos delincuentes se hicieron con la cuenta de correo corporativa del director financiero de una empresa de Bilbao mediante phishing, enviaron en su nombre órdenes de transferencia al banco, usando incluso su firma manuscrita, y crearon reglas que borraban automáticamente los mensajes del banco. Doce transferencias en dos meses sacaron 3.360.951 euros hacia diez cuentas de siete países antes de que nadie se diera cuenta; hay unos 964.000 euros bloqueados en el extranjero.",
+      "lesson": "Que un correo llegue desde la dirección correcta no prueba que lo haya escrito quien dice. Cualquier orden de pago, y sobre todo una cuenta de destino nueva o cambiada, debe confirmarse por teléfono en un número que ya tuvieras, tanto por la empresa como por el banco. Revisa con regularidad las reglas y reenvíos de tu buzón y activa la doble autenticación en las cuentas de directivos: aquí los atacantes pasaron más de 20 días sin ser vistos porque nadie leía las respuestas del banco. Si ocurre, llama al banco en el acto: el dinero solo se congela mientras sigue moviéndose.",
+      "claim": "Órdenes de pago del director financiero, con su firma",
+      "counterclaim": "Un buzón robado con phishing, una firma copiada y reglas que ocultaban las respuestas del banco",
+      "audience": "Equipos de finanzas y tesorería, directores financieros y cualquiera que firme órdenes de pago, responsables de informática y correo de empresas, y empleados de banca que ejecutan transferencias de clientes corporativos",
+      "observations": [
+        "El ataque empezó con phishing contra la cuenta de correo corporativa del director financiero, según la Guardia Civil; no se ha hecho público cómo le llegó el mensaje fraudulento.",
+        "Desde ese buzón, los atacantes enviaron órdenes de transferencia al banco que gestionaba los pagos de la empresa, haciéndose pasar por el directivo y usando incluso su firma manuscrita.",
+        "Modificaron la configuración del correo con reglas que eliminaban automáticamente las comunicaciones con el banco, de modo que las operaciones fraudulentas pasaron inadvertidas durante más de 20 días.",
+        "Doce transferencias en dos meses consecutivos, por un total de 3.360.951 euros, fueron a diez cuentas en Alemania, Luxemburgo, Polonia, Italia, Portugal, Turquía y Reino Unido; después, los investigadores detectaron transferencias desde Portugal hacia cuentas de Hungría.",
+        "Cerca de 964.000 euros quedaron retenidos o embargados en el extranjero gracias a los mecanismos de prevención del blanqueo; su recuperación se tramita por vía judicial, y el juzgado prevé pedir la intervención de la Oficina de Recuperación y Gestión de Activos (ORGA)."
+      ],
+      "source_summary": "El 9 de diciembre de 2026 la Guardia Civil anunció que su Equipo @ de Bizkaia y el EDITE de la Unidad Orgánica de Policía Judicial habían esclarecido un fraude de 3.360.951 euros a una empresa de Bilbao dedicada a la consultoría empresarial y a la gestión de fondos de inversión. La investigación, bautizada «Gobelas», arrancó con la denuncia del representante de la empresa tras localizar transferencias no autorizadas. Según la Guardia Civil, los autores accedieron mediante phishing al correo corporativo del director financiero, enviaron órdenes de transferencia al banco de la empresa suplantándolo y usando su firma manuscrita, y configuraron reglas que eliminaban automáticamente los intercambios con el banco, lo que mantuvo el fraude oculto más de 20 días. Doce transferencias en dos meses consecutivos fueron a diez cuentas de siete países. La Guardia Civil intercambió información con Europol y tramitó órdenes europeas de investigación; se ha identificado y puesto a disposición judicial por presunto blanqueo de capitales a nueve personas residentes en Alemania, Italia, Polonia, Hungría y Portugal. Hay cerca de 964.000 euros bloqueados en cuentas extranjeras. Europa Press (publicado por Última Hora) y Orain, de EITB, recogieron las mismas cifras. Consejos de la Guardia Civil: confirmar por teléfono las órdenes de pago, sobre todo las de importes elevados o con cambio de cuenta; proteger el correo corporativo con doble autenticación; y avisar de inmediato al banco para intentar bloquear los fondos.",
+      "limits": "Este caso se apoya en la nota de prensa de la Guardia Civil y en informaciones de agencia basadas en ella; ningún tribunal se ha pronunciado. Las nueve personas identificadas son sospechosas de blanquear el dinero, no se ha probado que lo hicieran, y no consta que se haya detenido a ninguna; las fuentes no dicen quién lanzó el phishing. No se nombra a la empresa ni al banco, y nada indica que el director financiero participara: se suplantó su identidad. No se ha hecho público cómo funcionó el phishing, cómo obtuvieron los atacantes la firma manuscrita ni por qué el banco ejecutó las órdenes sin otras comprobaciones. El titular de un medio atribuyó el caso a la Policía Nacional; la investigación es de la Guardia Civil.",
+      "assessment": "Fraude documentado · comunicado policial e informaciones de agencia",
+      "assessment_source": "Guardia Civil; Europa Press; EITB",
+      "sources": [
+        {
+          "name": "Guardia Civil (nota de prensa)",
+          "short": "Guardia Civil",
+          "role": "Versión oficial: phishing al correo del director financiero, órdenes con su firma manuscrita, reglas que borraban los mensajes del banco, 12 transferencias, 964.000 euros bloqueados, nueve identificados y consejos de prevención · 9 de diciembre de 2026",
+          "url": "https://web.guardiacivil.es/es/destacados/noticias/La-Guardia-Civil-destapa-una-estafa-de-33-millones-de-euros-a-una-empresa-de-Bilbao-y-localiza-casi-un-millon-de-euros-en-el-extranjero/"
+        },
+        {
+          "name": "Europa Press (publicado por Última Hora)",
+          "short": "Europa Press",
+          "role": "Teletipo con la cronología, los siete países de destino, las transferencias posteriores a Hungría, el juzgado de Bilbao y la ORGA · 9 de diciembre de 2026",
+          "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/09/2766179/destapada-estafa-millones-empresa-bilbao-identificados-por-blanqueo-dinero.html"
+        },
+        {
+          "name": "Orain (EITB)",
+          "short": "EITB",
+          "role": "Información de la radiotelevisión pública vasca que confirma las cifras, la colaboración de Europol y las nueve personas identificadas en cinco países · 9 de diciembre de 2026",
+          "url": "https://orain.eus/es/actualidad/sociedad/2026/12/09/esclarecida-una-estafa-33-millones-una-empresa-bilbao/"
+        }
+      ],
+      "pathway": {
+        "heading": "Cómo un solo buzón pagó 3,36 millones",
+        "intro": "No se atacó ningún sistema del banco. Los delincuentes tomaron un buzón, escribieron como su dueño y se aseguraron de que nunca viera las respuestas. El punto de control es la propia orden de pago.",
+        "steps": [
+          {
+            "label": "ENTRAR",
+            "title": "Phishing al director financiero",
+            "text": "Un ataque de phishing da a los delincuentes acceso al correo corporativo del director financiero."
+          },
+          {
+            "label": "ORDENAR",
+            "title": "Transferencias en su nombre",
+            "text": "Desde su buzón envían al banco órdenes de transferencia, incluso con su firma manuscrita. Una llamada de confirmación a un número conocido, por parte de la empresa o del banco, rompe la cadena.",
+            "warning": true
+          },
+          {
+            "label": "OCULTAR",
+            "title": "Reglas que borran las respuestas del banco",
+            "text": "Las reglas del buzón eliminan los mensajes del banco; durante más de 20 días, doce transferencias salen hacia diez cuentas de siete países."
+          }
+        ],
+        "caption": "Incidente público documentado, tal como lo describen la Guardia Civil y las agencias. No se reproduce aquí ningún registro privado."
+      }
+    }
+  },
+  {
     "id": "SA-271",
     "slug": "walletlink-browser-extension-swaps-bank-transfer-iban",
     "title": "You typed the right IBAN. Your browser sent the money somewhere else.",
