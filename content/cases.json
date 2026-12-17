@@ -12928,5 +12928,91 @@
       }
     ],
     "audience": "Retail investors"
+  },
+  {
+    "id": "SA-281",
+    "slug": "heritagenovafinances-com",
+    "title": "Cards and accounts, offered by no bank on record.",
+    "short_title": "The bank that isn't",
+    "category": "Banking",
+    "technique": "Financial-service facade",
+    "kind": "capture",
+    "subject": "heritagenovafinances.com",
+    "summary": "Captured on 2026-12-17: heritagenovafinances.com, a bank or financial service that Desenmascara's AI-assisted analysis rated fraudulent at 100/100.",
+    "lesson": "Use your bank's official app, domain or support channel before entering credentials or payment details, and check any new bank in the regulator's register.",
+    "image": "heritagenovafinances-com.png",
+    "image_source": "https://desenmascara.me/screens/35c6d6112e956266.png",
+    "image_alt": "Archived capture of heritagenovafinances.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this a bank any regulator has heard of?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: hosted on an address where 45 of 49 domains people asked us about are flagged (92%).",
+      "The source report records: website status (checked on 17/12/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 100/100 for heritagenovafinances.com, based on AI-assisted analysis. Its analysis says: “This is an English-language banking and credit-union landing page offering savings, certificates, credit cards, loans, online banking, and account opening under the Heritage Nova Finance name.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-17",
+    "checked_at": "2026-12-17",
+    "assessment": "Fraudulent · 100/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/7f8ea980-4c67-4d05-b9f5-9c15dbaea252"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-17 through Spaceship, Inc..",
+        "url": "https://lookup.icann.org/en/lookup?name=heritagenovafinances.com"
+      }
+    ],
+    "audience": "Bank customers and payment users"
+  },
+  {
+    "id": "SA-282",
+    "slug": "iberdrola-spain-top",
+    "title": "Big returns. No verifiable firm behind them.",
+    "short_title": "The investment offer",
+    "category": "Investment",
+    "technique": "High-return promise",
+    "kind": "capture",
+    "subject": "iberdrola-spain.top",
+    "summary": "Desenmascara flagged iberdrola-spain.top as fraudulent (95/100). The site presented itself as an investment or trading platform.",
+    "lesson": "Before investing, verify the firm in the relevant regulator register and treat guaranteed or effortless returns as a warning sign.",
+    "image": "iberdrola-spain-top.png",
+    "image_source": "https://desenmascara.me/screens/35f275860256053e.png",
+    "image_alt": "Archived capture of iberdrola-spain.top, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this firm authorised to take your money?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: website status (checked on 17/12/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for iberdrola-spain.top, based on AI-assisted analysis. Its analysis says: “Our analysis rated iberdrola-spain.top fraudulent on 2026-12-17 at 07:51 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-17",
+    "checked_at": "2026-12-17",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/be082f08-eb27-486f-ab85-7b3273517089"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-11-17 through Spaceship, Inc..",
+        "url": "https://lookup.icann.org/en/lookup?name=iberdrola-spain.top"
+      }
+    ],
+    "audience": "Retail investors"
   }
 ]
