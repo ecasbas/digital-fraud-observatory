@@ -13014,5 +13014,91 @@
       }
     ],
     "audience": "Retail investors"
+  },
+  {
+    "id": "SA-283",
+    "slug": "danandsamex-com",
+    "title": "Online banking from a bank nobody licensed.",
+    "short_title": "The card offer",
+    "category": "Banking",
+    "technique": "Financial-service facade",
+    "kind": "capture",
+    "subject": "danandsamex.com",
+    "summary": "An archived look at danandsamex.com, a bank or financial service assessed as fraudulent by Desenmascara (AI-assisted analysis, 96/100).",
+    "lesson": "Use your bank's official app, domain or support channel before entering credentials or payment details, and check any new bank in the regulator's register.",
+    "image": "danandsamex-com.png",
+    "image_source": "https://desenmascara.me/screens/81e9cb09d9bc1918.png",
+    "image_alt": "Archived capture of danandsamex.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this a bank any regulator has heard of?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: hosted on an address where 45 of 49 domains people asked us about are flagged (92%)."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 96/100 for danandsamex.com, based on AI-assisted analysis. Its analysis says: “Our analysis rated danandsamex.com fraudulent on 2026-12-17 at 10:19 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-17",
+    "checked_at": "2026-12-18",
+    "assessment": "Fraudulent · 96/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/b2df0c5d-4f01-4339-a299-662e82bc1e6c"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-10 through INWX GmbH.",
+        "url": "https://lookup.icann.org/en/lookup?name=danandsamex.com"
+      }
+    ],
+    "audience": "Bank customers and payment users"
+  },
+  {
+    "id": "SA-284",
+    "slug": "primepointinvestmentcmpany-com",
+    "title": "The coins are real. The platform is not verifiable.",
+    "short_title": "The crypto platform",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
+    "kind": "capture",
+    "subject": "primepointinvestmentcmpany.com",
+    "summary": "primepointinvestmentcmpany.com presented itself as a crypto platform. Desenmascara rated it fraudulent (95/100) after AI-assisted analysis.",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "primepointinvestmentcmpany-com.png",
+    "image_source": "https://desenmascara.me/screens/d5ff571341e9c2a5.png",
+    "image_alt": "Archived capture of primepointinvestmentcmpany.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
+    "observations": [
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: hosted on an address where 45 of 49 domains people asked us about are flagged (92%).",
+      "The source report records: website status (checked on 17/12/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for primepointinvestmentcmpany.com, based on AI-assisted analysis. Its analysis says: “Our analysis rated primepointinvestmentcmpany.com fraudulent on 2026-12-17 at 10:11 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-17",
+    "checked_at": "2026-12-18",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/c47c56f7-3ce8-48c9-9291-63dce436c469"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-17 through Dynadot Inc.",
+        "url": "https://lookup.icann.org/en/lookup?name=primepointinvestmentcmpany.com"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
   }
 ]
