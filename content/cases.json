@@ -1,5 +1,154 @@
 [
   {
+    "id": "SA-285",
+    "slug": "softseal-microsoft-365-forged-brand-email-passed-dmarc",
+    "title": "The sender address was real, every check passed, and the email was still fake.",
+    "short_title": "The phishing Microsoft vouched for",
+    "category": "Phishing",
+    "technique": "Brand email forged through a free Microsoft 365 tenant, passing SPF, DMARC and ARC",
+    "kind": "incident",
+    "audience": "Anyone who trusts an email because it comes from a known brand's real address, email and security teams, and companies that pay suppliers on the strength of an email",
+    "subject": "'SoftSeal' phishing campaign abusing Microsoft 365, reported by Guardio Labs, October–December 2026",
+    "summary": "According to Guardio Labs, from October 2026 attackers used a free Microsoft 365 account and standard features of the service to send phishing as 101 brands, including GitHub, Cisco, Accenture, Hilton, American Airlines and UBS, from those brands' real addresses. The messages passed SPF, DMARC and ARC and landed in inboxes with no warning. None of the brands was hacked. Microsoft fixed the flaw on 6 December.",
+    "lesson": "A real sender address and a clean authentication result tell you which servers vouched for a message, not who wrote it. Here Microsoft's own servers vouched for forgeries. So never act on a link or a request inside an email because it looks official: open the site or app yourself, and confirm any change of bank details or payment by phone on a number you already had. For mail teams: the tell was in the headers (a sending tenant unrelated to the brand, and a declared IP that did not match the real connecting one); export message traces and DMARC reports back to October before they expire.",
+    "claim": "Sent from github.com, SPF, DMARC and ARC passed",
+    "counterclaim": "Written by an attacker, sealed by Microsoft",
+    "observations": [
+      "Guardio says the attacker opened a free Microsoft 365 account, linked their own mail server to it as if it were a company's on-premises server, and used a batch of disposable domains; Microsoft accepted that connection without checking who owned the sender domain.",
+      "Each message carried a forged header claiming it came from an IP address taken from the target brand's own SPF record. Microsoft's Enhanced Filtering for Connectors trusted that header, recorded 'spf=pass', and Microsoft signed that verdict with a genuine ARC seal. In Guardio's words, the seal is genuine 'even though the attacker wrote the verdict inside it.'",
+      "The mail then left through Microsoft's shared outbound servers, which the brands themselves authorise in their SPF records, so receivers such as Gmail also saw SPF and DMARC pass. According to Guardio and IT-Connect, any domain whose SPF includes Microsoft 365's servers could be forged this way, about one in six of the world's top 10,000 domains.",
+      "The trace was in the headers: in a GitHub sample, the sending organisation was a free tenant named to look like UNICEF USA, with no connection to it, and the IP the message claimed did not match the IP that actually connected. A mail-flow rule stripped the forged hops, leaving unusually few 'Received' lines.",
+      "Guardio counted more than 50,000 of these emails among its own users, 40,000 of them across 76 brands between 10 November and 9 December. It reported the flaw to Microsoft on 9 November; Microsoft confirmed it on 5 December, deployed a fix the next day and published advisory ADV260002 on 10 December. The campaign went silent after the fix."
+    ],
+    "source_summary": "Guardio Labs researcher Shaked Biner published the findings on 14 December 2026, naming the technique SoftSeal: since October 2026, an attacker-controlled free Microsoft 365 tenant, an on-premises inbound connector, a forged 'Received' header carrying an IP from each brand's SPF record, Enhanced Filtering for Connectors and Microsoft's ARC sealing combined to deliver email as 101 brands that passed SPF, DMARC and ARC. Help Net Security and CSO Online (15 December) and IT-Connect (14 December) reported the same chain, the more than 50,000 messages seen by Guardio, its estimate of more than 10 million people reached, the 9 November report to Microsoft, the 6 December fix and advisory ADV260002. According to those reports, Microsoft said it had deployed a global containment rule in Defender for Office 365 so that matching mail fails authentication at the recipient, took action against the attacker tenants, found 'no evidence of unauthorized access to customer tenants, mailboxes or data', and that customers need take no action. IT-Connect states that none of the impersonated companies was hacked and that the messages never passed through their systems. CSO Online quotes IDC's Sakshi Grover: 'This was a failure of trust between components, rather than a break in SPF or DMARC themselves.'",
+    "limits": "This case rests on Guardio Labs' research and press reports based on it, together with Microsoft's statements as quoted by the press; the advisory itself was not read. None of the sources publishes what the campaign emails actually said or where their links led: Guardio's 'blocked card' and GitHub examples are illustrations it wrote, not captured samples, so the goal (credential theft, payment fraud or both) is not documented here. The figure of more than 50,000 emails is what Guardio saw among its own users; 'more than 10 million people' and 'tens of millions of emails' are Guardio's extrapolations, not measurements. The attackers are unidentified and no authority has announced an investigation. GitHub, Cisco, Accenture, Hilton, American Airlines, UBS, UNICEF USA and the other brands were impersonated, not involved, and none of them was breached.",
+    "analysis_date": "2026-12-14",
+    "checked_at": "2026-12-18",
+    "assessment": "Documented phishing campaign · researcher's findings, vendor statements and press reporting",
+    "assessment_source": "Guardio Labs; Microsoft via Help Net Security and CSO Online; IT-Connect",
+    "sources": [
+      {
+        "name": "Guardio Labs",
+        "short": "Guardio",
+        "role": "Original research: the mechanism step by step, header samples, figures, 101 brands and the disclosure timeline · 14 December 2026",
+        "url": "https://guard.io/labs/softseal---microsoft-365-flaw-let-attackers-forge-emails-from-major-brands"
+      },
+      {
+        "name": "Help Net Security",
+        "short": "Help Net Security",
+        "role": "The chain of Microsoft 365 features, scale, Microsoft's statement and advisory ADV260002, and DKIM/DMARC advice · 15 December 2026",
+        "url": "https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/"
+      },
+      {
+        "name": "CSO Online",
+        "short": "CSO Online",
+        "role": "Microsoft's global fix, the header mismatch to look for, advice to preserve traces and verify payment changes, IDC's comment · 15 December 2026",
+        "url": "https://www.csoonline.com/article/4260932/microsoft-365-flaw-let-phishers-impersonate-over-100-brands-with-authenticated-emails.html"
+      },
+      {
+        "name": "IT-Connect",
+        "short": "IT-Connect",
+        "role": "French-language coverage: brands named, no company breached, the UNICEF USA look-alike tenant, Microsoft's 'no customer action required' · 14 December 2026",
+        "url": "https://www.it-connect.fr/softseal-faille-microsoft-365-phishing/"
+      }
+    ],
+    "pathway": {
+      "heading": "How a forged email got a genuine seal",
+      "intro": "No brand was hacked. The attacker borrowed trust: from the brands' own SPF records and from Microsoft's signature. The control point is what you do once a 'verified' email is in front of you.",
+      "steps": [
+        {
+          "label": "SET UP",
+          "title": "A free Microsoft 365 account",
+          "text": "The attacker links their own mail server to a free tenant as if it were a company's on-premises server."
+        },
+        {
+          "label": "FORGE",
+          "title": "A header Microsoft believed",
+          "text": "A fake 'Received' line borrows an IP from the brand's SPF record; Microsoft records 'spf=pass' and signs it with a real ARC seal."
+        },
+        {
+          "label": "LAND",
+          "title": "Real address, every check green",
+          "text": "Gmail and others see SPF, DMARC and ARC pass and deliver to the inbox. A clean result is not a real sender: open the site yourself, never the link.",
+          "warning": true
+        }
+      ],
+      "caption": "Documented public campaign, as described by Guardio Labs, Microsoft and the press. No private record is reproduced here."
+    },
+    "es": {
+      "title": "La dirección era auténtica, pasó todos los controles y el correo seguía siendo falso.",
+      "short_title": "El phishing que avaló Microsoft",
+      "category": "Phishing",
+      "technique": "Correo de marca falsificado desde una cuenta gratuita de Microsoft 365 que pasaba SPF, DMARC y ARC",
+      "subject": "Campaña de phishing «SoftSeal» con abuso de Microsoft 365, descubierta por Guardio Labs, octubre–diciembre de 2026",
+      "summary": "Según Guardio Labs, desde octubre de 2026 unos atacantes usaron una cuenta gratuita de Microsoft 365 y funciones estándar del servicio para enviar phishing en nombre de 101 marcas, entre ellas GitHub, Cisco, Accenture, Hilton, American Airlines y UBS, desde las direcciones reales de esas marcas. Los mensajes pasaban SPF, DMARC y ARC y llegaban a la bandeja de entrada sin ningún aviso. No se hackeó a ninguna de las marcas. Microsoft corrigió el fallo el 6 de diciembre.",
+      "lesson": "Una dirección de remitente auténtica y una autenticación en verde dicen qué servidores avalaron un mensaje, no quién lo escribió. Aquí los propios servidores de Microsoft avalaron falsificaciones. Así que nunca actúes sobre un enlace o una petición de un correo porque parezca oficial: entra tú en la web o en la app, y confirma cualquier cambio de cuenta bancaria o de pago por teléfono, en un número que ya tuvieras. Para los equipos de correo: la pista estaba en las cabeceras (una organización emisora sin relación con la marca y una IP declarada que no coincidía con la que se conectó de verdad); exporta ya los registros de mensajes y los informes DMARC desde octubre, antes de que caduquen.",
+      "claim": "Enviado desde github.com, SPF, DMARC y ARC correctos",
+      "counterclaim": "Lo escribió un atacante y lo selló Microsoft",
+      "audience": "Cualquiera que se fíe de un correo porque viene de la dirección real de una marca conocida, equipos de correo y seguridad, y empresas que pagan a proveedores por lo que dice un email",
+      "observations": [
+        "Según Guardio, el atacante abrió una cuenta gratuita de Microsoft 365, conectó su propio servidor de correo como si fuera el servidor local de una empresa y usó una tanda de dominios desechables; Microsoft aceptó esa conexión sin comprobar quién era el dueño del dominio remitente.",
+        "Cada mensaje llevaba una cabecera falsa que decía venir de una IP sacada del propio registro SPF de la marca suplantada. El filtrado mejorado para conectores de Microsoft se creyó esa cabecera, anotó «spf=pass» y Microsoft firmó ese veredicto con un sello ARC auténtico. En palabras de Guardio, el sello es auténtico «aunque el veredicto que contiene lo escribió el atacante».",
+        "Después el correo salía por los servidores compartidos de Microsoft, que las propias marcas autorizan en su SPF, así que destinatarios como Gmail también veían SPF y DMARC correctos. Según Guardio e IT-Connect, se podía falsificar así cualquier dominio cuyo SPF incluya los servidores de Microsoft 365: uno de cada seis de los 10.000 dominios más populares del mundo.",
+        "El rastro estaba en las cabeceras: en una muestra de GitHub, la organización emisora era una cuenta gratuita con un nombre que imitaba a UNICEF USA, sin relación alguna con ella, y la IP que declaraba el mensaje no coincidía con la que se había conectado de verdad. Una regla de flujo de correo borraba los saltos falsos, de modo que quedaban muy pocas líneas «Received».",
+        "Guardio contó más de 50.000 de estos correos entre sus propios usuarios, 40.000 de ellos con 76 marcas entre el 10 de noviembre y el 9 de diciembre. Avisó a Microsoft el 9 de noviembre; Microsoft lo confirmó el 5 de diciembre, desplegó una corrección al día siguiente y publicó el aviso ADV260002 el 10 de diciembre. La campaña se apagó tras la corrección."
+      ],
+      "source_summary": "El investigador de Guardio Labs Shaked Biner publicó el hallazgo el 14 de diciembre de 2026 y bautizó la técnica como SoftSeal: desde octubre de 2026, una cuenta gratuita de Microsoft 365 controlada por el atacante, un conector de entrada de tipo local, una cabecera «Received» falsa con una IP del SPF de cada marca, el filtrado mejorado para conectores y el sellado ARC de Microsoft se combinaron para entregar correo en nombre de 101 marcas que pasaba SPF, DMARC y ARC. Help Net Security y CSO Online (15 de diciembre) e IT-Connect (14 de diciembre) recogieron la misma cadena, los más de 50.000 mensajes vistos por Guardio, su estimación de más de 10 millones de personas alcanzadas, el aviso a Microsoft del 9 de noviembre, la corrección del 6 de diciembre y el aviso ADV260002. Según esos medios, Microsoft dijo que había desplegado una regla de contención global en Defender para Office 365 para que el correo que encaje con el patrón falle la autenticación en destino, que actuó contra las cuentas del atacante, que no encontró «ninguna prueba de acceso no autorizado a inquilinos, buzones o datos de clientes» y que los clientes no tienen que hacer nada. IT-Connect afirma que no se hackeó a ninguna de las empresas suplantadas y que los mensajes nunca pasaron por sus sistemas. CSO Online cita a Sakshi Grover, de IDC: «Fue un fallo de confianza entre componentes, no una rotura de SPF o DMARC en sí».",
+      "limits": "Este caso se apoya en la investigación de Guardio Labs y en la prensa basada en ella, junto con las declaraciones de Microsoft tal como las cita la prensa; no se ha leído el propio aviso. Ninguna fuente publica qué decían de verdad los correos de la campaña ni adónde llevaban sus enlaces: los ejemplos de «tarjeta bloqueada» y de GitHub de Guardio son ilustraciones escritas por la empresa, no muestras capturadas, así que el objetivo (robo de credenciales, fraude en pagos o ambos) no queda documentado aquí. La cifra de más de 50.000 correos es lo que Guardio vio entre sus propios usuarios; «más de 10 millones de personas» y «decenas de millones de correos» son extrapolaciones de Guardio, no mediciones. Los atacantes no están identificados y ninguna autoridad ha anunciado una investigación. GitHub, Cisco, Accenture, Hilton, American Airlines, UBS, UNICEF USA y las demás marcas fueron suplantadas, no participaron, y ninguna sufrió una intrusión.",
+      "assessment": "Campaña de phishing documentada · hallazgos de un investigador, declaraciones del fabricante y prensa",
+      "assessment_source": "Guardio Labs; Microsoft vía Help Net Security y CSO Online; IT-Connect",
+      "sources": [
+        {
+          "name": "Guardio Labs",
+          "short": "Guardio",
+          "role": "Investigación original: el mecanismo paso a paso, muestras de cabeceras, cifras, las 101 marcas y la cronología del aviso a Microsoft · 14 de diciembre de 2026",
+          "url": "https://guard.io/labs/softseal---microsoft-365-flaw-let-attackers-forge-emails-from-major-brands"
+        },
+        {
+          "name": "Help Net Security",
+          "short": "Help Net Security",
+          "role": "La cadena de funciones de Microsoft 365, la escala, la declaración de Microsoft y el aviso ADV260002, y consejos sobre DKIM y DMARC · 15 de diciembre de 2026",
+          "url": "https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/"
+        },
+        {
+          "name": "CSO Online",
+          "short": "CSO Online",
+          "role": "La corrección global de Microsoft, la discrepancia de cabeceras que hay que buscar, el consejo de conservar registros y verificar cambios de pago, y el comentario de IDC · 15 de diciembre de 2026",
+          "url": "https://www.csoonline.com/article/4260932/microsoft-365-flaw-let-phishers-impersonate-over-100-brands-with-authenticated-emails.html"
+        },
+        {
+          "name": "IT-Connect",
+          "short": "IT-Connect",
+          "role": "Cobertura en francés: marcas citadas, ninguna empresa hackeada, la cuenta que imitaba a UNICEF USA y el «no se requiere ninguna acción» de Microsoft · 14 de diciembre de 2026",
+          "url": "https://www.it-connect.fr/softseal-faille-microsoft-365-phishing/"
+        }
+      ],
+      "pathway": {
+        "heading": "Cómo un correo falso consiguió un sello auténtico",
+        "intro": "No se hackeó a ninguna marca. El atacante tomó prestada la confianza: la del propio SPF de las marcas y la firma de Microsoft. El punto de control es lo que haces cuando tienes delante un correo «verificado».",
+        "steps": [
+          {
+            "label": "PREPARAR",
+            "title": "Una cuenta gratuita de Microsoft 365",
+            "text": "El atacante conecta su propio servidor de correo a una cuenta gratuita como si fuera el servidor local de una empresa."
+          },
+          {
+            "label": "FALSIFICAR",
+            "title": "Una cabecera que Microsoft se creyó",
+            "text": "Una línea «Received» falsa toma prestada una IP del SPF de la marca; Microsoft anota «spf=pass» y lo firma con un sello ARC auténtico."
+          },
+          {
+            "label": "LLEGAR",
+            "title": "Dirección real, todo en verde",
+            "text": "Gmail y otros ven SPF, DMARC y ARC correctos y lo entregan en la bandeja de entrada. Una autenticación limpia no es un remitente real: entra tú en la web, nunca por el enlace.",
+            "warning": true
+          }
+        ],
+        "caption": "Campaña pública documentada, tal como la describen Guardio Labs, Microsoft y la prensa. No se reproduce aquí ningún registro privado."
+      }
+    }
+  },
+  {
     "id": "SA-278",
     "slug": "cfo-mailbox-rules-hid-bank-replies-bilbao-3-million",
     "title": "The bank wrote back. A mailbox rule deleted the reply.",
