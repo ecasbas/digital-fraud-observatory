@@ -13335,5 +13335,90 @@
       }
     ],
     "audience": "Bank customers and payment users"
+  },
+  {
+    "id": "SA-288",
+    "slug": "vetragold-com",
+    "title": "A crypto platform. A wallet you should not connect.",
+    "short_title": "The crypto earnings site",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
+    "kind": "capture",
+    "subject": "vetragold.com",
+    "summary": "vetragold.com presented itself as a crypto platform. Desenmascara rated it fraudulent (95/100) after AI-assisted analysis.",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "vetragold-com.png",
+    "image_source": "https://desenmascara.me/screens/e71de8c136ccdc1d.png",
+    "image_alt": "Archived capture of vetragold.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for vetragold.com, based on AI-assisted analysis. Its analysis says: “Our analysis rated vetragold.com fraudulent on 2026-12-19 at 00:29 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-19",
+    "checked_at": "2026-12-19",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/35314c70-9e5d-443f-8eb9-330a0f8f539c"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2025-01-13 through Sav.com, LLC.",
+        "url": "https://lookup.icann.org/en/lookup?name=vetragold.com"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-289",
+    "slug": "raiffeisen-rak-bcs-com",
+    "title": "Online banking from a bank nobody licensed.",
+    "short_title": "The card offer",
+    "category": "Banking",
+    "technique": "Financial-service facade",
+    "kind": "capture",
+    "subject": "raiffeisen.rak-bcs.com",
+    "summary": "Captured on 2026-12-18: raiffeisen.rak-bcs.com, a bank or financial service that Desenmascara's AI-assisted analysis rated fraudulent at 95/100.",
+    "lesson": "Use your bank's official app, domain or support channel before entering credentials or payment details, and check any new bank in the regulator's register.",
+    "image": "raiffeisen-rak-bcs-com.png",
+    "image_source": "https://desenmascara.me/screens/e7aa0eacdeeab743.png",
+    "image_alt": "Archived capture of raiffeisen.rak-bcs.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this a bank any regulator has heard of?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: website status (checked on 18/12/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for raiffeisen.rak-bcs.com, based on AI-assisted analysis. Its analysis says: “Our analysis rated raiffeisen.rak-bcs.com fraudulent on 2026-12-18 at 07:52 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-18",
+    "checked_at": "2026-12-19",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/8b5419fd-dcf1-491e-b298-bcd956cf559b"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-18 through Dominet (HK) Limited.",
+        "url": "https://lookup.icann.org/en/lookup?name=raiffeisen.rak-bcs.com"
+      }
+    ],
+    "audience": "Bank customers and payment users"
   }
 ]
