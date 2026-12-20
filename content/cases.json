@@ -13420,5 +13420,97 @@
       }
     ],
     "audience": "Bank customers and payment users"
+  },
+  {
+    "id": "SA-290",
+    "slug": "canhocarillon7-top",
+    "title": "Daily earnings that never leave the dashboard.",
+    "short_title": "The earnings dashboard",
+    "category": "Jobs",
+    "technique": "Advance-fee request",
+    "kind": "capture",
+    "subject": "canhocarillon7.top",
+    "summary": "Desenmascara flagged canhocarillon7.top as fraudulent (95/100). The site presented itself as a way to earn money online.",
+    "lesson": "A number on a dashboard does not prove that withdrawable earnings exist. Do not send money to release supposed wages.",
+    "image": "canhocarillon7-top.png",
+    "image_source": "https://desenmascara.me/screens/14b27d085f51019b.png",
+    "image_alt": "Archived capture of canhocarillon7.top, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "A displayed balance is not proof of withdrawable earnings",
+    "observations": [
+      "The source report records: promotes online gambling (a casino or betting site, or a page packed with betting ads). Many are unlicensed: do not deposit before checking with your gambling regulator.",
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: hosted on an address where 56 of 60 domains people asked us about are flagged (93%)."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for canhocarillon7.top, based on AI-assisted analysis. Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-19",
+    "checked_at": "2026-12-20",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/4327efbb-721a-47c4-beeb-d56f05889d30"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-10-07 through NAMECHEAP INC.",
+        "url": "https://lookup.icann.org/en/lookup?name=canhocarillon7.top"
+      }
+    ],
+    "audience": "Job seekers and online task workers"
+  },
+  {
+    "id": "SA-291",
+    "slug": "orionassetstrade-com",
+    "title": "Big returns. No verifiable firm behind them.",
+    "short_title": "The investment offer",
+    "category": "Investment",
+    "technique": "High-return promise",
+    "kind": "capture",
+    "subject": "orionassetstrade.com",
+    "summary": "An archived look at orionassetstrade.com, an investment or trading platform assessed as fraudulent by Desenmascara (AI-assisted analysis, 95/100).",
+    "lesson": "Before investing, verify the firm in the relevant regulator register and treat guaranteed or effortless returns as a warning sign.",
+    "image": "orionassetstrade-com.png",
+    "image_source": "https://desenmascara.me/screens/20dd57b1505ca303.png",
+    "image_alt": "Archived capture of orionassetstrade.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this firm authorised to take your money?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: hosted on an address where 55 of 59 domains people asked us about are flagged (93%)."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for orionassetstrade.com, based on AI-assisted analysis. Its analysis says: “Our analysis rated orionassetstrade.com fraudulent on 2026-12-19 at 17:16 UTC.” 4 security vendors on VirusTotal independently flag the domain as malicious. Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-19",
+    "checked_at": "2026-12-20",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/8156533e-d7bb-484a-a2c8-edef7233b993"
+      },
+      {
+        "name": "VirusTotal",
+        "short": "VirusTotal",
+        "role": "Independent corroboration: 4 security vendors flagged the domain as malicious (checked 2026-12-20).",
+        "url": "https://www.virustotal.com/gui/domain/orionassetstrade.com"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-17 through Dominet (HK) Limited.",
+        "url": "https://lookup.icann.org/en/lookup?name=orionassetstrade.com"
+      }
+    ],
+    "audience": "Retail investors"
   }
 ]
