@@ -13512,5 +13512,90 @@
       }
     ],
     "audience": "Retail investors"
+  },
+  {
+    "id": "SA-292",
+    "slug": "tagheuer-service-ru",
+    "title": "Deep discounts from a shop with no known owner.",
+    "short_title": "The bargain store",
+    "category": "Shopping",
+    "technique": "Deceptive storefront",
+    "kind": "capture",
+    "subject": "tagheuer-service.ru",
+    "summary": "tagheuer-service.ru presented itself as an online shop. Desenmascara rated it fraudulent (95/100) after AI-assisted analysis.",
+    "lesson": "Check who operates a shop before trusting its sale. A famous brand and a deep discount prove nothing about who takes your money.",
+    "image": "tagheuer-service-ru.png",
+    "image_source": "https://desenmascara.me/screens/bc8ebe7b9dc72e49.png",
+    "image_alt": "Archived capture of tagheuer-service.ru, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who operates this shop?",
+    "observations": [
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: website status (checked on 20/12/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for tagheuer-service.ru, based on AI-assisted analysis. Its analysis says: “Our analysis rated tagheuer-service.ru fraudulent on 2026-12-20 at 07:57 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-20",
+    "checked_at": "2026-12-20",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/8bddd88e-2b04-4c7d-a93f-c1ccac73b437"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2025-03-13 through REGRU-RU.",
+        "url": "https://lookup.icann.org/en/lookup?name=tagheuer-service.ru"
+      }
+    ],
+    "audience": "Online shoppers"
+  },
+  {
+    "id": "SA-293",
+    "slug": "sterlingunionprime-com",
+    "title": "The coins are real. The platform is not verifiable.",
+    "short_title": "The crypto platform",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
+    "kind": "capture",
+    "subject": "sterlingunionprime.com",
+    "summary": "Captured on 2026-12-20: sterlingunionprime.com, a crypto platform that Desenmascara's AI-assisted analysis rated fraudulent at 95/100.",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "sterlingunionprime-com.png",
+    "image_source": "https://desenmascara.me/screens/0c189266244d67aa.png",
+    "image_alt": "Archived capture of sterlingunionprime.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: domain registered 1 day ago."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for sterlingunionprime.com, based on AI-assisted analysis. Its analysis says: “Our analysis rated sterlingunionprime.com fraudulent on 2026-12-20 at 06:25 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-20",
+    "checked_at": "2026-12-20",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/76768269-4204-4758-8208-0b4dfdc5b8ef"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-18 through Gransy, s.r.o..",
+        "url": "https://lookup.icann.org/en/lookup?name=sterlingunionprime.com"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
   }
 ]
