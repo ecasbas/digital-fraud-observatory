@@ -1,5 +1,130 @@
 [
   {
+    "id": "SA-294",
+    "slug": "operator-approved-bank-phishing-live-vishing-call",
+    "title": "The fake bank page stayed hidden until the caller let you in.",
+    "short_title": "The bank phishing kit that waits for the caller",
+    "category": "Banking",
+    "technique": "SMS lure, live phone call and operator-approved phishing page",
+    "kind": "incident",
+    "audience": "Bank customers in the US and UK, bank fraud and anti-phishing teams, and anyone who gets a 'did you make this charge? Reply YES or NO' text",
+    "subject": "'Jugged' vishing toolkit and cloaked bank-phishing kit reported by urlscan Threat Research, December 2026",
+    "summary": "urlscan's Threat Research Team documented a phishing kit aimed at customers of about 40 US and UK banks that shows its fake login page only after a human operator approves the visitor, and then approves each batch of stolen data one by one. Researchers assess with high confidence that it is built for use during live scam phone calls, fed by SMS and robocall tools sold on Telegram.",
+    "lesson": "If a text about a charge, a blocked login or a transfer asks you to reply YES or NO, do not reply: that answer is how you get picked for the follow-up call. If someone who says they are your bank calls and sends you to a web page, hang up and call the number on your card yourself. No bank will ask you to type your PIN, card security code or a one-time code into a page while you are on the phone. For defenders: one clean scan of a domain in a campaign like this proves nothing, because the page only shows itself to approved victims.",
+    "claim": "Your bank is calling about a suspicious charge",
+    "counterclaim": "A caller approving a fake login page in real time",
+    "observations": [
+      "The SMS templates found by urlscan warn of a pending charge, a blocked sign-in, a changed password, unusual card activity or an outgoing transfer, list the bank's genuine customer-service number, and often ask the recipient to reply YES or NO; urlscan reads a reply as marking the person for a follow-up call.",
+      "A visitor first meets a 'Verifying' page with a proof-of-work check that defeats many crawlers; even after passing it, most visitors see a decoy (a CS:GO skins fan page, a 'Domain parked' notice or a fake 'Caseportal Holdings' company site), and one hostname switched from the live kit to a parked page within 45 minutes on 2 December.",
+      "Only when an operator approves the visitor does the bank-branded page appear; it then asks, in separately approved batches, for username and password, phone number and six-digit one-time code, and finally Social Security number, date of birth, address, card number, expiry, CVV and ATM PIN.",
+      "If the operator rejects a batch, every field is cleared and the victim is told the details 'do not match the bank's records'; at the end the page shows a 'Confirmation Reference' that the caller can ask the victim to read back as proof.",
+      "The same actor ecosystem sells a Telegram softphone billed at $0.35 a minute with a stored caller ID, a two-way SMS tool with 96 templates for 12 US banks, and a 'Press 1' robocall bot whose access keys cost $350 in crypto, according to urlscan."
+    ],
+    "source_summary": "On 15 December 2026 the urlscan Threat Research Team published a 'Spotlight' report on a cluster it calls Jugged, after a family of calling and SMS tools sold on Telegram. It describes a single-page phishing kit, rebranded per bank through constants in its code, deployed on per-bank subdomains hosted at AlexHost and Hetzner, targeting about 40 US and UK financial institutions (named brands include Chase, Wells Fargo, Bank of America, USAA, Navy Federal Credit Union, Charles Schwab, TD Bank, Barclays and Santander). urlscan observed the proof-of-work gate, the decoys, the operator-approval flow and the kit's code in its own scans, and documented the softphone, SMS tool and robocall bot from their public pages without buying access. It assesses with high confidence that the kit is meant to be used during live voice-phishing calls, but says it did not observe a complete call. On 18 December Help Net Security reported the findings and interviewed urlscan researcher Jake Sloane, who said the operator can switch the page on and off and that the phishing operator and the tool seller are, with moderate confidence, probably the same actor or a closely connected group.",
+    "limits": "This case rests on one research team's scan data and assessments, reported independently by Help Net Security; no law-enforcement action or court ruling is known. Use during live calls is urlscan's high-confidence assessment, not an observed call, and whether the caller ID can display a bank's real number could not be confirmed. Neither source reports how many people were contacted or lost money. The banks named are impersonated brands; nothing suggests their systems were breached or that they were involved.",
+    "analysis_date": "2026-12-15",
+    "checked_at": "2026-12-21",
+    "assessment": "Documented phishing infrastructure · security researcher's scan data and press reporting",
+    "assessment_source": "urlscan Threat Research Team; Help Net Security",
+    "sources": [
+      {
+        "name": "urlscan Threat Research Team",
+        "short": "urlscan",
+        "role": "Original research: proof-of-work gate, decoys, operator approval, data captured, SMS templates, Telegram calling tools and infrastructure · 15 December 2026",
+        "url": "https://urlscan.io/blog/2026/12/15/Jugged-Vishing-Toolkit/"
+      },
+      {
+        "name": "Help Net Security",
+        "short": "Help Net Security",
+        "role": "Independent report with an interview of urlscan researcher Jake Sloane on how the operator controls the page and who is behind the tools · 18 December 2026",
+        "url": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/"
+      }
+    ],
+    "pathway": {
+      "heading": "How a text becomes a call, and the call a stolen account",
+      "intro": "The page is not the trap on its own: it is a prop the caller controls. The control point is the first message, before anyone picks up the phone.",
+      "steps": [
+        {
+          "label": "LURE",
+          "title": "A text with the real bank number",
+          "text": "An SMS warns of a charge or a blocked login and asks you to reply YES or NO. Replying marks you as a target. Don't reply; call the number on your card.",
+          "warning": true
+        },
+        {
+          "label": "CALL",
+          "title": "A 'bank' caller sends you to a page",
+          "text": "A caller, or a 'Press 1' robocall, guides you to a page that stays hidden from scanners until the operator approves you."
+        },
+        {
+          "label": "TAKE",
+          "title": "Credentials, code, card and PIN",
+          "text": "Each batch of data is approved live; a 'Confirmation Reference' you read back tells the caller the job is done."
+        }
+      ],
+      "caption": "Documented phishing infrastructure, as described by urlscan and Help Net Security. No private record is reproduced here."
+    },
+    "es": {
+      "title": "La web falsa del banco no aparecía hasta que el que te llamaba te dejaba entrar.",
+      "short_title": "El kit de phishing bancario que espera al que llama",
+      "category": "Banca",
+      "technique": "SMS gancho, llamada en directo y página de phishing aprobada por un operador",
+      "subject": "Kit de vishing «Jugged» y kit de phishing bancario camuflado, documentados por urlscan Threat Research, diciembre de 2026",
+      "summary": "El equipo de investigación de amenazas de urlscan documentó un kit de phishing contra clientes de unos 40 bancos de EE. UU. y Reino Unido que solo muestra la página de acceso falsa cuando un operador humano aprueba al visitante, y que luego aprueba uno a uno cada bloque de datos robados. Los investigadores consideran con alta confianza que está pensado para usarse durante llamadas fraudulentas en directo, alimentadas por herramientas de SMS y llamadas automáticas que se venden en Telegram.",
+      "lesson": "Si un SMS sobre un cargo, un acceso bloqueado o una transferencia te pide responder SÍ o NO, no respondas: esa respuesta es lo que te convierte en elegido para la llamada siguiente. Si te llama alguien que dice ser tu banco y te manda a una web, cuelga y llama tú al número que aparece en tu tarjeta. Ningún banco te pedirá que escribas el PIN, el código de seguridad de la tarjeta o un código de un solo uso en una página mientras estás al teléfono. Para los equipos de defensa: un análisis limpio de un dominio de una campaña así no demuestra nada, porque la página solo se enseña a las víctimas aprobadas.",
+      "claim": "Te llama tu banco por un cargo sospechoso",
+      "counterclaim": "Alguien aprobando en directo una web de acceso falsa",
+      "audience": "Clientes de bancos de EE. UU. y Reino Unido, equipos de fraude y antiphishing de bancos, y cualquiera que reciba un SMS de «¿has hecho este cargo? Responde SÍ o NO»",
+      "observations": [
+        "Las plantillas de SMS que encontró urlscan avisan de un cargo pendiente, un acceso bloqueado, una contraseña cambiada, actividad rara en la tarjeta o una transferencia saliente, incluyen el número real de atención al cliente del banco y a menudo piden responder SÍ o NO; urlscan interpreta que la respuesta marca a la persona para una llamada posterior.",
+        "Quien entra ve primero una página de «Verificando» con una prueba de trabajo que tumba a muchos rastreadores; incluso superándola, la mayoría ve un señuelo (una web de aficionados a las skins de CS:GO, un aviso de «dominio aparcado» o la web de una falsa empresa «Caseportal Holdings»), y un mismo nombre de host pasó del kit activo a una página aparcada en 45 minutos el 2 de diciembre.",
+        "Solo cuando un operador aprueba al visitante aparece la página con la marca del banco; después pide, en bloques aprobados por separado, usuario y contraseña, teléfono y código de seis dígitos de un solo uso, y por último número de la Seguridad Social estadounidense, fecha de nacimiento, dirección, número de tarjeta, caducidad, CVV y PIN del cajero.",
+        "Si el operador rechaza un bloque, se borran todos los campos y se dice a la víctima que los datos «no coinciden con los registros del banco»; al final la página muestra una «referencia de confirmación» que el que llama puede pedir a la víctima que le lea como prueba.",
+        "El mismo ecosistema vende un teléfono por internet dentro de Telegram a 0,35 dólares el minuto con identificador de llamada guardado, una herramienta de SMS bidireccional con 96 plantillas para 12 bancos de EE. UU. y un bot de llamadas automáticas «pulse 1» cuyas claves de acceso cuestan 350 dólares en cripto, según urlscan."
+      ],
+      "source_summary": "El 15 de diciembre de 2026 el equipo de investigación de amenazas de urlscan publicó un informe «Spotlight» sobre un grupo de infraestructura al que llama Jugged, por una familia de herramientas de llamadas y SMS que se vende en Telegram. Describe un kit de phishing de una sola página, adaptado a cada banco mediante constantes en el código, desplegado en subdominios por banco alojados en AlexHost y Hetzner, contra unas 40 entidades financieras de EE. UU. y Reino Unido (entre las marcas citadas, Chase, Wells Fargo, Bank of America, USAA, Navy Federal Credit Union, Charles Schwab, TD Bank, Barclays y Santander). urlscan observó en sus propios análisis la barrera de prueba de trabajo, los señuelos, el flujo de aprobación del operador y el código del kit, y documentó el teléfono por internet, la herramienta de SMS y el bot de llamadas a partir de sus páginas públicas, sin comprar acceso. Considera con alta confianza que el kit está pensado para usarse durante llamadas de vishing en directo, pero dice que no observó una llamada completa. El 18 de diciembre Help Net Security publicó los hallazgos y entrevistó al investigador de urlscan Jake Sloane, que dijo que el operador puede encender y apagar la página y que el operador del phishing y el vendedor de las herramientas son, con confianza moderada, probablemente el mismo actor o un grupo muy próximo.",
+      "limits": "Este caso se apoya en los datos de análisis y las valoraciones de un único equipo de investigación, recogidos de forma independiente por Help Net Security; no se conoce ninguna actuación policial ni resolución judicial. El uso durante llamadas en directo es una valoración de alta confianza de urlscan, no una llamada observada, y no se pudo confirmar si el identificador de llamada puede mostrar el número real de un banco. Ninguna fuente dice cuántas personas fueron contactadas ni cuántas perdieron dinero. Los bancos citados son marcas suplantadas; nada indica que sus sistemas fueran vulnerados ni que tuvieran relación con el fraude.",
+      "assessment": "Infraestructura de phishing documentada · datos de análisis de un investigador de seguridad y prensa",
+      "assessment_source": "urlscan Threat Research Team; Help Net Security",
+      "sources": [
+        {
+          "name": "Equipo de investigación de amenazas de urlscan",
+          "short": "urlscan",
+          "role": "Investigación original: barrera de prueba de trabajo, señuelos, aprobación del operador, datos capturados, plantillas de SMS, herramientas de llamadas en Telegram e infraestructura · 15 de diciembre de 2026",
+          "url": "https://urlscan.io/blog/2026/12/15/Jugged-Vishing-Toolkit/"
+        },
+        {
+          "name": "Help Net Security",
+          "short": "Help Net Security",
+          "role": "Información independiente con entrevista al investigador de urlscan Jake Sloane sobre cómo controla el operador la página y quién está detrás de las herramientas · 18 de diciembre de 2026",
+          "url": "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/"
+        }
+      ],
+      "pathway": {
+        "heading": "Cómo un SMS se convierte en una llamada, y la llamada en una cuenta robada",
+        "intro": "La página no es la trampa por sí sola: es un decorado que controla el que llama. El punto de control es el primer mensaje, antes de que nadie descuelgue.",
+        "steps": [
+          {
+            "label": "GANCHO",
+            "title": "Un SMS con el número real del banco",
+            "text": "Un SMS avisa de un cargo o de un acceso bloqueado y pide responder SÍ o NO. Responder te marca como objetivo. No respondas; llama al número de tu tarjeta.",
+            "warning": true
+          },
+          {
+            "label": "LLAMADA",
+            "title": "Un «banco» te manda a una web",
+            "text": "Alguien al teléfono, o una llamada automática «pulse 1», te lleva a una página que se oculta a los analizadores hasta que el operador te aprueba."
+          },
+          {
+            "label": "ROBO",
+            "title": "Credenciales, código, tarjeta y PIN",
+            "text": "Cada bloque de datos se aprueba en directo; la «referencia de confirmación» que lees en voz alta le dice al que llama que ha terminado."
+          }
+        ],
+        "caption": "Infraestructura de phishing documentada, tal como la describen urlscan y Help Net Security. No se reproduce aquí ningún registro privado."
+      }
+    }
+  },
+  {
     "id": "SA-285",
     "slug": "softseal-microsoft-365-forged-brand-email-passed-dmarc",
     "title": "The sender address was real, every check passed, and the email was still fake.",
