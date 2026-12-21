@@ -13722,5 +13722,85 @@
       }
     ],
     "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-295",
+    "slug": "santander-verify-vercel-app",
+    "title": "Online banking from a bank nobody licensed.",
+    "short_title": "The card offer",
+    "category": "Banking",
+    "technique": "Financial-service facade",
+    "kind": "capture",
+    "subject": "santander-verify.vercel.app",
+    "summary": "An archived look at santander-verify.vercel.app, a bank or financial service assessed as fraudulent by Desenmascara (AI-assisted analysis, 100/100).",
+    "lesson": "Use your bank's official app, domain or support channel before entering credentials or payment details, and check any new bank in the regulator's register.",
+    "image": "santander-verify-vercel-app.png",
+    "image_source": "https://desenmascara.me/screens/1fd3653e7797f277.png",
+    "image_alt": "Archived capture of santander-verify.vercel.app, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this a bank any regulator has heard of?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: website status (checked on 21/12/2026): active: it was serving content.",
+      "The source report records: hosted on a free vercel.app subdomain (anonymous, disposable, abused by phishing campaigns)."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 100/100 for santander-verify.vercel.app, based on AI-assisted analysis. Its analysis says: “This is a Santander-branded banking login and payment-verification page hosted on the unrelated vercel.app platform, indicating impersonation of Santander.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-21",
+    "checked_at": "2026-12-21",
+    "assessment": "Fraudulent · 100/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/cfe43b13-1237-4829-9da9-f32d4511559b"
+      }
+    ],
+    "audience": "Bank customers and payment users"
+  },
+  {
+    "id": "SA-296",
+    "slug": "currencycles-top",
+    "title": "The coins are real. The platform is not verifiable.",
+    "short_title": "The crypto platform",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
+    "kind": "capture",
+    "subject": "currencycles.top",
+    "summary": "currencycles.top presented itself as a crypto platform. Desenmascara rated it fraudulent (99/100) after AI-assisted analysis.",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "currencycles-top.png",
+    "image_source": "https://desenmascara.me/screens/439936cce10ebb0b.png",
+    "image_alt": "Archived capture of currencycles.top, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: hosted on an address where 8 of 8 domains people asked us about are flagged (100%).",
+      "The source report records: website status (checked on 21/12/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 99/100 for currencycles.top, based on AI-assisted analysis. Its analysis says: “This is a cryptocurrency investment platform branded Currencycle, presenting sign-up and login options, investment plans, and claims of daily or short-term profits.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-21",
+    "checked_at": "2026-12-21",
+    "assessment": "Fraudulent · 99/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/318bb51e-045b-44d1-8427-34aa89d77c2e"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-19 through Global Domain Group LLC.",
+        "url": "https://lookup.icann.org/en/lookup?name=currencycles.top"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
   }
 ]
