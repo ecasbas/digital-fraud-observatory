@@ -1,5 +1,154 @@
 [
   {
+    "id": "SA-301",
+    "slug": "ten-complaints-fake-crypto-platforms-polish-shell-companies",
+    "title": "Ten complaints looked like ten separate losses. Together they led to 2,600 victims.",
+    "short_title": "The €48 million fake crypto platforms",
+    "category": "Investment",
+    "technique": "Fake crypto investment platforms and shell companies in another country",
+    "kind": "incident",
+    "audience": "Anyone considering a crypto investment platform found online, people who have already lost money to one, and bank staff who see transfers to unfamiliar foreign companies",
+    "subject": "Troyes prosecutor's investigation into fake crypto investment platforms, with searches in Cyprus, December 2026",
+    "summary": "French prosecutors say about 2,600 people across Europe lost an estimated €48 million to fake cryptocurrency investment platforms. According to the Troyes prosecutor's office, the money was taken through several fake platforms and Polish shell companies whose directors were mainly Cypriot nationals. The investigation began when around ten separate fraud complaints were linked. About 15 people have been questioned in Cyprus; the prosecutor told AFP that nobody had been arrested.",
+    "lesson": "Before you pay, check two names, not one: the platform and the company that will actually receive the money. Look the platform up in your financial regulator's register and warning list. If the payee is a company you have never heard of, in a country the platform never mentioned, stop and do not send the transfer. If you have already paid, tell your bank and file a complaint even if the amount seems too small to matter: here, it was matching about ten complaints that exposed the scale. Money seized by the authorities is not money returned, so do not count on getting it back.",
+    "claim": "An online platform to invest in cryptocurrency",
+    "counterclaim": "A fake platform, with shell companies in another country behind it",
+    "observations": [
+      "The Troyes prosecutor's office opened the investigation in summer 2025 after matching around ten fraud complaints, and the gendarmerie's investigation unit in Reims took it on.",
+      "Prosecutors say the money was fraudulently taken through several fake investment platforms and Polish shell companies, whose directors were mainly Cypriot nationals.",
+      "About 2,600 victims have been identified in Europe, 600 of them in France. The estimated loss is €48 million, €11 million of it suffered by the French victims. That averages roughly €18,000 per person (our arithmetic; individual losses are not public).",
+      "From 3 to 8 December 2026, homes and the premises of a company were searched in Nicosia and Limassol, with the Cypriot authorities, Eurojust and Europol taking part. About 15 people were questioned.",
+      "Luxury goods and bank accounts worth between €5.6 million and €6.8 million were seized as a precaution. Even the higher figure is about 14% of the estimated loss."
+    ],
+    "source_summary": "The Troyes prosecutor's office announced the operation in a statement on 14 December 2026. Regional broadcaster Canal 32 reported the statement: around ten complaints linked in summer 2025, fake investment platforms and Polish companies, about 2,600 victims in Europe including 600 in France, losses of €48 million including €11 million for French victims, and an operation in Nicosia and Limassol from 3 to 8 December. It lists the suspected offences as organised fraud, fraud by a legal entity and habitual money laundering. AFP, published by L'essentiel and used by Al Jazeera, reported the same figures and added, from prosecutor Isabelle Verissimo, that no suspect had been arrested at that stage. Pandore, an independent news site covering the gendarmerie, drew on a post by the Reims investigation unit and said that €1.7 million already frozen is part of the €5.6–6.8 million seizure range, not an addition to it.",
+    "limits": "This is an open investigation. No court has ruled, no arrests had been announced when the sources were published, and being questioned is not a finding of guilt. The figures are the investigators' estimates, and most of the coverage goes back to the same prosecutor's statement. The authorities have not published the names of the platforms or companies, how victims were first contacted, what returns they were promised or how each payment was made, so this case does not describe those steps. The advice to compare the platform with the payee is ours, drawn from the reported use of shell companies; it is not a quote from the investigators. Some headlines say the network was 'dismantled', but the investigation continues. The nationality of the directors is reported as the prosecutor stated it and says nothing about Cypriot or Polish companies in general.",
+    "analysis_date": "2026-12-14",
+    "checked_at": "2026-12-23",
+    "assessment": "Fraud under criminal investigation · prosecutor's statement and press reporting",
+    "assessment_source": "Troyes prosecutor's office via Canal 32 and AFP; Pandore",
+    "sources": [
+      {
+        "name": "Canal 32 (from the Troyes prosecutor's statement)",
+        "short": "Canal 32",
+        "role": "The linked complaints, victim and loss figures, suspected offences, and the operation in Cyprus · 14 December 2026",
+        "url": "https://www.canal32.fr/fraude-aux-cryptomonnaies-une-vaste-operation-judiciaire-pilotee-depuis-troyes"
+      },
+      {
+        "name": "AFP (as published by L'essentiel)",
+        "short": "AFP",
+        "role": "The prosecutor's statement on the fake platforms and Polish shell companies, and the prosecutor's confirmation to AFP that nobody had been arrested · 14 December 2026",
+        "url": "https://www.lessentiel.lu/fr/story/en-europe-une-escroquerie-aux-cryptos-demantelee-des-milliers-de-victimes-103685537"
+      },
+      {
+        "name": "Pandore et la Gendarmerie",
+        "short": "Pandore",
+        "role": "The Reims gendarmerie unit's account, how the seizure figures fit together, and what has not been made public · 20 December 2026",
+        "url": "https://pandore-gendarmerie.org/cryptomonnaies-de-troyes-a-chypre-l-enquete-de-la-sr-de-reims"
+      },
+      {
+        "name": "Al Jazeera (with AFP)",
+        "short": "Al Jazeera",
+        "role": "English-language coverage of the prosecutor's statement · 14 December 2026",
+        "url": "https://www.aljazeera.com/news/2026/12/14/cyprus-operation-breaks-up-48-million-euro-crypto-scam-with-2600-victims"
+      }
+    ],
+    "pathway": {
+      "heading": "From a fake platform to a cross-border investigation",
+      "intro": "The authorities have not said how victims were contacted. What they describe is a fake platform in front and shell companies behind. The control point is the moment before the money leaves.",
+      "steps": [
+        {
+          "label": "OFFER",
+          "title": "A fake crypto platform",
+          "text": "Several platforms present themselves as places to invest in cryptocurrency. Prosecutors say they were fake."
+        },
+        {
+          "label": "PAY",
+          "title": "Shell companies behind it",
+          "text": "Prosecutors say the money was taken through the platforms and Polish shell companies. Before paying, check who receives the money and whether the platform is authorised.",
+          "warning": true
+        },
+        {
+          "label": "CONNECT",
+          "title": "Ten complaints, one case",
+          "text": "Prosecutors match around ten complaints. The investigation identifies about 2,600 victims and leads to searches in Cyprus."
+        }
+      ],
+      "caption": "Public investigation, as described by the prosecutor's office and the press. No private record is reproduced here."
+    },
+    "es": {
+      "title": "Parecían diez pérdidas sueltas. Juntas llevaron hasta 2.600 víctimas.",
+      "short_title": "Las falsas plataformas cripto de los 48 millones",
+      "category": "Inversión",
+      "technique": "Falsas plataformas de inversión en criptomonedas y sociedades pantalla en otro país",
+      "subject": "Investigación de la fiscalía de Troyes sobre falsas plataformas de inversión en criptomonedas, con registros en Chipre, diciembre de 2026",
+      "summary": "La fiscalía francesa calcula que unas 2.600 personas de toda Europa perdieron alrededor de 48 millones de euros en falsas plataformas de inversión en criptomonedas. Según la fiscalía de Troyes, el dinero se captó mediante varias plataformas falsas y sociedades pantalla polacas cuyos directivos eran sobre todo ciudadanos chipriotas. La investigación empezó al relacionar una decena de denuncias por estafa. En Chipre se ha interrogado a unas 15 personas; la fiscal dijo a AFP que no había ningún detenido.",
+      "lesson": "Antes de pagar, comprueba dos nombres y no uno: el de la plataforma y el de la empresa que va a recibir el dinero. Busca la plataforma en el registro y en la lista de advertencias de tu supervisor financiero (en España, la CNMV). Si el beneficiario es una empresa que no te suena, en un país que la plataforma nunca mencionó, para y no hagas la transferencia. Si ya has pagado, avisa a tu banco y denuncia aunque la cantidad te parezca pequeña: aquí fue el cruce de una decena de denuncias lo que destapó la magnitud del fraude. Que las autoridades incauten dinero no significa que lo devuelvan, así que no des por hecho que lo recuperarás.",
+      "claim": "Una plataforma online para invertir en criptomonedas",
+      "counterclaim": "Una plataforma falsa, con sociedades pantalla de otro país detrás",
+      "audience": "Quien esté pensando en invertir en una plataforma de criptomonedas que ha encontrado en internet, quien ya haya perdido dinero en una, y el personal de banca que ve transferencias a empresas extranjeras desconocidas",
+      "observations": [
+        "La fiscalía de Troyes abrió la investigación en verano de 2025 tras relacionar una decena de denuncias por estafa, y la encargó a la unidad de investigación de la gendarmería en Reims.",
+        "Según la fiscalía, el dinero se captó de forma fraudulenta mediante varias plataformas de inversión falsas y sociedades pantalla polacas, cuyos directivos eran sobre todo ciudadanos chipriotas.",
+        "Se han identificado unas 2.600 víctimas en Europa, 600 de ellas en Francia. El perjuicio estimado es de 48 millones de euros, 11 de ellos de las víctimas francesas. Son unos 18.000 euros de media por persona (cálculo nuestro; las pérdidas individuales no son públicas).",
+        "Del 3 al 8 de diciembre de 2026 se registraron domicilios y los locales de una empresa en Nicosia y Limasol, con participación de las autoridades chipriotas, Eurojust y Europol. Se interrogó a unas 15 personas.",
+        "Se incautaron de forma cautelar artículos de lujo y cuentas bancarias por valor de entre 5,6 y 6,8 millones de euros. Incluso la cifra más alta equivale a cerca del 14 % del perjuicio estimado."
+      ],
+      "source_summary": "La fiscalía de Troyes anunció la operación en un comunicado el 14 de diciembre de 2026. La televisión regional Canal 32 recogió su contenido: una decena de denuncias relacionadas en verano de 2025, plataformas de inversión falsas y sociedades polacas, unas 2.600 víctimas en Europa, 600 de ellas en Francia, un perjuicio de 48 millones de euros, 11 de ellos de víctimas francesas, y una operación en Nicosia y Limasol del 3 al 8 de diciembre. Cita como presuntos delitos la estafa en banda organizada, la estafa cometida por persona jurídica y el blanqueo habitual. AFP, publicada por L'essentiel y utilizada por Al Jazeera, dio las mismas cifras y añadió, citando a la fiscal Isabelle Verissimo, que en ese momento no había ningún detenido. Pandore, un medio independiente que informa sobre la gendarmería, se apoyó en una publicación de la unidad de Reims y precisó que los 1,7 millones ya bloqueados forman parte de los 5,6 a 6,8 millones incautados y no se suman a ellos.",
+      "limits": "La investigación sigue abierta. Ningún tribunal se ha pronunciado, no se habían anunciado detenciones cuando se publicaron las fuentes y ser interrogado no equivale a ser culpable. Las cifras son estimaciones de los investigadores, y la mayor parte de la cobertura parte del mismo comunicado de la fiscalía. Las autoridades no han publicado los nombres de las plataformas ni de las empresas, cómo se contactó con las víctimas, qué rentabilidad se les prometió ni cómo se hizo cada pago, así que este caso no describe esos pasos. El consejo de comparar la plataforma con el beneficiario es nuestro, a partir del uso de sociedades pantalla que describe la fiscalía; no es una cita de los investigadores. Algunos titulares hablan de red «desmantelada», pero la investigación continúa. La nacionalidad de los directivos se recoge tal como la comunicó la fiscalía y no dice nada de las empresas chipriotas o polacas en general.",
+      "assessment": "Fraude bajo investigación penal · comunicado de la fiscalía y prensa",
+      "assessment_source": "Fiscalía de Troyes vía Canal 32 y AFP; Pandore",
+      "sources": [
+        {
+          "name": "Canal 32 (a partir del comunicado de la fiscalía de Troyes)",
+          "short": "Canal 32",
+          "role": "Las denuncias relacionadas, las cifras de víctimas y perjuicio, los presuntos delitos y la operación en Chipre · 14 de diciembre de 2026",
+          "url": "https://www.canal32.fr/fraude-aux-cryptomonnaies-une-vaste-operation-judiciaire-pilotee-depuis-troyes"
+        },
+        {
+          "name": "AFP (publicado por L'essentiel)",
+          "short": "AFP",
+          "role": "El comunicado de la fiscalía sobre las plataformas falsas y las sociedades pantalla polacas, y la confirmación de la fiscal a AFP de que no había detenidos · 14 de diciembre de 2026",
+          "url": "https://www.lessentiel.lu/fr/story/en-europe-une-escroquerie-aux-cryptos-demantelee-des-milliers-de-victimes-103685537"
+        },
+        {
+          "name": "Pandore et la Gendarmerie",
+          "short": "Pandore",
+          "role": "La versión de la unidad de la gendarmería de Reims, cómo encajan las cifras de lo incautado y qué no se ha hecho público · 20 de diciembre de 2026",
+          "url": "https://pandore-gendarmerie.org/cryptomonnaies-de-troyes-a-chypre-l-enquete-de-la-sr-de-reims"
+        },
+        {
+          "name": "Al Jazeera (con AFP)",
+          "short": "Al Jazeera",
+          "role": "Cobertura en inglés del comunicado de la fiscalía · 14 de diciembre de 2026",
+          "url": "https://www.aljazeera.com/news/2026/12/14/cyprus-operation-breaks-up-48-million-euro-crypto-scam-with-2600-victims"
+        }
+      ],
+      "pathway": {
+        "heading": "De una plataforma falsa a una investigación internacional",
+        "intro": "Las autoridades no han dicho cómo se contactó con las víctimas. Lo que describen es una plataforma falsa delante y sociedades pantalla detrás. El punto de control es el momento antes de que salga el dinero.",
+        "steps": [
+          {
+            "label": "OFRECER",
+            "title": "Una falsa plataforma cripto",
+            "text": "Varias plataformas se presentan como sitios para invertir en criptomonedas. Según la fiscalía, eran falsas."
+          },
+          {
+            "label": "PAGAR",
+            "title": "Sociedades pantalla detrás",
+            "text": "Según la fiscalía, el dinero se captó mediante las plataformas y sociedades pantalla polacas. Antes de pagar, comprueba quién recibe el dinero y si la plataforma está autorizada.",
+            "warning": true
+          },
+          {
+            "label": "RELACIONAR",
+            "title": "Diez denuncias, un solo caso",
+            "text": "La fiscalía cruza una decena de denuncias. La investigación identifica a unas 2.600 víctimas y lleva a registros en Chipre."
+          }
+        ],
+        "caption": "Investigación pública, tal como la describen la fiscalía y la prensa. No se reproduce aquí ningún registro privado."
+      }
+    }
+  },
+  {
     "id": "SA-294",
     "slug": "operator-approved-bank-phishing-live-vishing-call",
     "title": "The fake bank page stayed hidden until the caller let you in.",
