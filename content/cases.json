@@ -1,5 +1,156 @@
 [
   {
+    "id": "SA-308",
+    "slug": "fake-gift-card-balance-checker-operator-panel",
+    "title": "You check the balance. They get the card.",
+    "short_title": "The gift card checker with a 'Mark as Used' button",
+    "category": "Shopping",
+    "technique": "Fake gift card balance checkers that collect the code and PIN",
+    "kind": "incident",
+    "audience": "Anyone who gives or receives a gift card, parents of teenagers with gift cards, and retailers and card issuers that run balance pages",
+    "subject": "Fake gift card balance checkers reported by Forescout Research – Vedere Labs, December 2026",
+    "summary": "Forescout researchers recovered the code of an Apple-themed page that asks for a gift card PIN and is designed to show whatever balance its own server sends back. Behind a login, the same application lets operators set the balance and error replies, browse the submitted cards and mark each one as used. Other pages in the report used the eBay and Walmart names. Bitdefender separately relays a consumer report of a $30 birthday card reportedly emptied the day after it was typed into such a site.",
+    "lesson": "The code and PIN are the money: whoever has them can spend the card. Do not search for a 'gift card balance checker' and do not use a site that claims to check any brand. Use the web address or phone number printed on the card, or go to the retailer's own site or app. A balance on the screen does not prove the page is genuine, because a fake page can show any figure. If you have already entered the details, contact the card issuer at once and keep the card and the activation receipt; a refund is not guaranteed.",
+    "claim": "Enter your PIN to see your balance",
+    "counterclaim": "The page collects the PIN and can show any balance",
+    "observations": [
+      "The Apple-themed page, captured on 1 December 2026, sat on a free hosting subdomain, not on an Apple address. According to Forescout, it requests a gift card PIN and is 'designed to display a backend-supplied balance'.",
+      "The recovered code included components for logged-in operators: configuring balance and error responses, managing links tied to accounts, and an inventory of submitted cards with 'Checked Date', 'Card Code' and 'Mark as Used'. Forescout says this is consistent with a multi-user phishing application.",
+      "An eBay-themed page asked for a redemption code and was set up to pass it to a web form service; Forescout found no genuine balance lookup in its source.",
+      "A Walmart-themed page with a card number and PIN form loaded real resources from Walmart's own content network, so genuine-looking images proved nothing about who ran it.",
+      "A generic checker called 'CardVerify Pro' appeared on two different domains in May and October 2026 with matching code files, 142 days apart: the address changed and the application stayed.",
+      "Bitdefender describes a July 2026 report to the BBB Scam Tracker: a parent tried to check a $30 gift card their son got for his birthday, the site showed a fake balance and redirected them, and the next day the money was reportedly gone."
+    ],
+    "source_summary": "Forescout Research – Vedere Labs published its analysis on 15 December 2026, based on web-scan archives, historical captures and recovered application code. One of its four investigations covers gift card verification pages: an Apple-themed checker with operator components, an eBay-themed redemption form, a Walmart-themed card and PIN form, and the 'CardVerify Pro' application seen on several domains. The others cover reward offers, gift card exchanges, and a set of 476 hostnames running PayPal, authentication and Walmart promotion applications. Bitdefender had described the balance-check scam on 4 November 2026: copies of retailer pages that can be reached through paid search ads, ask for the card number and PIN, and sometimes send the visitor on to the real retailer afterwards. The Better Business Bureau has also warned, citing Scam Tracker reports, that some sites offering to check a balance ask for the card number and PIN in order to drain the card. TechRadar covered the Forescout findings on 24 December 2026.",
+    "limits": "The operator functions come from recovered code: Forescout did not publish evidence of a particular card being drained through the Apple-themed page, and says scan data cannot measure visitors, attacks or victims. The only loss cited is one consumer report of $30, which has not been independently verified; Forescout cites a July BBB complaint for the same amount, apparently the same one. Forescout also says the evidence for some other gift card pages is less conclusive. Some coverage presents the 476 hostnames as part of the balance-checker scam; in the original report they are PayPal, authentication and Walmart promotion applications, not balance checkers, and no total for balance checkers is given. Nobody has been identified and no court has ruled. Apple, eBay, Walmart and PayPal are impersonated brands and were not involved.",
+    "analysis_date": "2026-12-15",
+    "checked_at": "2026-12-25",
+    "assessment": "Documented fraud technique · security research and a consumer report",
+    "assessment_source": "Forescout Research – Vedere Labs; Bitdefender; Better Business Bureau",
+    "sources": [
+      {
+        "name": "Forescout Research – Vedere Labs",
+        "short": "Forescout",
+        "role": "Original research: recovered code of the Apple-themed checker, the eBay, Walmart and CardVerify Pro samples, and the stated limits of the data · 15 December 2026",
+        "url": "https://www.forescout.com/blog/behind-the-holiday-lure-tracking-digital-fraud-infrastructure/"
+      },
+      {
+        "name": "Bitdefender (HOTforSecurity)",
+        "short": "Bitdefender",
+        "role": "How the balance-check scam works, the July 2026 consumer report of a $30 card, and what to do afterwards · 4 November 2026",
+        "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-gift-card-balance-check-scam"
+      },
+      {
+        "name": "Better Business Bureau",
+        "short": "BBB",
+        "role": "Consumer warning, based on Scam Tracker reports, about sites that offer to check a balance and ask for the card number and PIN · September 2024, links updated December 2026",
+        "url": "https://www.bbb.org/article/news-releases/14400-dont-get-scammed-out-of-a-gift-card-this-season"
+      },
+      {
+        "name": "TechRadar Pro",
+        "short": "TechRadar",
+        "role": "Press coverage of the Forescout findings and advice for last-minute gift card buyers · 24 December 2026",
+        "url": "https://www.techradar.com/pro/security/buying-last-minute-gift-cards-as-christmas-presents-watch-out-for-this-devious-scam-spoofing-some-big-retailers"
+      }
+    ],
+    "pathway": {
+      "heading": "How a balance check hands over the card",
+      "intro": "The victim is not asked to pay anything. They are asked to look something up. The control point is the page where the code and PIN are typed.",
+      "steps": [
+        {
+          "label": "SEARCH",
+          "title": "Look for a balance checker",
+          "text": "The card holder looks for a way to check the balance. Copies of retailer pages can be reached through search results, including paid ads."
+        },
+        {
+          "label": "TYPE",
+          "title": "Enter the code and PIN",
+          "text": "The page looks like the retailer's and may even show a balance. Stop here: use only the address or phone number printed on the card, or the retailer's own app.",
+          "warning": true
+        },
+        {
+          "label": "DRAIN",
+          "title": "The card can be spent by someone else",
+          "text": "The details reach the operator. In the Apple-themed application, submitted cards go into an inventory with a 'Mark as Used' control."
+        }
+      ],
+      "caption": "Reconstruction based on the published research and consumer warnings. No card data or private record is reproduced here."
+    },
+    "es": {
+      "title": "Tú consultas el saldo. Ellos se quedan la tarjeta.",
+      "short_title": "El comprobador de tarjetas regalo con botón de «usada»",
+      "category": "Compras",
+      "technique": "Falsos comprobadores de saldo de tarjetas regalo que recogen el código y el PIN",
+      "subject": "Falsos comprobadores de saldo de tarjetas regalo descritos por Forescout Research – Vedere Labs, diciembre de 2026",
+      "summary": "Investigadores de Forescout recuperaron el código de una página que imita a Apple, pide el PIN de una tarjeta regalo y está diseñada para mostrar el saldo que le mande su propio servidor. Tras un inicio de sesión, la misma aplicación permite a los operadores fijar las respuestas de saldo y de error, ver las tarjetas recibidas y marcar cada una como usada. Otras páginas del informe usaban los nombres de eBay y Walmart. Bitdefender recoge aparte la denuncia de un consumidor: una tarjeta de cumpleaños de 30 dólares, vaciada al parecer al día siguiente de introducirla en una web de este tipo.",
+      "lesson": "El código y el PIN son el dinero: quien los tiene puede gastar la tarjeta. No busques «comprobar saldo tarjeta regalo» ni uses webs que dicen consultar cualquier marca. Usa la dirección o el teléfono impresos en la tarjeta, o entra en la web o la aplicación de la propia tienda. Que aparezca un saldo en pantalla no demuestra que la página sea auténtica, porque una falsa puede mostrar cualquier cifra. Si ya has introducido los datos, contacta de inmediato con el emisor de la tarjeta y guarda la tarjeta y el recibo de activación; el reembolso no está garantizado.",
+      "claim": "Introduce tu PIN para ver el saldo",
+      "counterclaim": "La página se queda el PIN y puede mostrar cualquier saldo",
+      "audience": "Cualquiera que regale o reciba una tarjeta regalo, padres y madres de adolescentes que las usan, y tiendas y emisores con páginas de consulta de saldo",
+      "observations": [
+        "La página que imitaba a Apple, capturada el 1 de diciembre de 2026, estaba en un subdominio de alojamiento gratuito, no en una dirección de Apple. Según Forescout, pide el PIN de la tarjeta regalo y está diseñada para mostrar un saldo que le envía el servidor.",
+        "El código recuperado incluía funciones para operadores con sesión iniciada: configurar las respuestas de saldo y de error, gestionar enlaces asociados a cuentas y un inventario de tarjetas recibidas con «fecha de comprobación», «código de tarjeta» y «marcar como usada». Forescout dice que encaja con una aplicación de phishing para varios usuarios.",
+        "Una página que imitaba a eBay pedía el código de canje y estaba configurada para enviarlo a un servicio de formularios web; Forescout no encontró en su código ninguna consulta real de saldo.",
+        "Una página que imitaba a Walmart, con un formulario de número de tarjeta y PIN, cargaba recursos auténticos de la red de contenidos de Walmart: que las imágenes parecieran reales no decía nada sobre quién estaba detrás.",
+        "Un comprobador genérico llamado «CardVerify Pro» apareció en dos dominios distintos, en mayo y en octubre de 2026, con archivos de código coincidentes y 142 días de diferencia: cambió la dirección, no la aplicación.",
+        "Bitdefender describe una denuncia de julio de 2026 en el Scam Tracker del BBB: un padre o una madre intentó consultar una tarjeta regalo de 30 dólares que su hijo había recibido por su cumpleaños, la web mostró un saldo falso y redirigió a otra página, y al día siguiente el dinero, según la denuncia, había desaparecido."
+      ],
+      "source_summary": "Forescout Research – Vedere Labs publicó su análisis el 15 de diciembre de 2026, a partir de archivos de escaneos web, capturas históricas y código recuperado de las aplicaciones. Una de sus cuatro investigaciones trata de las páginas de verificación de tarjetas regalo: un comprobador que imita a Apple con funciones para operadores, un formulario de canje que imita a eBay, un formulario de tarjeta y PIN que imita a Walmart y la aplicación «CardVerify Pro», vista en varios dominios. Las demás tratan de ofertas de premios, de webs de compraventa de tarjetas regalo y de un conjunto de 476 nombres de host con aplicaciones de PayPal, de autenticación y de promociones de Walmart. Bitdefender ya había descrito la estafa de la consulta de saldo el 4 de noviembre de 2026: copias de páginas de tiendas a las que se puede llegar por anuncios de pago en buscadores, que piden el número y el PIN y a veces envían después al visitante a la tienda auténtica. El Better Business Bureau (BBB), organización estadounidense de consumo, también ha advertido, a partir de denuncias en su Scam Tracker, de que algunas webs que ofrecen consultar el saldo piden el número y el PIN para vaciar la tarjeta. TechRadar informó de los hallazgos de Forescout el 24 de diciembre de 2026.",
+      "limits": "Las funciones para operadores se conocen por el código recuperado: Forescout no publica pruebas de que se vaciara una tarjeta concreta a través de la página que imita a Apple, y advierte de que los datos de escaneos no permiten medir visitas, ataques ni víctimas. La única pérdida citada es la denuncia de un consumidor por 30 dólares, sin verificación independiente; Forescout cita una denuncia de julio ante el BBB por el mismo importe, al parecer la misma. Forescout también dice que las pruebas sobre otras páginas de tarjetas regalo son menos concluyentes. Parte de la prensa presenta los 476 nombres de host como parte de la estafa de los comprobadores de saldo; en el informe original son aplicaciones de PayPal, de autenticación y de promociones de Walmart, no comprobadores, y no se da un total de estos. No se ha identificado a nadie y ningún tribunal se ha pronunciado. Apple, eBay, Walmart y PayPal son marcas suplantadas y no tuvieron nada que ver.",
+      "assessment": "Técnica de fraude documentada · investigación de seguridad y denuncia de un consumidor",
+      "assessment_source": "Forescout Research – Vedere Labs; Bitdefender; Better Business Bureau",
+      "sources": [
+        {
+          "name": "Forescout Research – Vedere Labs",
+          "short": "Forescout",
+          "role": "Investigación original: código recuperado del comprobador que imita a Apple, muestras de eBay, Walmart y CardVerify Pro, y límites declarados de los datos · 15 de diciembre de 2026",
+          "url": "https://www.forescout.com/blog/behind-the-holiday-lure-tracking-digital-fraud-infrastructure/"
+        },
+        {
+          "name": "Bitdefender (HOTforSecurity)",
+          "short": "Bitdefender",
+          "role": "Cómo funciona la estafa de la consulta de saldo, la denuncia de julio de 2026 por una tarjeta de 30 dólares y qué hacer después · 4 de noviembre de 2026",
+          "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/fake-gift-card-balance-check-scam"
+        },
+        {
+          "name": "Better Business Bureau (organización de consumo de EE. UU.)",
+          "short": "BBB",
+          "role": "Aviso a consumidores, basado en denuncias del Scam Tracker, sobre webs que ofrecen consultar el saldo y piden el número y el PIN · septiembre de 2024, enlaces actualizados en diciembre de 2026",
+          "url": "https://www.bbb.org/article/news-releases/14400-dont-get-scammed-out-of-a-gift-card-this-season"
+        },
+        {
+          "name": "TechRadar Pro",
+          "short": "TechRadar",
+          "role": "Cobertura de prensa de los hallazgos de Forescout y consejos para compras de última hora · 24 de diciembre de 2026",
+          "url": "https://www.techradar.com/pro/security/buying-last-minute-gift-cards-as-christmas-presents-watch-out-for-this-devious-scam-spoofing-some-big-retailers"
+        }
+      ],
+      "pathway": {
+        "heading": "Cómo una consulta de saldo entrega la tarjeta",
+        "intro": "A la víctima no se le pide que pague nada, solo que consulte un dato. El punto de control es la página donde se escriben el código y el PIN.",
+        "steps": [
+          {
+            "label": "BUSCAR",
+            "title": "Buscar dónde ver el saldo",
+            "text": "Quien tiene la tarjeta busca cómo consultar el saldo. A las copias de páginas de tiendas se puede llegar desde los buscadores, también por anuncios de pago."
+          },
+          {
+            "label": "ESCRIBIR",
+            "title": "Introducir el código y el PIN",
+            "text": "La página se parece a la de la tienda y puede incluso mostrar un saldo. Para aquí: usa solo la dirección o el teléfono impresos en la tarjeta, o la aplicación de la propia tienda.",
+            "warning": true
+          },
+          {
+            "label": "VACIAR",
+            "title": "Otro puede gastar la tarjeta",
+            "text": "Los datos llegan al operador. En la aplicación que imita a Apple, las tarjetas recibidas pasan a un inventario con la opción de marcarlas como usadas."
+          }
+        ],
+        "caption": "Reconstrucción a partir de la investigación publicada y de avisos a consumidores. No se reproducen aquí datos de tarjetas ni registros privados."
+      }
+    }
+  },
+  {
     "id": "SA-301",
     "slug": "ten-complaints-fake-crypto-platforms-polish-shell-companies",
     "title": "Ten complaints looked like ten separate losses. Together they led to 2,600 victims.",
