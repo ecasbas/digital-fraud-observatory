@@ -14663,5 +14663,87 @@
       }
     ],
     "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-313",
+    "slug": "vistafortreswealth-com",
+    "title": "Crypto earnings, on a site nobody stands behind.",
+    "short_title": "The wallet lure",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
+    "kind": "capture",
+    "subject": "vistafortreswealth.com",
+    "summary": "Captured on 2026-12-23: vistafortreswealth.com, a crypto platform that Desenmascara's AI-assisted analysis rated fraudulent at 95/100.",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "vistafortreswealth-com.png",
+    "image_source": "https://desenmascara.me/screens/b3b07acdd03edb4f.png",
+    "image_alt": "Archived capture of vistafortreswealth.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
+    "observations": [
+      "Promises returns that are unrealistic or guaranteed.",
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: domain registered 9 days ago."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for vistafortreswealth.com, based on AI-assisted analysis. Its analysis says: “Our analysis rated vistafortreswealth.com fraudulent on 2026-12-23 at 00:27 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-23",
+    "checked_at": "2026-12-26",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/1b8352d1-1a2d-41a2-8c89-c8630ff51389"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-14 through Gransy, s.r.o..",
+        "url": "https://lookup.icann.org/en/lookup?name=vistafortreswealth.com"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-314",
+    "slug": "auto-earnsglobal-ltd",
+    "title": "Daily earnings that never leave the dashboard.",
+    "short_title": "The earnings dashboard",
+    "category": "Jobs",
+    "technique": "Advance-fee request",
+    "kind": "capture",
+    "subject": "auto-earnsglobal.ltd",
+    "summary": "Desenmascara flagged auto-earnsglobal.ltd as fraudulent (95/100). The site presented itself as a way to earn money online.",
+    "lesson": "A number on a dashboard does not prove that withdrawable earnings exist. Do not send money to release supposed wages.",
+    "image": "auto-earnsglobal-ltd.png",
+    "image_source": "https://desenmascara.me/screens/4bc2ada180c2bc76.png",
+    "image_alt": "Archived capture of auto-earnsglobal.ltd, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "A displayed balance is not proof of withdrawable earnings",
+    "observations": [
+      "Promises returns that are unrealistic or guaranteed.",
+      "Content looks generic or templated.",
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for auto-earnsglobal.ltd, based on AI-assisted analysis. Its analysis says: “Our analysis rated auto-earnsglobal.ltd fraudulent on 2026-12-23 at 00:24 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-23",
+    "checked_at": "2026-12-26",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/e2ff88e2-f9d1-48bb-89bb-61daa3cc0092"
+      }
+    ],
+    "audience": "Job seekers and online task workers"
   }
 ]
