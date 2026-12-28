@@ -14830,5 +14830,89 @@
       }
     ],
     "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-317",
+    "slug": "trustedfxtrades-com",
+    "title": "The coins are real. The platform is not verifiable.",
+    "short_title": "The crypto platform",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
+    "kind": "capture",
+    "subject": "trustedfxtrades.com",
+    "summary": "Captured on 2026-12-27: trustedfxtrades.com, a crypto platform that Desenmascara's AI-assisted analysis rated fraudulent at 98/100.",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "trustedfxtrades-com.png",
+    "image_source": "https://desenmascara.me/screens/c64e506e5c0c03b9.png",
+    "image_alt": "Archived capture of trustedfxtrades.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
+    "observations": [
+      "The source report records: website status (checked on 27/12/2026): active: it was serving content.",
+      "The source report records: domain registered 3 days ago."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 98/100 for trustedfxtrades.com, based on AI-assisted analysis. Its analysis says: “This is a newly registered English-language online forex, cryptocurrency, commodities, and CFD investment platform branded Trusted Fx Trade.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-27",
+    "checked_at": "2026-12-28",
+    "assessment": "Fraudulent · 98/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/d6f694ad-e926-4b72-a2e4-12c818db9dc8"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-24 through Cloudflare, Inc..",
+        "url": "https://lookup.icann.org/en/lookup?name=trustedfxtrades.com"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-318",
+    "slug": "swatchoutlet-fr",
+    "title": "A famous brand. A price too good to be true.",
+    "short_title": "The brand storefront",
+    "category": "Shopping",
+    "technique": "Deceptive storefront",
+    "kind": "capture",
+    "subject": "www.swatchoutlet.fr",
+    "summary": "Desenmascara flagged www.swatchoutlet.fr as fraudulent (92/100). The site presented itself as an online shop.",
+    "lesson": "Check who operates a shop before trusting its sale. A famous brand and a deep discount prove nothing about who takes your money.",
+    "image": "swatchoutlet-fr.png",
+    "image_source": "https://desenmascara.me/screens/2cd8dc9ab5676f01.png",
+    "image_alt": "Archived capture of www.swatchoutlet.fr, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who operates this shop?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: website status (checked on 27/12/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 92/100 for www.swatchoutlet.fr, based on AI-assisted analysis. Its analysis says: “This is a French-language ecommerce storefront selling Swatch-branded watches and accessories while using the Swatch logo, product names, and a Paris address on the recently registered domain www.swatchoutlet.fr.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-27",
+    "checked_at": "2026-12-28",
+    "assessment": "Fraudulent · 92/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/baaabdf5-9137-49bd-b823-2bd852465ff3"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-10-05 through Hosting Concepts B.V. d/b/a Openprovider.",
+        "url": "https://lookup.icann.org/en/lookup?name=www.swatchoutlet.fr"
+      }
+    ],
+    "audience": "Online shoppers"
   }
 ]
