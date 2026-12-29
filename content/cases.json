@@ -14957,5 +14957,92 @@
       }
     ],
     "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-321",
+    "slug": "crownpktrade-online",
+    "title": "A crypto platform. A wallet you should not connect.",
+    "short_title": "The crypto earnings site",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
+    "kind": "capture",
+    "subject": "crownpktrade.online",
+    "summary": "Captured on 2026-12-29: crownpktrade.online, a crypto platform that Desenmascara's AI-assisted analysis rated fraudulent at 100/100.",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "crownpktrade-online.jpg",
+    "image_source": "https://desenmascara.me/screens/00617fdd3fda4153.jpg",
+    "image_alt": "Archived capture of crownpktrade.online, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: website status (checked on 29/12/2026): active: it was serving content.",
+      "The source report records: domain registered 8 days ago."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 100/100 for crownpktrade.online, based on AI-assisted analysis. Its analysis says: “This is an English-language cryptocurrency trading and binary-options-style platform presenting live coin prices, sign-up prompts, and quick-trade features under the CrownPK Trade name.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-29",
+    "checked_at": "2026-12-29",
+    "assessment": "Fraudulent · 100/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/9249dfc6-fc95-46e8-93b3-a44f8792929f"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-21 through NAMECHEAP INC.",
+        "url": "https://lookup.icann.org/en/lookup?name=crownpktrade.online"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-322",
+    "slug": "nsfinancesolutions-online",
+    "title": "Online banking from a bank nobody licensed.",
+    "short_title": "The card offer",
+    "category": "Banking",
+    "technique": "Financial-service facade",
+    "kind": "capture",
+    "subject": "nsfinancesolutions.online",
+    "summary": "Desenmascara flagged nsfinancesolutions.online as fraudulent (95/100). The site presented itself as a bank or financial service.",
+    "lesson": "Use your bank's official app, domain or support channel before entering credentials or payment details, and check any new bank in the regulator's register.",
+    "image": "nsfinancesolutions-online.png",
+    "image_source": "https://desenmascara.me/screens/3c3306dd38edfcd2.png",
+    "image_alt": "Archived capture of nsfinancesolutions.online, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this a bank any regulator has heard of?",
+    "observations": [
+      "Promises returns that are unrealistic or guaranteed.",
+      "The source report records: website status (checked on 29/12/2026): active: it was serving content.",
+      "The source report records: domain registered 3 days ago.",
+      "The source report records: suspicious TLD (.online)."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for nsfinancesolutions.online, based on AI-assisted analysis. Its analysis says: “This is a newly created Indian financial-services landing page for NS Finance, advertising home, personal, business, vehicle, gold and other loans alongside taxation, banking, insurance and government-scheme assistance.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-29",
+    "checked_at": "2026-12-29",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/c28a9bb8-3671-48fe-baf8-74dff38d8685"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-26 through NAMECHEAP INC.",
+        "url": "https://lookup.icann.org/en/lookup?name=nsfinancesolutions.online"
+      }
+    ],
+    "audience": "Bank customers and payment users"
   }
 ]
