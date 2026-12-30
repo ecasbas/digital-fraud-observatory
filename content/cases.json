@@ -15247,5 +15247,91 @@
       }
     ],
     "audience": "Bank customers and payment users"
+  },
+  {
+    "id": "SA-326",
+    "slug": "corevaluepartners-org",
+    "title": "The coins are real. The platform is not verifiable.",
+    "short_title": "The crypto platform",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
+    "kind": "capture",
+    "subject": "corevaluepartners.org",
+    "summary": "Desenmascara flagged corevaluepartners.org as fraudulent (99/100). The site presented itself as a crypto platform.",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "corevaluepartners-org.jpg",
+    "image_source": "https://desenmascara.me/screens/b50b6accf8c68f85.jpg",
+    "image_alt": "Archived capture of corevaluepartners.org, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
+    "observations": [
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: hosted on an address where 62 of 63 domains people asked us about are flagged (98%).",
+      "The source report records: website status (checked on 29/12/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 99/100 for corevaluepartners.org, based on AI-assisted analysis. Its analysis says: “Our analysis rated corevaluepartners.org fraudulent on 2026-12-29 at 21:25 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-29",
+    "checked_at": "2026-12-30",
+    "assessment": "Fraudulent · 99/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/61240370-8e37-41fb-ac0d-033a65cf11a6"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-28 through Dynadot Inc.",
+        "url": "https://lookup.icann.org/en/lookup?name=corevaluepartners.org"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-327",
+    "slug": "profitloan-top",
+    "title": "Big returns. No verifiable firm behind them.",
+    "short_title": "The investment offer",
+    "category": "Investment",
+    "technique": "High-return promise",
+    "kind": "capture",
+    "subject": "profitloan.top",
+    "summary": "An archived look at profitloan.top, an investment or trading platform assessed as fraudulent by Desenmascara (AI-assisted analysis, 97/100).",
+    "lesson": "Before investing, verify the firm in the relevant regulator register and treat guaranteed or effortless returns as a warning sign.",
+    "image": "profitloan-top.png",
+    "image_source": "https://desenmascara.me/screens/50472f173080115d.png",
+    "image_alt": "Archived capture of profitloan.top, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this firm authorised to take your money?",
+    "observations": [
+      "The source report records: hosted on an address where 5 of 11 domains people asked us about are flagged (45%).",
+      "The source report records: website status (checked on 30/12/2026): active: it was serving content.",
+      "The source report records: domain registered 3 days ago."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 97/100 for profitloan.top, based on AI-assisted analysis. Its analysis says: “ProfitLoan is a Ukrainian-language loan-offer comparison page advertising online credit up to 50,000 hryvnias and displaying multiple lender cards with application buttons.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-30",
+    "checked_at": "2026-12-30",
+    "assessment": "Fraudulent · 97/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/d4fd1eca-0134-4bce-94fa-457ef8bb79b2"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-27 through Hosting Ukraine.",
+        "url": "https://lookup.icann.org/en/lookup?name=profitloan.top"
+      }
+    ],
+    "audience": "Retail investors"
   }
 ]
