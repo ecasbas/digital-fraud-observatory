@@ -1,5 +1,166 @@
 [
   {
+    "id": "SA-325",
+    "slug": "fake-us-police-video-call-scam-hub-angeles-city",
+    "title": "The police office on the video call was a room in a scam house.",
+    "short_title": "The fake US police video call",
+    "category": "Impersonation",
+    "technique": "Fake officials in three stages, staged police offices and face- and voice-altering software",
+    "kind": "incident",
+    "audience": "Anyone who gets an unexpected call from an 'official' or the 'police', their families, and bank staff who handle urgent transfers",
+    "subject": "Raid on an alleged scam hub impersonating US police in Angeles City, Philippines, December 2026",
+    "summary": "On 22 December 2026 the Philippines' National Bureau of Investigation (NBI) raided a property in Angeles City where, it says, workers posed as US officials to defraud people in the United States. It describes a script in three stages: a caller from the telecoms regulator, a video call with 'Washington police', and a 'prosecutor' who asks for the victim's savings to be moved for 'supervision'. Agents reported finding rooms made to look like US police offices and software that alters faces and voices. Six people were arrested and 22 workers were rescued.",
+    "lesson": "A face, a badge and a flag on a video call prove nothing. If someone accuses you of a crime and wants money moved, hang up, find the agency's number yourself on its official website and call it. Do not use a number, link or transfer to a colleague that the caller gives you. No police force or prosecutor needs your savings in another account to 'supervise' or protect them: that request is the scam. If you have already paid, call your bank at once and report it.",
+    "claim": "Video proof that you are talking to the police",
+    "counterclaim": "A staged room, a script and software that alters faces",
+    "observations": [
+      "According to the NBI, frontline workers first posed as officials of the US Federal Communications Commission (FCC) and falsely told victims that their phone number was linked to the distribution of child pornography.",
+      "A second group then posed as Washington police on video calls to intimidate the victim, and a third posed as prosecutors or financial investigators and told the victim to move bank deposits to designated accounts for 'supervision'. The NBI says that money was stolen.",
+      "The Philippine Star reports rooms designed to resemble US law enforcement offices, with US flags, fake badges and photographs of supposed officials.",
+      "The NBI says it seized computers with AI software able to alter faces and voices, video equipment, forged law enforcement documents and scam scripts.",
+      "Those rescued were 14 Filipinos and eight people from Nigeria, Uganda, Ghana and Cameroon. The NBI says workers were recruited through social media adverts for customer service and virtual assistant jobs, then forced to take part; workers said their identity documents were taken."
+    ],
+    "source_summary": "The Philippine Star reported on 25 December 2026 that the NBI had raided a facility in Barangay Anunas, Angeles City, Pampanga, rescuing 22 people and arresting six Taiwanese nationals. It quoted NBI director Melvin Matibag saying the group used deepfake technology to pretend to be law enforcement officers, and said the NBI was coordinating with US Homeland Security and the FBI because the usual targets are American citizens. On 29 December Taiwan's Central News Agency (CNA), published by Focus Taiwan, reported that Taiwan's representative office in the Philippines had confirmed the arrests, set out the three-stage script described by the NBI, and said the case had been referred to the Angeles City Prosecutor's Office. Gulf News noted that the authorities had not disclosed how much money was obtained. The pattern matches earlier US warnings. On 17 September the FBI's Internet Crime Complaint Center (IC3) said it had received about 61,000 complaints of law enforcement or government impersonation between January 2025 and July 2026, with losses above $1.6 billion, and warned that technology lets scammers appear as officials on video calls. On 10 August the FCC warned that its staff never call to say your phone number is under investigation.",
+    "limits": "The account of how this hub worked comes from the NBI and has not been tested in court. The reports we read speak of possible charges under the Philippine anti-trafficking law and of a referral to prosecutors; no conviction is reported, and those arrested are presumed innocent. The sources say software that alters faces and voices was seized, and the NBI director says deepfakes were used, but none of them documents a specific victim deceived by one. No number of victims or total loss has been published; the FBI figures cover this type of fraud in general, not this group. The accounts of forced work come from the NBI and rescued workers. The FCC, the FBI and the police forces whose names were used were impersonated and had no part in the fraud.",
+    "analysis_date": "2026-12-29",
+    "checked_at": "2026-12-30",
+    "assessment": "Police operation · allegations not yet tested in court",
+    "assessment_source": "Philippine NBI via The Philippine Star and CNA; Taiwan's representative office via CNA",
+    "sources": [
+      {
+        "name": "Central News Agency (Focus Taiwan)",
+        "short": "CNA",
+        "role": "Confirmation by Taiwan's representative office, the three-stage script, the seized equipment and the referral to prosecutors · 29 December 2026",
+        "url": "https://focustaiwan.tw/society/202612290018"
+      },
+      {
+        "name": "The Philippine Star",
+        "short": "Philstar",
+        "role": "The NBI director's statements, the staged police offices, the 22 people rescued and the possible charges · 25 December 2026",
+        "url": "https://www.philstar.com/nation/2026/12/25/2579025/nbi-rescues-22-ai-powered-scam-hub-pampanga"
+      },
+      {
+        "name": "Gulf News",
+        "short": "Gulf News",
+        "role": "Coverage drawing on Philippine media, noting that the amount obtained has not been disclosed · 25 December 2026",
+        "url": "https://gulfnews.com/world/asia/philippines/philippines-busts-scam-hub-allegedly-using-ai-to-impersonate-fbi-agents-1.500795903"
+      },
+      {
+        "name": "FBI Internet Crime Complaint Center (IC3)",
+        "short": "FBI IC3",
+        "role": "Public warning on police and government impersonation: complaints, losses, video calls and how to verify · 17 September 2026",
+        "url": "https://www.ic3.gov/PSA/2026/PSA260917"
+      },
+      {
+        "name": "US Federal Communications Commission (FCC)",
+        "short": "FCC",
+        "role": "Consumer alert on callers posing as FCC staff, and what the FCC never does · 10 August 2026",
+        "url": "https://docs.fcc.gov/public/attachments/DOC-424107A1.txt"
+      }
+    ],
+    "pathway": {
+      "heading": "How a phone call becomes an emptied account",
+      "intro": "Each stage makes the next one easier to believe. The control point is the request to move money: whoever is on the screen, that is where to stop.",
+      "steps": [
+        {
+          "label": "ACCUSE",
+          "title": "A call from the 'regulator'",
+          "text": "A supposed FCC official says the victim's phone number is linked to a serious crime."
+        },
+        {
+          "label": "INTIMIDATE",
+          "title": "'Police' on video",
+          "text": "Supposed Washington police officers appear on a video call. The NBI found rooms dressed as US police offices and software that alters faces and voices."
+        },
+        {
+          "label": "MOVE THE MONEY",
+          "title": "Savings under 'supervision'",
+          "text": "A supposed prosecutor asks for deposits to be moved to designated accounts. Hang up and call the agency on a number you looked up yourself.",
+          "warning": true
+        }
+      ],
+      "caption": "Sequence as described by the Philippine NBI and reported by CNA. No private record is reproduced here."
+    },
+    "es": {
+      "title": "La comisaría de la videollamada era una habitación en una casa de estafadores.",
+      "short_title": "La falsa videollamada de la policía de EE. UU.",
+      "category": "Suplantación",
+      "technique": "Falsos funcionarios en tres fases, comisarías de decorado y programas que alteran la cara y la voz",
+      "subject": "Redada contra un presunto centro de estafas que suplantaba a la policía de EE. UU. en Ángeles (Filipinas), diciembre de 2026",
+      "summary": "El 22 de diciembre de 2026, la Oficina Nacional de Investigación de Filipinas (NBI) registró un inmueble en la ciudad de Ángeles donde, según afirma, los trabajadores se hacían pasar por autoridades estadounidenses para estafar a personas en Estados Unidos. Describe un guion en tres fases: una llamada del regulador de telecomunicaciones, una videollamada con la «policía de Washington» y un «fiscal» que pide mover los ahorros para «supervisarlos». Los agentes dicen haber encontrado habitaciones decoradas como comisarías estadounidenses y programas que alteran la cara y la voz. Hubo seis detenidos y 22 trabajadores rescatados.",
+      "lesson": "Una cara, una placa y una bandera en una videollamada no demuestran nada. Si alguien te acusa de un delito y quiere que muevas dinero, cuelga, busca tú el teléfono del organismo en su web oficial y llama. No uses el número ni el enlace que te den, ni dejes que te pasen con un compañero. Ninguna policía ni fiscalía necesita tus ahorros en otra cuenta para «supervisarlos» o protegerlos: esa petición es la estafa. Si ya has pagado, llama a tu banco de inmediato y denuncia.",
+      "claim": "La prueba en vídeo de que hablas con la policía",
+      "counterclaim": "Un decorado, un guion y un programa que altera caras",
+      "audience": "Cualquiera que reciba una llamada inesperada de un «funcionario» o de la «policía», sus familias y el personal de banca que atiende transferencias urgentes",
+      "observations": [
+        "Según la NBI, los primeros interlocutores se hacían pasar por funcionarios de la Comisión Federal de Comunicaciones de EE. UU. (FCC) y decían falsamente a las víctimas que su número de teléfono estaba vinculado a la difusión de pornografía infantil.",
+        "Un segundo grupo se hacía pasar por la policía de Washington en videollamadas para intimidar a la víctima, y un tercero, por fiscales o investigadores financieros que le pedían mover sus depósitos a cuentas designadas para «supervisarlos». La NBI afirma que ese dinero se robaba.",
+        "The Philippine Star habla de habitaciones preparadas para parecer dependencias policiales estadounidenses, con banderas de EE. UU., placas falsas y fotografías de supuestos responsables.",
+        "La NBI dice que incautó ordenadores con programas de IA capaces de alterar caras y voces, equipos de vídeo, documentos policiales falsificados y guiones de estafa.",
+        "Los rescatados son 14 filipinos y ocho personas de Nigeria, Uganda, Ghana y Camerún. Según la NBI, los trabajadores fueron captados en redes sociales con anuncios de atención al cliente y asistente virtual, y después obligados a participar; ellos contaron que les quitaron la documentación."
+      ],
+      "source_summary": "The Philippine Star informó el 25 de diciembre de 2026 de que la NBI había entrado en un local de Barangay Anunas, en la ciudad de Ángeles (Pampanga), donde rescató a 22 personas y detuvo a seis ciudadanos taiwaneses. Citaba al director de la NBI, Melvin Matibag, según el cual el grupo usaba tecnología deepfake para hacerse pasar por agentes de la ley, y añadía que la NBI se coordina con el Departamento de Seguridad Nacional de EE. UU. y el FBI porque los objetivos habituales son ciudadanos estadounidenses. El 29 de diciembre, la agencia taiwanesa CNA, en Focus Taiwan, informó de que la oficina de representación de Taiwán en Filipinas había confirmado las detenciones, detalló el guion en tres fases descrito por la NBI y señaló que el caso se ha remitido a la fiscalía de Ángeles. Gulf News apuntó que las autoridades no han revelado cuánto dinero se obtuvo. El patrón coincide con avisos anteriores de EE. UU. El 17 de septiembre, el centro de denuncias de delitos en Internet del FBI (IC3) dijo haber recibido unas 61.000 denuncias por suplantación de policías u organismos públicos entre enero de 2025 y julio de 2026, con pérdidas superiores a 1.600 millones de dólares, y advirtió de que la tecnología permite a los estafadores aparecer como autoridades en videollamadas. El 10 de agosto, la FCC avisó de que su personal nunca llama para decir que tu número está siendo investigado.",
+      "limits": "El relato de cómo funcionaba este centro procede de la NBI y no se ha examinado en un juicio. Las informaciones que hemos leído hablan de posibles cargos por la ley filipina contra la trata y de la remisión del caso a la fiscalía; no consta ninguna condena y los detenidos gozan de la presunción de inocencia. Las fuentes dicen que se incautaron programas que alteran caras y voces, y el director de la NBI afirma que se usaban deepfakes, pero ninguna documenta a una víctima concreta engañada con uno. No se ha publicado el número de víctimas ni el total estafado; las cifras del FBI se refieren a este tipo de fraude en general, no a este grupo. Lo relativo al trabajo forzado procede de la NBI y de los trabajadores rescatados. La FCC, el FBI y los cuerpos policiales cuyo nombre se usó fueron suplantados y no tuvieron nada que ver con el fraude.",
+      "assessment": "Operación policial · acusaciones aún no examinadas en un juicio",
+      "assessment_source": "NBI de Filipinas, vía The Philippine Star y CNA; oficina de representación de Taiwán, vía CNA",
+      "sources": [
+        {
+          "name": "Central News Agency (Focus Taiwan)",
+          "short": "CNA",
+          "role": "Confirmación de la oficina de representación de Taiwán, guion en tres fases, material incautado y remisión a la fiscalía · 29 de diciembre de 2026",
+          "url": "https://focustaiwan.tw/society/202612290018"
+        },
+        {
+          "name": "The Philippine Star",
+          "short": "Philstar",
+          "role": "Declaraciones del director de la NBI, comisarías de decorado, 22 personas rescatadas y posibles cargos · 25 de diciembre de 2026",
+          "url": "https://www.philstar.com/nation/2026/12/25/2579025/nbi-rescues-22-ai-powered-scam-hub-pampanga"
+        },
+        {
+          "name": "Gulf News",
+          "short": "Gulf News",
+          "role": "Cobertura basada en medios filipinos, que señala que no se ha revelado el importe obtenido · 25 de diciembre de 2026",
+          "url": "https://gulfnews.com/world/asia/philippines/philippines-busts-scam-hub-allegedly-using-ai-to-impersonate-fbi-agents-1.500795903"
+        },
+        {
+          "name": "Centro de denuncias de delitos en Internet del FBI (IC3)",
+          "short": "FBI IC3",
+          "role": "Aviso público sobre la suplantación de policías y organismos: denuncias, pérdidas, videollamadas y cómo comprobarlo · 17 de septiembre de 2026",
+          "url": "https://www.ic3.gov/PSA/2026/PSA260917"
+        },
+        {
+          "name": "Comisión Federal de Comunicaciones de EE. UU. (FCC)",
+          "short": "FCC",
+          "role": "Aviso a consumidores sobre llamadas que suplantan a su personal y lo que la FCC nunca hace · 10 de agosto de 2026",
+          "url": "https://docs.fcc.gov/public/attachments/DOC-424107A1.txt"
+        }
+      ],
+      "pathway": {
+        "heading": "Cómo una llamada acaba vaciando una cuenta",
+        "intro": "Cada fase hace más creíble la siguiente. El punto de control es la petición de mover dinero: sea quien sea el que aparece en pantalla, ahí hay que parar.",
+        "steps": [
+          {
+            "label": "ACUSAR",
+            "title": "Llama el «regulador»",
+            "text": "Un supuesto funcionario de la FCC dice que el número de la víctima está vinculado a un delito grave."
+          },
+          {
+            "label": "INTIMIDAR",
+            "title": "La «policía» en vídeo",
+            "text": "Supuestos policías de Washington aparecen en una videollamada. La NBI encontró habitaciones decoradas como comisarías de EE. UU. y programas que alteran la cara y la voz."
+          },
+          {
+            "label": "MOVER EL DINERO",
+            "title": "Ahorros bajo «supervisión»",
+            "text": "Un supuesto fiscal pide pasar los depósitos a cuentas designadas. Cuelga y llama al organismo a un número que hayas buscado tú.",
+            "warning": true
+          }
+        ],
+        "caption": "Secuencia descrita por la NBI de Filipinas y publicada por CNA. No se reproduce aquí ningún registro privado."
+      }
+    }
+  },
+  {
     "id": "SA-308",
     "slug": "fake-gift-card-balance-checker-operator-panel",
     "title": "You check the balance. They get the card.",
