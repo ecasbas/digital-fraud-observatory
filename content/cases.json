@@ -15002,45 +15002,87 @@
     "audience": "Crypto users and retail investors"
   },
   {
-    "id": "SA-322",
-    "slug": "nsfinancesolutions-online",
-    "title": "Online banking from a bank nobody licensed.",
-    "short_title": "The card offer",
-    "category": "Banking",
-    "technique": "Financial-service facade",
+    "id": "SA-323",
+    "slug": "inpexcapital-online",
+    "title": "The coins are real. The platform is not verifiable.",
+    "short_title": "The crypto platform",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
     "kind": "capture",
-    "subject": "nsfinancesolutions.online",
-    "summary": "Desenmascara flagged nsfinancesolutions.online as fraudulent (95/100). The site presented itself as a bank or financial service.",
-    "lesson": "Use your bank's official app, domain or support channel before entering credentials or payment details, and check any new bank in the regulator's register.",
-    "image": "nsfinancesolutions-online.png",
-    "image_source": "https://desenmascara.me/screens/3c3306dd38edfcd2.png",
-    "image_alt": "Archived capture of nsfinancesolutions.online, a website assessed as fraudulent.",
+    "subject": "inpexcapital.online",
+    "summary": "An archived look at inpexcapital.online, a crypto platform assessed as fraudulent by Desenmascara (AI-assisted analysis, 100/100).",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "inpexcapital-online.jpg",
+    "image_source": "https://desenmascara.me/screens/ebb69f2a8583ff83.jpg",
+    "image_alt": "Archived capture of inpexcapital.online, a website assessed as fraudulent.",
     "claim": "An operating online service",
-    "counterclaim": "Is this a bank any regulator has heard of?",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
     "observations": [
-      "Promises returns that are unrealistic or guaranteed.",
-      "The source report records: website status (checked on 29/12/2026): active: it was serving content.",
-      "The source report records: domain registered 3 days ago.",
-      "The source report records: suspicious TLD (.online)."
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: hosted on an address where 62 of 63 domains people asked us about are flagged (98%)."
     ],
-    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for nsfinancesolutions.online, based on AI-assisted analysis. Its analysis says: “This is a newly created Indian financial-services landing page for NS Finance, advertising home, personal, business, vehicle, gold and other loans alongside taxation, banking, insurance and government-scheme assistance.” Follow the report for the full rationale, evidence and any later correction.",
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 100/100 for inpexcapital.online, based on AI-assisted analysis. Its analysis says: “Our analysis rated inpexcapital.online fraudulent on 2026-12-29 at 20:47 UTC.” Follow the report for the full rationale, evidence and any later correction.",
     "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
     "analysis_date": "2026-12-29",
-    "checked_at": "2026-12-29",
-    "assessment": "Fraudulent · 95/100",
+    "checked_at": "2026-12-30",
+    "assessment": "Fraudulent · 100/100",
     "assessment_source": "desenmascara.me · AI-assisted analysis",
     "sources": [
       {
         "name": "desenmascara.me",
         "short": "Desenmascara",
         "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
-        "url": "https://desenmascara.me/analisis/c28a9bb8-3671-48fe-baf8-74dff38d8685"
+        "url": "https://desenmascara.me/analisis/697929f4-e551-4e52-b673-ef680c23c812"
       },
       {
         "name": "ICANN Registration Data Lookup",
         "short": "ICANN",
-        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-26 through NAMECHEAP INC.",
-        "url": "https://lookup.icann.org/en/lookup?name=nsfinancesolutions.online"
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-29 through DYNADOT LLC.",
+        "url": "https://lookup.icann.org/en/lookup?name=inpexcapital.online"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-324",
+    "slug": "cityprime-fundmaxxxx-org",
+    "title": "A bank website. No bank you can verify.",
+    "short_title": "The banking portal",
+    "category": "Banking",
+    "technique": "Financial-service facade",
+    "kind": "capture",
+    "subject": "cityprime.fundmaxxxx.org",
+    "summary": "cityprime.fundmaxxxx.org presented itself as a bank or financial service. Desenmascara rated it fraudulent (96/100) after AI-assisted analysis.",
+    "lesson": "Use your bank's official app, domain or support channel before entering credentials or payment details, and check any new bank in the regulator's register.",
+    "image": "cityprime-fundmaxxxx-org.jpg",
+    "image_source": "https://desenmascara.me/screens/3d1ba3a1d3ab9b24.jpg",
+    "image_alt": "Archived capture of cityprime.fundmaxxxx.org, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this a bank any regulator has heard of?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: hosted on an address where 62 of 63 domains people asked us about are flagged (98%)."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 96/100 for cityprime.fundmaxxxx.org, based on AI-assisted analysis. Its analysis says: “Our analysis rated cityprime.fundmaxxxx.org fraudulent on 2026-12-29 at 20:52 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-29",
+    "checked_at": "2026-12-30",
+    "assessment": "Fraudulent · 96/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/007ef0cb-148d-4a7b-8fe0-42f063f0bd48"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-29 through Cloudflare, Inc..",
+        "url": "https://lookup.icann.org/en/lookup?name=cityprime.fundmaxxxx.org"
       }
     ],
     "audience": "Bank customers and payment users"
