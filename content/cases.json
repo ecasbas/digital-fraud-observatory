@@ -1,5 +1,166 @@
 [
   {
+    "id": "SA-332",
+    "slug": "princess-cruises-payment-incomplete-email-real-booking",
+    "title": "Right name, right cabin, right sender address. Wrong payment page.",
+    "short_title": "The 'payment incomplete' cruise email",
+    "category": "Travel",
+    "technique": "Phishing with real booking data, sent from the company's own domain",
+    "kind": "incident",
+    "audience": "Anyone with a trip booked, travel agents, and travel companies that send payment emails",
+    "subject": "Phishing emails to Princess Cruises guests using real booking details, December 2026",
+    "summary": "From about 27 December 2026, Princess Cruises guests received emails saying a payment had failed and their cruise would be cancelled. The messages carried real names, booking numbers and cabins, and the sender address was on the company's real domain. The button led to a lookalike site that asked for card details. Some recipients had already paid in full. Princess says it is investigating; how the senders obtained the data has not been explained.",
+    "lesson": "Correct booking details do not prove who wrote to you, and here neither did the sender address. Do not pay from the email. Open the company's app, or type its address yourself, and look at the balance there, or ask your travel agent using contact details you already had. If you entered your card on the linked page, call the number on the back of the card and ask for it to be replaced.",
+    "claim": "Your payment failed: update your card or lose the cruise",
+    "counterclaim": "Some recipients owed nothing, and the button left the official site",
+    "observations": [
+      "The email reported by passengers said the company was 'unable to complete the payment' for a booking and asked the guest to update the payment method 'so we can confirm your reservation'. Several reports give 29 December as the deadline, two days after most of the emails arrived.",
+      "The messages included details such as the guest's name, ship, sailing date, booking number and cabin. In some cases they reflected booking changes made less than two weeks earlier, according to TechRadar.",
+      "The sender shown was an address at princesscruises.com. TechRadar, citing BleepingComputer's review of the emails, says they passed SPF, DKIM and DMARC, the checks that verify the sending domain, which may mean the attackers had access to a system authorised to send for the company.",
+      "The 'Update Payment Method' button opened princesscruises-booking[.]com, not the company's own site. It was reported offline by 30 December.",
+      "Guests who had already paid were targeted too: one passenger who said they had paid in full in October was told $5,520 was still due, TheStreet reported. According to Gridinsoft, the email also promised that no additional charge would be made."
+    ],
+    "source_summary": "TheStreet, alerted by a former editor whose travel group received the emails, reported the campaign on 27 December 2026 and obtained a statement from Princess Cruises: 'We're aware that a number of guests have recently been contacted by individuals falsely claiming to represent our company and demanding payment or refunds.' The company added that it will never send an unsolicited link asking for payment information. Cruise Hive received a similar statement, which said guests' information was helping the investigation. Candid Cruise and Travel published passengers' screenshots and identified the sender address and the lookalike domain. TechRadar, relaying BleepingComputer's analysis, added that the emails passed the standard sender checks. Gridinsoft, also drawing on BleepingComputer, said the linked site asked for card details. Several outlets recall that the parent group, Carnival Corporation, disclosed in May 2026 a breach affecting about six million people; none reports a confirmed link with these emails.",
+    "limits": "It is not known how the senders obtained the booking data, how they sent from the company's domain, or how many guests were contacted. No link with the Carnival breach has been confirmed. We could not open BleepingComputer's original article, so its technical findings are cited as relayed by TechRadar and Gridinsoft. Cruise Hive describes the sender differently, as the same third-party website the link led to. Many details come from passengers' posts on social networks. None of the sources we read reports a confirmed loss. No perpetrator has been identified and no court has ruled. Princess Cruises is the impersonated company; nothing here suggests it took part in the fraud.",
+    "analysis_date": "2026-12-31",
+    "checked_at": "2027-01-01",
+    "assessment": "Documented phishing campaign · company statement and press reporting",
+    "assessment_source": "Princess Cruises via TheStreet and Cruise Hive; TechRadar; Candid Cruise and Travel",
+    "sources": [
+      {
+        "name": "TheStreet (as published by Yahoo Finance)",
+        "short": "TheStreet",
+        "role": "Own reporting with recipients, the company's statement and the passenger told $5,520 was due · 27 December 2026",
+        "url": "https://finance.yahoo.com/media-advertising/articles/scammers-carnivals-princess-customers-real-023714424.html"
+      },
+      {
+        "name": "TechRadar (relaying BleepingComputer)",
+        "short": "TechRadar",
+        "role": "Sender address, sender checks passed, wording of the email and lookalike domain · 31 December 2026",
+        "url": "https://www.techradar.com/pro/security/princess-cruises-customers-hit-in-phishing-campaign-using-real-reservation-information-and-company-emails-to-steal-credit-card-data"
+      },
+      {
+        "name": "Cruise Hive",
+        "short": "Cruise Hive",
+        "role": "Statement to the outlet, 29 December deadline and a differing description of the sender · 28 December 2026",
+        "url": "https://www.cruisehive.com/princess-cruises-payment-emails-raise-data-breach-concerns/229010"
+      },
+      {
+        "name": "Candid Cruise and Travel",
+        "short": "Candid Cruise",
+        "role": "Passengers' screenshots, sender address, lookalike domain and guests who had already paid · 27 December 2026",
+        "url": "https://candidcruisetravel.com/princess-cruises-phishing-email-scam/"
+      },
+      {
+        "name": "Gridinsoft (drawing on BleepingComputer)",
+        "short": "Gridinsoft",
+        "role": "The request for card details, the 'no additional charge' line and the site going offline · 31 December 2026",
+        "url": "https://blog.gridinsoft.com/princess-cruises-phishing-email/"
+      }
+    ],
+    "pathway": {
+      "heading": "How a real booking led to a fake payment page",
+      "intro": "Almost everything in the email could be checked and was correct. The control point is the button: the balance has to be checked somewhere the email did not choose.",
+      "steps": [
+        {
+          "label": "CONVINCE",
+          "title": "Real booking details",
+          "text": "The guest sees their own name, ship, cabin and booking number, from an address on the company's domain."
+        },
+        {
+          "label": "PRESS",
+          "title": "Pay or lose the cruise",
+          "text": "The email says a payment failed and sets a short deadline. Stop here: check the balance in the official app or with your agent, not through the button.",
+          "warning": true
+        },
+        {
+          "label": "CAPTURE",
+          "title": "Lookalike payment page",
+          "text": "The button opens a different domain that contains the company's name and asks for card details."
+        }
+      ],
+      "caption": "Documented public incident, as described by the company, passengers and the press. No private booking is reproduced here."
+    },
+    "es": {
+      "title": "Tu nombre, tu camarote y el remitente correcto. La página de pago, falsa.",
+      "short_title": "El correo de «pago incompleto» del crucero",
+      "category": "Viajes",
+      "technique": "Phishing con datos reales de la reserva, enviado desde el dominio de la propia empresa",
+      "subject": "Correos de phishing a clientes de Princess Cruises con datos reales de sus reservas, diciembre de 2026",
+      "summary": "Desde alrededor del 27 de diciembre de 2026, clientes de Princess Cruises recibieron correos que decían que un pago había fallado y que perderían el crucero. Los mensajes llevaban nombres, números de reserva y camarotes reales, y la dirección del remitente era del dominio auténtico de la empresa. El botón llevaba a una web imitadora que pedía los datos de la tarjeta. Algunos destinatarios ya lo habían pagado todo. Princess dice que lo está investigando; no se ha explicado cómo consiguieron los datos.",
+      "lesson": "Que los datos de la reserva sean correctos no demuestra quién te escribe, y aquí tampoco lo demostraba la dirección del remitente. No pagues desde el correo. Abre la aplicación de la empresa o escribe tú su dirección y mira allí si debes algo, o pregunta a tu agencia con los datos de contacto que ya tenías. Si metiste la tarjeta en la página enlazada, llama al número que aparece en el reverso y pide que te la cambien.",
+      "claim": "Tu pago ha fallado: actualiza la tarjeta o pierdes el crucero",
+      "counterclaim": "Algunos destinatarios no debían nada, y el botón salía de la web oficial",
+      "audience": "Cualquiera que tenga un viaje reservado, agencias de viajes y empresas turísticas que envían correos de pago",
+      "observations": [
+        "El correo que enseñaron los pasajeros decía que no se había podido completar el pago de una reserva y pedía actualizar el método de pago para poder confirmarla. Varias informaciones sitúan el plazo en el 29 de diciembre, dos días después de que llegara la mayoría de los correos.",
+        "Los mensajes incluían datos como el nombre del cliente, el barco, la fecha de salida, el número de reserva y el camarote. En algunos casos reflejaban cambios hechos en la reserva menos de dos semanas antes, según TechRadar.",
+        "El remitente que se veía era una dirección de princesscruises.com. TechRadar, que cita la revisión de los correos hecha por BleepingComputer, dice que superaban SPF, DKIM y DMARC, las comprobaciones que verifican el dominio de envío, lo que podría significar que los atacantes tenían acceso a un sistema autorizado para enviar en nombre de la empresa.",
+        "El botón para actualizar el pago abría princesscruises-booking[.]com, que no es la web de la empresa. El 30 de diciembre ya constaba como fuera de servicio.",
+        "También lo recibieron clientes que ya habían pagado: a un pasajero que decía haberlo abonado todo en octubre le reclamaban 5.520 dólares, según TheStreet. Según Gridinsoft, el correo prometía además que no se haría ningún cargo adicional."
+      ],
+      "source_summary": "TheStreet, avisado por un antiguo redactor cuyo grupo de viaje recibió los correos, informó de la campaña el 27 de diciembre de 2026 y obtuvo una declaración de Princess Cruises: la empresa sabe que varios clientes han sido contactados por personas que «dicen falsamente representar a nuestra compañía» y exigen pagos o reembolsos. Añadió que nunca enviará un enlace no solicitado para pedir datos de pago. Cruise Hive recibió una declaración similar, según la cual la información de los clientes está ayudando a la investigación. Candid Cruise and Travel publicó capturas de pasajeros e identificó la dirección del remitente y el dominio imitador. TechRadar, que recoge el análisis de BleepingComputer, añadió que los correos superaban las comprobaciones habituales del remitente. Gridinsoft, también a partir de BleepingComputer, dijo que la web enlazada pedía los datos de la tarjeta. Varios medios recuerdan que el grupo matriz, Carnival Corporation, comunicó en mayo de 2026 una brecha que afectó a unos seis millones de personas; ninguno informa de una relación confirmada con estos correos.",
+      "limits": "No se sabe cómo consiguieron los datos de las reservas, cómo pudieron enviar desde el dominio de la empresa ni a cuántos clientes escribieron. No se ha confirmado ninguna relación con la brecha de Carnival. No pudimos abrir el artículo original de BleepingComputer, así que sus hallazgos técnicos se citan tal como los recogen TechRadar y Gridinsoft. Cruise Hive describe el remitente de otra forma: la misma web de terceros a la que llevaba el enlace. Muchos detalles proceden de mensajes de pasajeros en redes sociales. Ninguna de las fuentes que hemos leído informa de una pérdida confirmada. No se ha identificado a ningún autor y ningún tribunal se ha pronunciado. Princess Cruises es la empresa suplantada; nada de lo que aquí se dice indica que participara en el fraude.",
+      "assessment": "Campaña de phishing documentada · declaración de la empresa y prensa",
+      "assessment_source": "Princess Cruises vía TheStreet y Cruise Hive; TechRadar; Candid Cruise and Travel",
+      "sources": [
+        {
+          "name": "TheStreet (publicado por Yahoo Finance)",
+          "short": "TheStreet",
+          "role": "Información propia con destinatarios, la declaración de la empresa y el pasajero al que reclamaban 5.520 dólares · 27 de diciembre de 2026",
+          "url": "https://finance.yahoo.com/media-advertising/articles/scammers-carnivals-princess-customers-real-023714424.html"
+        },
+        {
+          "name": "TechRadar (recoge a BleepingComputer)",
+          "short": "TechRadar",
+          "role": "Dirección del remitente, comprobaciones superadas, texto del correo y dominio imitador · 31 de diciembre de 2026",
+          "url": "https://www.techradar.com/pro/security/princess-cruises-customers-hit-in-phishing-campaign-using-real-reservation-information-and-company-emails-to-steal-credit-card-data"
+        },
+        {
+          "name": "Cruise Hive",
+          "short": "Cruise Hive",
+          "role": "Declaración al medio, plazo del 29 de diciembre y una descripción distinta del remitente · 28 de diciembre de 2026",
+          "url": "https://www.cruisehive.com/princess-cruises-payment-emails-raise-data-breach-concerns/229010"
+        },
+        {
+          "name": "Candid Cruise and Travel",
+          "short": "Candid Cruise",
+          "role": "Capturas de pasajeros, dirección del remitente, dominio imitador y clientes que ya habían pagado · 27 de diciembre de 2026",
+          "url": "https://candidcruisetravel.com/princess-cruises-phishing-email-scam/"
+        },
+        {
+          "name": "Gridinsoft (a partir de BleepingComputer)",
+          "short": "Gridinsoft",
+          "role": "La petición de los datos de la tarjeta, la promesa de que no habría cargos adicionales y la caída de la web · 31 de diciembre de 2026",
+          "url": "https://blog.gridinsoft.com/princess-cruises-phishing-email/"
+        }
+      ],
+      "pathway": {
+        "heading": "Cómo una reserva real llevó a una página de pago falsa",
+        "intro": "Casi todo lo que decía el correo se podía comprobar y era correcto. El punto de control es el botón: si debes algo, hay que mirarlo en un sitio que no haya elegido el correo.",
+        "steps": [
+          {
+            "label": "CONVENCER",
+            "title": "Datos reales de la reserva",
+            "text": "El cliente ve su nombre, su barco, su camarote y su número de reserva, desde una dirección del dominio de la empresa."
+          },
+          {
+            "label": "PRESIONAR",
+            "title": "Paga o pierdes el crucero",
+            "text": "El correo dice que un pago ha fallado y da un plazo corto. Para aquí: mira si debes algo en la aplicación oficial o con tu agencia, no desde el botón.",
+            "warning": true
+          },
+          {
+            "label": "CAPTURAR",
+            "title": "Página de pago imitadora",
+            "text": "El botón abre otro dominio que contiene el nombre de la empresa y pide los datos de la tarjeta."
+          }
+        ],
+        "caption": "Incidente público documentado, tal como lo describen la empresa, los pasajeros y la prensa. No se reproduce aquí ninguna reserva privada."
+      }
+    }
+  },
+  {
     "id": "SA-325",
     "slug": "fake-us-police-video-call-scam-hub-angeles-city",
     "title": "The police office on the video call was a room in a scam house.",
