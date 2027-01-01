@@ -15673,5 +15673,91 @@
       }
     ],
     "audience": "Bank customers and payment users"
+  },
+  {
+    "id": "SA-333",
+    "slug": "cryptonchains-online",
+    "title": "A crypto platform. A wallet you should not connect.",
+    "short_title": "The crypto earnings site",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
+    "kind": "capture",
+    "subject": "cryptonchains.online",
+    "summary": "Captured on 2027-01-01: cryptonchains.online, a crypto platform that Desenmascara's AI-assisted analysis rated fraudulent at 100/100.",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "cryptonchains-online.jpg",
+    "image_source": "https://desenmascara.me/screens/25477746a624a004.jpg",
+    "image_alt": "Archived capture of cryptonchains.online, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: hosted on an address where 62 of 63 domains people asked us about are flagged (98%).",
+      "The source report records: website status (checked on 01/01/2027): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 100/100 for cryptonchains.online, based on AI-assisted analysis. Its analysis says: “Crypton Chain is an English-language forex, cryptocurrency, and CFD trading platform advertising account funding, identity verification, and plans promising returns of up to 50% and 55%.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2027-01-01",
+    "checked_at": "2027-01-01",
+    "assessment": "Fraudulent · 100/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/853ce0fe-2d7f-45d1-ae96-4015923f7020"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-28 through TuringSign Inc. d/b/a Cosmotown.",
+        "url": "https://lookup.icann.org/en/lookup?name=cryptonchains.online"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-334",
+    "slug": "sendexpresslogistics-site",
+    "title": "Online banking from a bank nobody licensed.",
+    "short_title": "The card offer",
+    "category": "Banking",
+    "technique": "Financial-service facade",
+    "kind": "capture",
+    "subject": "sendexpresslogistics.site",
+    "summary": "Desenmascara flagged sendexpresslogistics.site as fraudulent (98/100). The site presented itself as a bank or financial service.",
+    "lesson": "Use your bank's official app, domain or support channel before entering credentials or payment details, and check any new bank in the regulator's register.",
+    "image": "sendexpresslogistics-site.jpg",
+    "image_source": "https://desenmascara.me/screens/9168447e2d1c6fd9.jpg",
+    "image_alt": "Archived capture of sendexpresslogistics.site, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this a bank any regulator has heard of?",
+    "observations": [
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: hosted on an address where 61 of 62 domains people asked us about are flagged (98%).",
+      "The source report records: website status (checked on 01/01/2027): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 98/100 for sendexpresslogistics.site, based on AI-assisted analysis. Its analysis says: “Our analysis rated sendexpresslogistics.site fraudulent on 2027-01-01 at 11:14 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2027-01-01",
+    "checked_at": "2027-01-01",
+    "assessment": "Fraudulent · 98/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/d9f2df98-d9d1-4fe2-8f2a-70540c780ace"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2027-01-01 through Spaceship, Inc..",
+        "url": "https://lookup.icann.org/en/lookup?name=sendexpresslogistics.site"
+      }
+    ],
+    "audience": "Bank customers and payment users"
   }
 ]
