@@ -15420,5 +15420,97 @@
       }
     ],
     "audience": "Online shoppers"
+  },
+  {
+    "id": "SA-330",
+    "slug": "primexonlineoptions-online",
+    "title": "A crypto platform. A wallet you should not connect.",
+    "short_title": "The crypto earnings site",
+    "category": "Crypto",
+    "technique": "Crypto wallet or exchange lure",
+    "kind": "capture",
+    "subject": "primexonlineoptions.online",
+    "summary": "Desenmascara flagged primexonlineoptions.online as fraudulent (100/100). The site presented itself as a crypto platform.",
+    "lesson": "Do not connect a wallet, send crypto or trust a token claim until you verify it through independent official channels.",
+    "image": "primexonlineoptions-online.jpg",
+    "image_source": "https://desenmascara.me/screens/a4a5709b586c057b.jpg",
+    "image_alt": "Archived capture of primexonlineoptions.online, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Who controls the wallet you are asked to connect?",
+    "observations": [
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: hosted on an address where 58 of 59 domains people asked us about are flagged (98%).",
+      "The source report records: website status (checked on 30/12/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 100/100 for primexonlineoptions.online, based on AI-assisted analysis. Its analysis says: “Our analysis rated primexonlineoptions.online fraudulent on 2026-12-30 at 22:24 UTC.” Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-30",
+    "checked_at": "2027-01-01",
+    "assessment": "Fraudulent · 100/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/ceeabe71-4a77-4ef4-85ea-1b80cdd44f91"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-12-30 through NICENIC INTERNATIONAL GROUP CO., LIMITED.",
+        "url": "https://lookup.icann.org/en/lookup?name=primexonlineoptions.online"
+      }
+    ],
+    "audience": "Crypto users and retail investors"
+  },
+  {
+    "id": "SA-331",
+    "slug": "dubailslamicfinance-com",
+    "title": "Online banking from a bank nobody licensed.",
+    "short_title": "The card offer",
+    "category": "Banking",
+    "technique": "Financial-service facade",
+    "kind": "capture",
+    "subject": "dubailslamicfinance.com",
+    "summary": "An archived look at dubailslamicfinance.com, a bank or financial service assessed as fraudulent by Desenmascara (AI-assisted analysis, 95/100).",
+    "lesson": "Use your bank's official app, domain or support channel before entering credentials or payment details, and check any new bank in the regulator's register.",
+    "image": "dubailslamicfinance-com.jpg",
+    "image_source": "https://desenmascara.me/screens/0839f34101974828.jpg",
+    "image_alt": "Archived capture of dubailslamicfinance.com, a website assessed as fraudulent.",
+    "claim": "An operating online service",
+    "counterclaim": "Is this a bank any regulator has heard of?",
+    "observations": [
+      "The source report records: fraud mechanism quoted verbatim from the page.",
+      "The source report records: listed on DestroyList, the curated phishing feed maintained by PhishDestroy.",
+      "The source report records: website status (checked on 30/12/2026): active: it was serving content."
+    ],
+    "source_summary": "Desenmascara publishes a Fraudulent assessment of 95/100 for dubailslamicfinance.com, based on AI-assisted analysis. Its analysis says: “Our analysis rated dubailslamicfinance.com fraudulent on 2026-12-30 at 22:31 UTC.” 7 security vendors on VirusTotal independently flag the domain as malicious. Follow the report for the full rationale, evidence and any later correction.",
+    "limits": "This case was added automatically from a dated, attributed source assessment; it is not an independent investigation by this project. The capture does not prove customer losses, operator identity or AI generation. Signals such as a young domain or shared hosting do not prove fraud on their own. If the source withdraws the verdict, this case is withdrawn too.",
+    "analysis_date": "2026-12-30",
+    "checked_at": "2027-01-01",
+    "assessment": "Fraudulent · 95/100",
+    "assessment_source": "desenmascara.me · AI-assisted analysis",
+    "sources": [
+      {
+        "name": "desenmascara.me",
+        "short": "Desenmascara",
+        "role": "Public report and archived capture; verdict basis: AI-assisted analysis",
+        "url": "https://desenmascara.me/analisis/f0ea23b9-117b-47ad-b683-40e08d59bb09"
+      },
+      {
+        "name": "VirusTotal",
+        "short": "VirusTotal",
+        "role": "Independent corroboration: 7 security vendors flagged the domain as malicious (checked 2026-12-31).",
+        "url": "https://www.virustotal.com/gui/domain/dubailslamicfinance.com"
+      },
+      {
+        "name": "ICANN Registration Data Lookup",
+        "short": "ICANN",
+        "role": "Public registration record. At analysis time it showed the domain registered on 2026-10-30 through Gransy, s.r.o..",
+        "url": "https://lookup.icann.org/en/lookup?name=dubailslamicfinance.com"
+      }
+    ],
+    "audience": "Bank customers and payment users"
   }
 ]
